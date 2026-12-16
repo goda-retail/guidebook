@@ -15,18 +15,53 @@
       "sort_order": 10,
       "published": true,
       "blocks": [
-        { "type": "text", "md": "Platform operasional terpadu untuk memantau stok unit, aktivitas scan, validasi transaksi, komisi toko, dan performa store — semua dalam satu ekosistem digital yang transparan dan terukur." },
-        { "type": "features", "items": [
-          { "icon": "📦", "title": "Stock Monitoring", "text": "Pantau posisi stok unit secara akurat dan real-time." },
-          { "icon": "🔳", "title": "QR Validation", "text": "Validasi transaksi melalui scan QR atau barcode unit." },
-          { "icon": "💰", "title": "Commission Monitoring", "text": "Transparansi komisi toko dari setiap transaksi." },
-          { "icon": "📈", "title": "Store Performance", "text": "Monitoring performa toko secara menyeluruh." }
-        ]},
-        { "type": "gallery", "variant": "phones", "items": [
-          { "image": "img/app-1.webp", "caption": "Store Performance" },
-          { "image": "img/app-2.webp", "caption": "Beranda" },
-          { "image": "img/app-3.webp", "caption": "Beranda & Poin" }
-        ]}
+        {
+          "type": "text",
+          "md": "Platform operasional terpadu untuk memantau stok unit, aktivitas scan, validasi transaksi, komisi toko, dan performa store — semua dalam satu ekosistem digital yang transparan dan terukur."
+        },
+        {
+          "type": "features",
+          "items": [
+            {
+              "icon": "📦",
+              "title": "Stock Monitoring",
+              "text": "Pantau posisi stok unit secara akurat dan real-time."
+            },
+            {
+              "icon": "🔳",
+              "title": "QR Validation",
+              "text": "Validasi transaksi melalui scan QR atau barcode unit."
+            },
+            {
+              "icon": "💰",
+              "title": "Commission Monitoring",
+              "text": "Transparansi komisi toko dari setiap transaksi."
+            },
+            {
+              "icon": "📈",
+              "title": "Store Performance",
+              "text": "Monitoring performa toko secara menyeluruh."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "variant": "phones",
+          "items": [
+            {
+              "image": "img/app-1.webp",
+              "caption": "Store Performance"
+            },
+            {
+              "image": "img/app-2.webp",
+              "caption": "Beranda"
+            },
+            {
+              "image": "img/app-3.webp",
+              "caption": "Beranda & Poin"
+            }
+          ]
+        }
       ]
     },
     {
@@ -37,15 +72,45 @@
       "sort_order": 20,
       "published": true,
       "blocks": [
-        { "type": "text", "md": "Aplikasi GODA dibuat untuk membantu seluruh pengguna bekerja **lebih cepat, lebih akurat, dan lebih terkontrol** dalam menjalankan aktivitas sehari-hari.\n\nDengan aplikasi ini, berbagai aktivitas yang sebelumnya dilakukan secara manual dapat dilakukan dalam satu sistem yang terintegrasi, sehingga data lebih mudah dipantau dan keputusan dapat dibuat berdasarkan informasi yang aktual." },
-        { "type": "features", "items": [
-          { "icon": "⚡", "title": "Validasi Cepat", "text": "Proses sell in dan sell out lebih cepat dengan validasi otomatis berbasis QR." },
-          { "icon": "🛡️", "title": "Pencegahan Fraud", "text": "GPS dan dealer validation mencegah penyalahgunaan transaksi dan komisi." },
-          { "icon": "🎯", "title": "Keputusan Lebih Baik", "text": "Data terpusat mendukung strategi operasional yang lebih tepat dan terukur." },
-          { "icon": "🧾", "title": "Pencegahan Manualisasi", "text": "Sistem APP membantu management menghilangkan proses manual untuk data yang lebih akurat." },
-          { "icon": "📡", "title": "Monitoring Real-Time", "text": "Visibilitas performa toko secara langsung untuk pengambilan keputusan cepat." },
-          { "icon": "✅", "title": "Akurasi Stok", "text": "Data inventaris unit yang akurat, terupdate, dan dapat diverifikasi kapan saja." }
-        ]}
+        {
+          "type": "text",
+          "md": "Aplikasi GODA dibuat untuk membantu seluruh pengguna bekerja **lebih cepat, lebih akurat, dan lebih terkontrol** dalam menjalankan aktivitas sehari-hari.\n\nDengan aplikasi ini, berbagai aktivitas yang sebelumnya dilakukan secara manual dapat dilakukan dalam satu sistem yang terintegrasi, sehingga data lebih mudah dipantau dan keputusan dapat dibuat berdasarkan informasi yang aktual."
+        },
+        {
+          "type": "features",
+          "items": [
+            {
+              "icon": "⚡",
+              "title": "Validasi Cepat",
+              "text": "Proses sell in dan sell out lebih cepat dengan validasi otomatis berbasis QR."
+            },
+            {
+              "icon": "🛡️",
+              "title": "Pencegahan Fraud",
+              "text": "GPS dan dealer validation mencegah penyalahgunaan transaksi dan komisi."
+            },
+            {
+              "icon": "🎯",
+              "title": "Keputusan Lebih Baik",
+              "text": "Data terpusat mendukung strategi operasional yang lebih tepat dan terukur."
+            },
+            {
+              "icon": "🧾",
+              "title": "Pencegahan Manualisasi",
+              "text": "Sistem APP membantu management menghilangkan proses manual untuk data yang lebih akurat."
+            },
+            {
+              "icon": "📡",
+              "title": "Monitoring Real-Time",
+              "text": "Visibilitas performa toko secara langsung untuk pengambilan keputusan cepat."
+            },
+            {
+              "icon": "✅",
+              "title": "Akurasi Stok",
+              "text": "Data inventaris unit yang akurat, terupdate, dan dapat diverifikasi kapan saja."
+            }
+          ]
+        }
       ]
     },
     {
@@ -56,12 +121,29 @@
       "sort_order": 30,
       "published": true,
       "blocks": [
-        { "type": "steps", "style": "list", "aside": "img/ios-install.svg", "items": [
-          { "title": "Buka Safari di iPhone kamu", "text": "Dari Layar Utama, ketuk ikon Safari (kompas biru). Instalasi GODA **hanya bisa dilakukan lewat Safari**, bukan aplikasi lain." },
-          { "title": "Ketik alamat aplikasi di address bar", "text": "Ketuk kolom pencarian, lalu masukkan:\nhttps://goda-resource.cloud/app/login" },
-          { "title": "Buat shortcut di iPhone/iPad kamu", "text": "Setelah halaman berhasil terbuka di Safari, ketuk tombol **Share (Bagikan)**. Pilih menu **\"Add to Home Screen\"** (Tambah ke Layar Utama). Ketuk **Add (Tambah)** untuk menyimpan aplikasi ke layar utama perangkat." },
-          { "title": "Login dan GODA Mobile APP siap digunakan", "text": "Buka aplikasi melalui ikon di layar utama dan login menggunakan akun yang telah diberikan." }
-        ]}
+        {
+          "type": "steps",
+          "style": "list",
+          "aside": "img/ios-install.svg",
+          "items": [
+            {
+              "title": "Buka Safari di iPhone kamu",
+              "text": "Dari Layar Utama, ketuk ikon Safari (kompas biru). Instalasi GODA **hanya bisa dilakukan lewat Safari**, bukan aplikasi lain."
+            },
+            {
+              "title": "Ketik alamat aplikasi di address bar",
+              "text": "Ketuk kolom pencarian, lalu masukkan:\nhttps://goda-resource.cloud/app/login"
+            },
+            {
+              "title": "Buat shortcut di iPhone/iPad kamu",
+              "text": "Setelah halaman berhasil terbuka di Safari, ketuk tombol **Share (Bagikan)**. Pilih menu **\"Add to Home Screen\"** (Tambah ke Layar Utama). Ketuk **Add (Tambah)** untuk menyimpan aplikasi ke layar utama perangkat."
+            },
+            {
+              "title": "Login dan GODA Mobile APP siap digunakan",
+              "text": "Buka aplikasi melalui ikon di layar utama dan login menggunakan akun yang telah diberikan."
+            }
+          ]
+        }
       ]
     },
     {
@@ -72,12 +154,29 @@
       "sort_order": 40,
       "published": true,
       "blocks": [
-        { "type": "steps", "style": "list", "aside": "img/android-phone.webp", "items": [
-          { "title": "Buka browser di Android kamu", "text": "Buka browser Google Chrome, lalu buka tautan berikut:\nhttps://goda-resource.cloud/app/login" },
-          { "title": "Install GODA Mobile App", "text": "Setelah halaman terbuka, ketuk tombol **Install GODA App**." },
-          { "title": "Mulai proses instalasi", "text": "Ketuk tombol **Instal** untuk memulai proses pemasangan aplikasi. Tunggu hingga proses instalasi selesai." },
-          { "title": "Proses instalasi berhasil", "text": "Aplikasi berhasil diinstal. Kamu bisa langsung membuka aplikasi dan login menggunakan akun yang telah diberikan." }
-        ]}
+        {
+          "type": "steps",
+          "style": "list",
+          "aside": "img/android-phone.webp",
+          "items": [
+            {
+              "title": "Buka browser di Android kamu",
+              "text": "Buka browser Google Chrome, lalu buka tautan berikut:\nhttps://goda-resource.cloud/app/login"
+            },
+            {
+              "title": "Install GODA Mobile App",
+              "text": "Setelah halaman terbuka, ketuk tombol **Install GODA App**."
+            },
+            {
+              "title": "Mulai proses instalasi",
+              "text": "Ketuk tombol **Instal** untuk memulai proses pemasangan aplikasi. Tunggu hingga proses instalasi selesai."
+            },
+            {
+              "title": "Proses instalasi berhasil",
+              "text": "Aplikasi berhasil diinstal. Kamu bisa langsung membuka aplikasi dan login menggunakan akun yang telah diberikan."
+            }
+          ]
+        }
       ]
     },
     {
@@ -88,21 +187,69 @@
       "sort_order": 50,
       "published": true,
       "blocks": [
-        { "type": "steps", "style": "list", "items": [
-          { "title": "Buka GODA Mobile APP", "text": "Buka aplikasi GODA Mobile, kemudian pastikan terdapat unit yang siap diproses." },
-          { "title": "Mulai proses scan", "text": "Ketuk menu **Scan**, kemudian arahkan kamera ke barcode unit hingga barcode berhasil terbaca." },
-          { "title": "Jika QR code tidak terdeteksi kamera", "text": "Scroll ke bagian bawah lalu lakukan **Input Manual QR Code**. Input Serial Number yang ada di stiker QR code, lalu klik **Cek QR Code**." },
-          { "title": "Periksa informasi unit GODA", "text": "Setelah informasi unit muncul, ketuk tombol **Sell In**. Tunggu beberapa saat hingga proses selesai." },
-          { "title": "Proses SELL-IN berhasil", "text": "Status unit akan berubah menjadi **In Stock** dan bisa diperiksa di menu **Stok**." }
-        ]},
-        { "type": "steps", "style": "walkthrough", "heading": "Sell In by Step", "items": [
-          { "title": "Buka GODA Mobile APP", "text": "Klik ikon **SCAN** di bagian tengah dan arahkan kamera ke stiker QR code yang ada pada unit.", "image": "img/sellin-1.webp" },
-          { "title": "Unit Tersedia dari ERP", "text": "Jika berhasil, muncul pemberitahuan bahwa unit tersedia di ERP. Jika tampilan yang muncul berbeda, harap screenshot dan laporkan ke Contact Person yang tersedia.", "image": "img/sellin-2.webp" },
-          { "title": "Klik Sell In", "text": "Tambahkan unit ke dalam stok toko dengan klik tombol **SELL IN**. Tombol tersedia di halaman *Hasil Scan* bagian bawah.", "image": "img/sellin-3.webp" },
-          { "title": "Konfirmasi Sell In", "text": "Klik **OKE** untuk melanjutkan, kemudian klik lagi tombol **SELL IN**.", "image": "img/sellin-4.webp" },
-          { "title": "Hasil Scan Berhasil", "text": "Unit sudah berhasil ditambahkan ke dalam stok. Sekarang unit sudah bisa di-Sell Out.", "image": "img/sellin-5.webp" },
-          { "title": "Hapus Stock", "text": "Apabila unit akan dipindahkan dari store ini ke store lain yang masih satu lingkup, klik **HAPUS STOCK**. Setelah itu unit bisa di-scan kembali.", "image": "img/sellin-6.webp" }
-        ]}
+        {
+          "type": "steps",
+          "style": "list",
+          "items": [
+            {
+              "title": "Buka GODA Mobile APP",
+              "text": "Buka aplikasi GODA Mobile, kemudian pastikan terdapat unit yang siap diproses."
+            },
+            {
+              "title": "Mulai proses scan",
+              "text": "Ketuk menu **Scan**, kemudian arahkan kamera ke barcode unit hingga barcode berhasil terbaca."
+            },
+            {
+              "title": "Jika QR code tidak terdeteksi kamera",
+              "text": "Scroll ke bagian bawah lalu lakukan **Input Manual QR Code**. Input Serial Number yang ada di stiker QR code, lalu klik **Cek QR Code**."
+            },
+            {
+              "title": "Periksa informasi unit GODA",
+              "text": "Setelah informasi unit muncul, ketuk tombol **Sell In**. Tunggu beberapa saat hingga proses selesai."
+            },
+            {
+              "title": "Proses SELL-IN berhasil",
+              "text": "Status unit akan berubah menjadi **In Stock** dan bisa diperiksa di menu **Stok**."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "style": "walkthrough",
+          "heading": "Sell In by Step",
+          "items": [
+            {
+              "title": "Buka GODA Mobile APP",
+              "text": "Klik ikon **SCAN** di bagian tengah dan arahkan kamera ke stiker QR code yang ada pada unit.",
+              "image": "img/sellin-1.webp"
+            },
+            {
+              "title": "Unit Tersedia dari ERP",
+              "text": "Jika berhasil, muncul pemberitahuan bahwa unit tersedia di ERP. Jika tampilan yang muncul berbeda, harap screenshot dan laporkan ke Contact Person yang tersedia.",
+              "image": "img/sellin-2.webp"
+            },
+            {
+              "title": "Klik Sell In",
+              "text": "Tambahkan unit ke dalam stok toko dengan klik tombol **SELL IN**. Tombol tersedia di halaman *Hasil Scan* bagian bawah.",
+              "image": "img/sellin-3.webp"
+            },
+            {
+              "title": "Konfirmasi Sell In",
+              "text": "Klik **OKE** untuk melanjutkan, kemudian klik lagi tombol **SELL IN**.",
+              "image": "img/sellin-4.webp"
+            },
+            {
+              "title": "Hasil Scan Berhasil",
+              "text": "Unit sudah berhasil ditambahkan ke dalam stok. Sekarang unit sudah bisa di-Sell Out.",
+              "image": "img/sellin-5.webp"
+            },
+            {
+              "title": "Hapus Stock",
+              "text": "Apabila unit akan dipindahkan dari store ini ke store lain yang masih satu lingkup, klik **HAPUS STOCK**. Setelah itu unit bisa di-scan kembali.",
+              "image": "img/sellin-6.webp"
+            }
+          ]
+        }
       ]
     },
     {
@@ -113,22 +260,75 @@
       "sort_order": 60,
       "published": true,
       "blocks": [
-        { "type": "steps", "style": "list", "items": [
-          { "title": "Buka GODA Mobile APP", "text": "Buka aplikasi GODA Mobile, kemudian pastikan terdapat unit yang siap diproses." },
-          { "title": "Mulai proses scan", "text": "Ketuk menu **Scan**, kemudian arahkan kamera ke barcode unit hingga barcode berhasil terbaca." },
-          { "title": "Periksa informasi unit GODA", "text": "Setelah informasi unit muncul, ketuk tombol **Sell Out**." },
-          { "title": "Lengkapi data customer", "text": "Lengkapi data customer sesuai dengan informasi yang diminta. Setelah semua data terisi dengan benar, ketuk tombol **Simpan** untuk menyimpan transaksi." },
-          { "title": "Proses SELL-OUT berhasil", "text": "Pastikan proses upload **100% selesai** dan status Sell Out berhasil. Data transaksi telah tersimpan dan status unit telah berhasil diperbarui." }
-        ]},
-        { "type": "callout", "tone": "warn", "title": "NB — Sell Out di luar radius", "md": "Lengkapi data customer sesuai dengan informasi yang diminta. Setelah semua data terisi dengan benar, ketuk tombol **Simpan** untuk menyimpan transaksi. Lihat juga bagian [Penanganan Kendala](#kendala)." },
-        { "type": "steps", "style": "walkthrough", "heading": "Sell Out by Step", "items": [
-          { "title": "Buka GODA Mobile APP", "text": "Klik ikon **SCAN** di bagian tengah dan arahkan kamera ke stiker QR code yang ada pada unit.", "image": "img/sellout-1.webp" },
-          { "title": "Unit In Stock", "text": "Jika berhasil, muncul pemberitahuan bahwa unit **In Stock**. Selanjutnya scroll ke bawah dan klik **SELL OUT**.", "image": "img/sellout-2.webp" },
-          { "title": "Sell Out", "text": "Lengkapi data customer sesuai dengan kolom yang diminta.", "image": "img/sellout-3.webp" },
-          { "title": "Lampiran Sell Out", "text": "Upload lampiran Sell Out sesuai standar yang sudah ditetapkan (lihat [Lampiran Sell Out](#lampiran-sell-out)). Klik **SELL OUT** di bagian bawah halaman, lalu konfirmasi.", "image": "img/sellout-4.webp" },
-          { "title": "Sell Out Berhasil", "text": "Unit sekarang berstatus **\"Unit Sudah Sold Out\"** dan komisi unit masuk ke menu **KOMISI**.", "image": "img/sellout-5.webp" },
-          { "title": "Status Komisi", "text": "Status komisi terhitung **valid** apabila GPS sudah sesuai dengan setting pusat. Jika ada kendala komisi invalid, cek halaman [Komisi](#komisi) dan lakukan report ke Contact Person.", "image": "img/sellout-6.webp" }
-        ]}
+        {
+          "type": "steps",
+          "style": "list",
+          "items": [
+            {
+              "title": "Buka GODA Mobile APP",
+              "text": "Buka aplikasi GODA Mobile, kemudian pastikan terdapat unit yang siap diproses."
+            },
+            {
+              "title": "Mulai proses scan",
+              "text": "Ketuk menu **Scan**, kemudian arahkan kamera ke barcode unit hingga barcode berhasil terbaca."
+            },
+            {
+              "title": "Periksa informasi unit GODA",
+              "text": "Setelah informasi unit muncul, ketuk tombol **Sell Out**."
+            },
+            {
+              "title": "Lengkapi data customer",
+              "text": "Lengkapi data customer sesuai dengan informasi yang diminta. Setelah semua data terisi dengan benar, ketuk tombol **Simpan** untuk menyimpan transaksi."
+            },
+            {
+              "title": "Proses SELL-OUT berhasil",
+              "text": "Pastikan proses upload **100% selesai** dan status Sell Out berhasil. Data transaksi telah tersimpan dan status unit telah berhasil diperbarui."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "NB — Sell Out di luar radius",
+          "md": "Lengkapi data customer sesuai dengan informasi yang diminta. Setelah semua data terisi dengan benar, ketuk tombol **Simpan** untuk menyimpan transaksi. Lihat juga bagian [Penanganan Kendala](#kendala)."
+        },
+        {
+          "type": "steps",
+          "style": "walkthrough",
+          "heading": "Sell Out by Step",
+          "items": [
+            {
+              "title": "Buka GODA Mobile APP",
+              "text": "Klik ikon **SCAN** di bagian tengah dan arahkan kamera ke stiker QR code yang ada pada unit.",
+              "image": "img/sellout-1.webp"
+            },
+            {
+              "title": "Unit In Stock",
+              "text": "Jika berhasil, muncul pemberitahuan bahwa unit **In Stock**. Selanjutnya scroll ke bawah dan klik **SELL OUT**.",
+              "image": "img/sellout-2.webp"
+            },
+            {
+              "title": "Sell Out",
+              "text": "Lengkapi data customer sesuai dengan kolom yang diminta.",
+              "image": "img/sellout-3.webp"
+            },
+            {
+              "title": "Lampiran Sell Out",
+              "text": "Upload lampiran Sell Out sesuai standar yang sudah ditetapkan (lihat [Lampiran Sell Out](#lampiran-sell-out)). Klik **SELL OUT** di bagian bawah halaman, lalu konfirmasi.",
+              "image": "img/sellout-4.webp"
+            },
+            {
+              "title": "Sell Out Berhasil",
+              "text": "Unit sekarang berstatus **\"Unit Sudah Sold Out\"** dan komisi unit masuk ke menu **KOMISI**.",
+              "image": "img/sellout-5.webp"
+            },
+            {
+              "title": "Status Komisi",
+              "text": "Status komisi terhitung **valid** apabila GPS sudah sesuai dengan setting pusat. Jika ada kendala komisi invalid, cek halaman [Komisi](#komisi) dan lakukan report ke Contact Person.",
+              "image": "img/sellout-6.webp"
+            }
+          ]
+        }
       ]
     },
     {
@@ -139,19 +339,57 @@
       "sort_order": 70,
       "published": true,
       "blocks": [
-        { "type": "callout", "tone": "ok", "title": "Lampiran yang BENAR", "md": "1. **Foto Unit & Customer** terlihat dengan jelas. Tidak memotret dari device lain.\n2. **Foto Dinamo Unit** — memperlihatkan nomor seri dinamo.\n3. **Foto KTP / Buku Garansi** yang sudah terisi. Salah satu dianggap valid." },
-        { "type": "gallery", "variant": "good", "items": [
-          { "image": "img/lampiran-benar.webp", "caption": "Contoh lampiran yang benar" }
-        ]},
-        { "type": "callout", "tone": "danger", "title": "TIDAK DIBERLAKUKAN", "md": "1. Memotret device lain tidak diperkenankan.\n2. Penggunaan timestamp/timemark hanya untuk banding, bukan untuk sell out." },
-        { "type": "gallery", "variant": "bad", "items": [
-          { "image": "img/lampiran-tidak.webp", "caption": "Tidak diberlakukan" }
-        ]},
-        { "type": "gallery", "variant": "bad", "heading": "Lampiran yang SALAH", "items": [
-          { "image": "img/lampiran-salah-1.webp", "caption": "Contoh salah 1" },
-          { "image": "img/lampiran-salah-2.webp", "caption": "Contoh salah 2" },
-          { "image": "img/lampiran-salah-3.webp", "caption": "Contoh salah 3" }
-        ]}
+        {
+          "type": "callout",
+          "tone": "ok",
+          "title": "Lampiran yang BENAR",
+          "md": "1. **Foto Unit & Customer** terlihat dengan jelas. Tidak memotret dari device lain.\n2. **Foto Dinamo Unit** — memperlihatkan nomor seri dinamo.\n3. **Foto KTP / Buku Garansi** yang sudah terisi. Salah satu dianggap valid."
+        },
+        {
+          "type": "gallery",
+          "variant": "good",
+          "items": [
+            {
+              "image": "img/lampiran-benar.webp",
+              "caption": "Contoh lampiran yang benar"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "danger",
+          "title": "TIDAK DIBERLAKUKAN",
+          "md": "1. Memotret device lain tidak diperkenankan.\n2. Penggunaan timestamp/timemark hanya untuk banding, bukan untuk sell out."
+        },
+        {
+          "type": "gallery",
+          "variant": "bad",
+          "items": [
+            {
+              "image": "img/lampiran-tidak.webp",
+              "caption": "Tidak diberlakukan"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "variant": "bad",
+          "heading": "Lampiran yang SALAH",
+          "items": [
+            {
+              "image": "img/lampiran-salah-1.webp",
+              "caption": "Contoh salah 1"
+            },
+            {
+              "image": "img/lampiran-salah-2.webp",
+              "caption": "Contoh salah 2"
+            },
+            {
+              "image": "img/lampiran-salah-3.webp",
+              "caption": "Contoh salah 3"
+            }
+          ]
+        }
       ]
     },
     {
@@ -162,15 +400,46 @@
       "sort_order": 80,
       "published": true,
       "blocks": [
-        { "type": "text", "md": "Ada 3 status komisi: **Sedang di Review**, **Invalid**, dan **Valid**." },
-        { "type": "status", "aside": "img/komisi.webp", "items": [
-          { "tone": "info", "title": "Sedang di Review", "text": "Komisi kamu sedang dalam proses review. Setelah review akan berubah menjadi status Valid atau Invalid." },
-          { "tone": "ok", "title": "Komisi Valid", "text": "Komisi yang diajukan disetujui oleh tim Back End dan siap untuk dicairkan." },
-          { "tone": "danger", "title": "Komisi Invalid", "text": "Komisi berstatus Invalid apabila format dokumentasi Sell Out tidak sesuai." },
-          { "tone": "warn", "title": "Review Poin Invalid", "text": "Poin/komisi Invalid dapat diajukan kembali untuk direview/banding dengan klik **Review**, lalu pilih poin mana yang ingin diajukan." },
-          { "tone": "warn", "title": "Review Pengajuan Invalid", "text": "Lampirkan bukti pendukung dan penjelasan kamu. Centang kolom *\"Saya memastikan data pengajuan review komisi invalid sudah benar\"*, lalu klik **Kirim Pengajuan Review**." },
-          { "tone": "info", "title": "Status Pengajuan Invalid", "text": "Tim Back End/Admin pusat akan melakukan review terkait pengajuan kamu." }
-        ]}
+        {
+          "type": "text",
+          "md": "Ada 3 status komisi: **Sedang di Review**, **Invalid**, dan **Valid**."
+        },
+        {
+          "type": "status",
+          "aside": "img/komisi.webp",
+          "items": [
+            {
+              "tone": "info",
+              "title": "Sedang di Review",
+              "text": "Komisi kamu sedang dalam proses review. Setelah review akan berubah menjadi status Valid atau Invalid."
+            },
+            {
+              "tone": "ok",
+              "title": "Komisi Valid",
+              "text": "Komisi yang diajukan disetujui oleh tim Back End dan siap untuk dicairkan."
+            },
+            {
+              "tone": "danger",
+              "title": "Komisi Invalid",
+              "text": "Komisi berstatus Invalid apabila format dokumentasi Sell Out tidak sesuai."
+            },
+            {
+              "tone": "warn",
+              "title": "Review Poin Invalid",
+              "text": "Poin/komisi Invalid dapat diajukan kembali untuk direview/banding dengan klik **Review**, lalu pilih poin mana yang ingin diajukan."
+            },
+            {
+              "tone": "warn",
+              "title": "Review Pengajuan Invalid",
+              "text": "Lampirkan bukti pendukung dan penjelasan kamu. Centang kolom *\"Saya memastikan data pengajuan review komisi invalid sudah benar\"*, lalu klik **Kirim Pengajuan Review**."
+            },
+            {
+              "tone": "info",
+              "title": "Status Pengajuan Invalid",
+              "text": "Tim Back End/Admin pusat akan melakukan review terkait pengajuan kamu."
+            }
+          ]
+        }
       ]
     },
     {
@@ -181,15 +450,48 @@
       "sort_order": 90,
       "published": true,
       "blocks": [
-        { "type": "callout", "tone": "warn", "title": "Penting", "md": "- Komisi yang ditolak **lebih dari 45 hari** sudah tidak bisa diajukan review.\n- Kesempatan banding **maksimal 2 kali**." },
-        { "type": "steps", "style": "walkthrough", "items": [
-          { "title": "Cek komisi invalid", "text": "Klik ikon **KOMISI** di sebelah kanan ikon SCAN untuk membuka halaman komisi. Kemudian klik **REVIEW** pada bagian Komisi Invalid.", "image": "img/banding-1.webp" },
-          { "title": "Pilih komisi untuk diajukan", "text": "Pilih komisi yang akan diajukan banding. Jika lebih dari 45 hari setelah ditolak, sudah tidak bisa diajukan review.", "image": "img/banding-2.webp" },
-          { "title": "Periksa alasan penolakan", "text": "Periksa terlebih dahulu alasan penolakan dan kesesuaian lampiran dari pengajuan komisi sebelum mengajukan banding.", "image": "img/banding-3.webp" },
-          { "title": "Ajukan review poin invalid", "text": "Jika sudah memahami alasan penolakan, klik **AJUKAN REVIEW SEKARANG**.", "image": "img/banding-4.webp" },
-          { "title": "Lampiran validasi", "text": "Lampirkan bukti dan alasan kenapa komisi ini harus disetujui. Pastikan bukti dan alasan bisa diterima.", "image": "img/banding-5.webp" },
-          { "title": "Status pengajuan", "text": "Jika berhasil submit, status menjadi **SEDANG DIREVIEW**. Admin bisa menolak pengajuan. Kesempatan banding maksimal 2 kali.", "image": "img/banding-6.webp" }
-        ]}
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Penting",
+          "md": "- Komisi yang ditolak **lebih dari 45 hari** sudah tidak bisa diajukan review.\n- Kesempatan banding **maksimal 2 kali**."
+        },
+        {
+          "type": "steps",
+          "style": "walkthrough",
+          "items": [
+            {
+              "title": "Cek komisi invalid",
+              "text": "Klik ikon **KOMISI** di sebelah kanan ikon SCAN untuk membuka halaman komisi. Kemudian klik **REVIEW** pada bagian Komisi Invalid.",
+              "image": "img/banding-1.webp"
+            },
+            {
+              "title": "Pilih komisi untuk diajukan",
+              "text": "Pilih komisi yang akan diajukan banding. Jika lebih dari 45 hari setelah ditolak, sudah tidak bisa diajukan review.",
+              "image": "img/banding-2.webp"
+            },
+            {
+              "title": "Periksa alasan penolakan",
+              "text": "Periksa terlebih dahulu alasan penolakan dan kesesuaian lampiran dari pengajuan komisi sebelum mengajukan banding.",
+              "image": "img/banding-3.webp"
+            },
+            {
+              "title": "Ajukan review poin invalid",
+              "text": "Jika sudah memahami alasan penolakan, klik **AJUKAN REVIEW SEKARANG**.",
+              "image": "img/banding-4.webp"
+            },
+            {
+              "title": "Lampiran validasi",
+              "text": "Lampirkan bukti dan alasan kenapa komisi ini harus disetujui. Pastikan bukti dan alasan bisa diterima.",
+              "image": "img/banding-5.webp"
+            },
+            {
+              "title": "Status pengajuan",
+              "text": "Jika berhasil submit, status menjadi **SEDANG DIREVIEW**. Admin bisa menolak pengajuan. Kesempatan banding maksimal 2 kali.",
+              "image": "img/banding-6.webp"
+            }
+          ]
+        }
       ]
     },
     {
@@ -200,13 +502,37 @@
       "sort_order": 100,
       "published": true,
       "blocks": [
-        { "type": "steps", "style": "walkthrough", "items": [
-          { "title": "Buka GODA Mobile APP", "text": "Buka aplikasi GODA Mobile dan pilih menu **Akun**.", "image": "img/grading-1.webp" },
-          { "title": "Pilih aktivitas", "text": "Scroll ke bawah dan pilih aktivitas yang akan dilakukan report grading.", "image": "img/grading-2.webp" },
-          { "title": "Isi data aktivitas", "text": "Lakukan pengisian data sesuai dengan aktivitas yang akan di-upload.", "image": "img/grading-3.webp" },
-          { "title": "Upload dokumentasi aktivitas", "text": "Ambil foto secara langsung, atau pilih dari galeri apabila sudah mempunyai dokumentasi aktivitas.", "image": "img/grading-4.webp" },
-          { "title": "Kirim dokumentasi", "text": "Report aktivitas terkirim ke tim Retail Specialist untuk divalidasi. Selama proses validasi, data berstatus **pending review**.", "image": "img/grading-5.webp" }
-        ]}
+        {
+          "type": "steps",
+          "style": "walkthrough",
+          "items": [
+            {
+              "title": "Buka GODA Mobile APP",
+              "text": "Buka aplikasi GODA Mobile dan pilih menu **Akun**.",
+              "image": "img/grading-1.webp"
+            },
+            {
+              "title": "Pilih aktivitas",
+              "text": "Scroll ke bawah dan pilih aktivitas yang akan dilakukan report grading.",
+              "image": "img/grading-2.webp"
+            },
+            {
+              "title": "Isi data aktivitas",
+              "text": "Lakukan pengisian data sesuai dengan aktivitas yang akan di-upload.",
+              "image": "img/grading-3.webp"
+            },
+            {
+              "title": "Upload dokumentasi aktivitas",
+              "text": "Ambil foto secara langsung, atau pilih dari galeri apabila sudah mempunyai dokumentasi aktivitas.",
+              "image": "img/grading-4.webp"
+            },
+            {
+              "title": "Kirim dokumentasi",
+              "text": "Report aktivitas terkirim ke tim Retail Specialist untuk divalidasi. Selama proses validasi, data berstatus **pending review**.",
+              "image": "img/grading-5.webp"
+            }
+          ]
+        }
       ]
     },
     {
@@ -217,12 +543,32 @@
       "sort_order": 110,
       "published": true,
       "blocks": [
-        { "type": "steps", "style": "cards", "items": [
-          { "title": "Warehouse Report", "text": "Memperlihatkan seluruh display dalam toko dalam 1 foto.", "image": "img/dok-warehouse.webp" },
-          { "title": "Bukti Training", "text": "Format: **[Judul Sesi – Tanggal – Pemateri]**. Foto sesuai dengan jadwal training yang dibagikan.", "image": "img/dok-training.webp" },
-          { "title": "Event Online", "text": "Lakukan pengisian data sesuai dengan aktivitas yang akan di-upload.", "image": "img/dok-online.webp" },
-          { "title": "Event Offline", "text": "Upload dokumentasi dengan mengambil foto langsung, atau pilih dari galeri apabila sudah mempunyai dokumentasi aktivitas.", "image": "img/dok-offline.webp" }
-        ]}
+        {
+          "type": "steps",
+          "style": "cards",
+          "items": [
+            {
+              "title": "Warehouse Report",
+              "text": "Memperlihatkan seluruh display dalam toko dalam 1 foto.",
+              "image": "img/dok-warehouse.webp"
+            },
+            {
+              "title": "Bukti Training",
+              "text": "Format: **[Judul Sesi – Tanggal – Pemateri]**. Foto sesuai dengan jadwal training yang dibagikan.",
+              "image": "img/dok-training.webp"
+            },
+            {
+              "title": "Event Online",
+              "text": "Lakukan pengisian data sesuai dengan aktivitas yang akan di-upload.",
+              "image": "img/dok-online.webp"
+            },
+            {
+              "title": "Event Offline",
+              "text": "Upload dokumentasi dengan mengambil foto langsung, atau pilih dari galeri apabila sudah mempunyai dokumentasi aktivitas.",
+              "image": "img/dok-offline.webp"
+            }
+          ]
+        }
       ]
     },
     {
@@ -233,11 +579,41 @@
       "sort_order": 120,
       "published": true,
       "blocks": [
-        { "type": "faq", "items": [
-          { "q": "Sell In Invalid (GPS invalid)", "md": "Jika GPS invalid, ada tiga kemungkinan:\n- Scan dilakukan di luar radius toko yang sudah ditetapkan.\n- GPS device tidak akurat.\n- Titik koordinat salah setting.\n\n**Solusi**\n- Cek di menu **Akun** → **Informasi Store Lengkap**.\n- Klik **Cek Lokasi Saya**.\n- Jika device berada di luar radius, screenshot dan laporkan ke Area Manager atau Retail Specialist.\n\n**Format Report**\n```\nCode Store  : GD__-______\nTitik Store : __________\nTitik Device: __________\nScreenshot\nShareloc Update\n```", "images": ["img/kendala-sellin-1.webp", "img/kendala-sellin-2.webp", "img/kendala-sellin-3.webp"] },
-          { "q": "Sell Out Invalid (GPS invalid)", "md": "Jika GPS invalid, ada tiga kemungkinan:\n- Scan dilakukan di luar radius toko yang sudah ditetapkan.\n- GPS device tidak akurat.\n- Titik koordinat salah setting.\n\nSaat Sell Out Invalid, **penjualan tetap dihitung**, namun komisinya menjadi Invalid.\n\n**Solusi**\n- Klik menu **Komisi**, lalu pilih transaksi untuk **Ajukan Review Poin Invalid**.\n- Lampirkan bukti: Foto Unit + Customer, KTP Customer & Nomor Dinamo unit.\n- Kirim dan tunggu review dari tim Backend GODA.", "images": ["img/kendala-sellout-1.webp", "img/kendala-sellout-2.webp", "img/kendala-sellout-3.webp"] },
-          { "q": "Sell Out by Delivery (unit diantar)", "md": "Jika customer memesan secara online maupun via chat ke toko dan unit harus diantar, sell out tetap harus **SESUAI SOP**:\n1. Foto unit + customer, tidak memotret device lain.\n2. Foto nomor dinamo, tidak memotret device lain.\n3. Foto KTP / buku garansi yang terisi.\n\nPenjualan akan tercatat invalid karena di luar radius, namun pelaporan tetap sesuai.\n\n**Solusi**\n- Lampirkan bukti chat / pemesanan.\n- Foto dengan timestamp/timemark **DI HARI YANG SAMA**.\n- Ajukan banding penjualan dengan lampiran yang valid.\n- **TIDAK DITERIMA JIKA TIDAK SESUAI DENGAN LAMPIRAN.**" }
-        ]}
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Sell In Invalid (GPS invalid)",
+              "md": "Jika GPS invalid, ada tiga kemungkinan:\n- Scan dilakukan di luar radius toko yang sudah ditetapkan.\n- GPS device tidak akurat.\n- Titik koordinat salah setting.\n\n**Solusi**\n- Cek di menu **Akun** → **Informasi Store Lengkap**.\n- Klik **Cek Lokasi Saya**.\n- Jika device berada di luar radius, screenshot dan laporkan ke Area Manager atau Retail Specialist.\n\n**Format Report**\n```\nCode Store  : GD__-______\nTitik Store : __________\nTitik Device: __________\nScreenshot\nShareloc Update\n```",
+              "images": [
+                "img/kendala-sellin-1.webp",
+                "img/kendala-sellin-2.webp",
+                "img/kendala-sellin-3.webp"
+              ]
+            },
+            {
+              "q": "Sell In – Unit tidak ditemukan",
+              "md": "Kedua kendala Sell In ini — **Unit tidak ditemukan** dan **Unit bukan milik store ini** — penyelesaiannya sama.\n\n**Solusi**\n- Tekan tombol **Salin** pada format di bawah.\n- Lengkapi datanya, lalu kirim ke Retail Specialist area kamu (lihat [Kontak](#kontak)).\n\n**Format**\n```\nPengajuan keluhan : [Unit tidak ditemukan/Unit bukan milik store ini/QR Code tidak tersedia]\n\nNomor dinamo : \nKode toko : \nKode dealer : \nType, warna : \n```"
+            },
+            {
+              "q": "Sell In – Unit bukan milik store ini",
+              "md": "Kedua kendala Sell In ini — **Unit tidak ditemukan** dan **Unit bukan milik store ini** — penyelesaiannya sama.\n\n**Solusi**\n- Tekan tombol **Salin** pada format di bawah.\n- Lengkapi datanya, lalu kirim ke Retail Specialist area kamu (lihat [Kontak](#kontak)).\n\n**Format**\n```\nPengajuan keluhan : [Unit tidak ditemukan/Unit bukan milik store ini/QR Code tidak tersedia]\n\nNomor dinamo : \nKode toko : \nKode dealer : \nType, warna : \n```"
+            },
+            {
+              "q": "Sell Out Invalid (GPS invalid)",
+              "md": "Jika GPS invalid, ada tiga kemungkinan:\n- Scan dilakukan di luar radius toko yang sudah ditetapkan.\n- GPS device tidak akurat.\n- Titik koordinat salah setting.\n\nSaat Sell Out Invalid, **penjualan tetap dihitung**, namun komisinya menjadi Invalid.\n\n**Solusi**\n- Klik menu **Komisi**, lalu pilih transaksi untuk **Ajukan Review Poin Invalid**.\n- Lampirkan bukti: Foto Unit + Customer, KTP Customer & Nomor Dinamo unit.\n- Kirim dan tunggu review dari tim Backend GODA.",
+              "images": [
+                "img/kendala-sellout-1.webp",
+                "img/kendala-sellout-2.webp",
+                "img/kendala-sellout-3.webp"
+              ]
+            },
+            {
+              "q": "Sell Out by Delivery (unit diantar)",
+              "md": "Jika customer memesan secara online maupun via chat ke toko dan unit harus diantar, sell out tetap harus **SESUAI SOP**:\n1. Foto unit + customer, tidak memotret device lain.\n2. Foto nomor dinamo, tidak memotret device lain.\n3. Foto KTP / buku garansi yang terisi.\n\nPenjualan akan tercatat invalid karena di luar radius, namun pelaporan tetap sesuai.\n\n**Solusi**\n- Lampirkan bukti chat / pemesanan.\n- Foto dengan timestamp/timemark **DI HARI YANG SAMA**.\n- Ajukan banding penjualan dengan lampiran yang valid.\n- **TIDAK DITERIMA JIKA TIDAK SESUAI DENGAN LAMPIRAN.**"
+            }
+          ]
+        }
       ]
     },
     {
@@ -248,12 +624,32 @@
       "sort_order": 130,
       "published": true,
       "blocks": [
-        { "type": "callout", "tone": "info", "title": "Ke siapa harus lapor?", "md": "- **Kendala harian** → Area Manager\n- **Kendala data / sistem** → Retail Specialist" },
-        { "type": "contact", "items": [
-          { "label": "Retail Specialist Area 1", "area": "Banten, Jabodetabek, Jabar & Jateng", "phone": "085707725662" },
-          { "label": "Retail Specialist Area 2", "area": "Jatim, Bali–Nusra, Kalimantan & Sulawesi", "phone": "085707725667" },
-          { "label": "Retail Specialist Area 3", "area": "Sumatera", "phone": "085707725664" }
-        ]}
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Ke siapa harus lapor?",
+          "md": "- **Kendala harian** → Area Manager\n- **Kendala data / sistem** → Retail Specialist"
+        },
+        {
+          "type": "contact",
+          "items": [
+            {
+              "label": "Retail Specialist Area 1",
+              "area": "Banten, Jabodetabek, Jabar & Jateng",
+              "phone": "085707725662"
+            },
+            {
+              "label": "Retail Specialist Area 2",
+              "area": "Jatim, Bali–Nusra, Kalimantan & Sulawesi",
+              "phone": "085707725667"
+            },
+            {
+              "label": "Retail Specialist Area 3",
+              "area": "Sumatera",
+              "phone": "085707725664"
+            }
+          ]
+        }
       ]
     }
   ]

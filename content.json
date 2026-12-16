@@ -592,12 +592,8 @@
               ]
             },
             {
-              "q": "Sell In – Unit tidak ditemukan",
-              "md": "Kedua kendala Sell In ini — **Unit tidak ditemukan** dan **Unit bukan milik store ini** — penyelesaiannya sama.\n\n**Solusi**\n- Tekan tombol **Salin** pada format di bawah.\n- Lengkapi datanya, lalu kirim ke Retail Specialist area kamu (lihat [Kontak](#kontak)).\n\n**Format**\n```\nPengajuan keluhan : [Unit tidak ditemukan/Unit bukan milik store ini/QR Code tidak tersedia]\n\nNomor dinamo : \nKode toko : \nKode dealer : \nType, warna : \n```"
-            },
-            {
-              "q": "Sell In – Unit bukan milik store ini",
-              "md": "Kedua kendala Sell In ini — **Unit tidak ditemukan** dan **Unit bukan milik store ini** — penyelesaiannya sama.\n\n**Solusi**\n- Tekan tombol **Salin** pada format di bawah.\n- Lengkapi datanya, lalu kirim ke Retail Specialist area kamu (lihat [Kontak](#kontak)).\n\n**Format**\n```\nPengajuan keluhan : [Unit tidak ditemukan/Unit bukan milik store ini/QR Code tidak tersedia]\n\nNomor dinamo : \nKode toko : \nKode dealer : \nType, warna : \n```"
+              "q": "Sell In – Unit tidak ditemukan / Unit bukan milik store ini",
+              "md": "**Solusi**\n- Tekan tombol **Salin** pada format di bawah.\n- Lengkapi datanya, lalu kirim ke Retail Specialist area kamu (lihat [Kontak](#kontak)).\n\n**Format**\n```\nPengajuan keluhan : [Unit tidak ditemukan/Unit bukan milik store ini/QR Code tidak tersedia]\n\nNomor dinamo : \nKode toko : \nKode dealer : \nType, warna : \n```"
             },
             {
               "q": "Sell Out Invalid (GPS invalid)",

@@ -35,6 +35,7 @@ function render(data) {
 
   $('#chips').innerHTML = cats.map((g) => `<a class="chip" href="#${esc(g.items[0].s.slug)}">${esc(g.items[0].s.icon || '')} ${esc(g.name)}</a>`).join('');
 
+  sections.forEach((s) => (sectionsById[s.slug] = s));
   content.innerHTML = sections.map(renderSection).join('');
   wire(content);
   lightbox();
@@ -59,13 +60,16 @@ function spy() {
       if (e.isIntersecting) {
         links.forEach((a) => a.classList.toggle('on', a.dataset.link === e.target.id));
         const on = links.find((a) => a.dataset.link === e.target.id);
-        on?.scrollIntoView({ block: 'nearest' });
+        if (!document.body.classList.contains('menu-open')) on?.scrollIntoView({ block: 'nearest' });
+        const s = sectionsById[e.target.id];
+        if (s) $('#curSec').innerHTML = `<span>${esc(s.icon || '')}</span>${esc(s.title)}`;
       }
     });
   }, { rootMargin: '-35% 0px -60% 0px' });
   document.querySelectorAll('.sec').forEach((s) => io.observe(s));
 }
 
+const sectionsById = {};
 const bar = $('#progress');
 const toTop = $('#toTop');
 addEventListener('scroll', () => {
@@ -73,6 +77,9 @@ addEventListener('scroll', () => {
   const p = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight);
   bar.style.transform = `scaleX(${p})`;
   toTop.classList.toggle('show', h.scrollTop > 700);
+  const heroH = $('#top').offsetHeight - 40;
+  document.body.classList.toggle('scrolled', h.scrollTop > heroH);
+
 }, { passive: true });
 toTop.onclick = () => scrollTo({ top: 0, behavior: 'smooth' });
 
@@ -89,10 +96,36 @@ document.addEventListener('click', (e) => {
 });
 
 // ---------- menu mobile ----------
-const openMenu = () => document.body.classList.add('menu-open');
+const openMenu = () => { closeSearch(); document.body.classList.add('menu-open'); document.querySelector('.toc a.on')?.scrollIntoView({ block: 'center' }); };
 const closeMenu = () => document.body.classList.remove('menu-open');
-$('#menuBtn').onclick = () => document.body.classList.toggle('menu-open');
-$('#scrim').onclick = closeMenu;
+$('#menuBtn').onclick = () => (document.body.classList.contains('menu-open') ? closeMenu() : openMenu());
+$('#scrim').onclick = () => { closeMenu(); closeSearch(); };
+
+// ---------- pencarian layar penuh (HP) ----------
+const isMobile = () => matchMedia('(max-width: 760px)').matches;
+function openSearch() {
+  closeMenu();
+  document.body.classList.add('search-open');
+  setTimeout(() => $('#q').focus(), 50);
+}
+function closeSearch() {
+  if (!document.body.classList.contains('search-open')) return;
+  document.body.classList.remove('search-open');
+  $('#results').hidden = true;
+  $('#q').blur();
+}
+$('#searchClose').onclick = closeSearch;
+
+// ---------- navigasi bawah (HP) ----------
+$('#bnav').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-nav]'); if (!b) return;
+  const k = b.dataset.nav;
+  if (k === 'home') { closeMenu(); closeSearch(); history.pushState(null, '', location.pathname); scrollTo({ top: 0, behavior: 'smooth' }); }
+  if (k === 'toc') document.body.classList.contains('menu-open') ? closeMenu() : openMenu();
+  if (k === 'search') document.body.classList.contains('search-open') ? closeSearch() : openSearch();
+  if (k === 'help') { closeMenu(); closeSearch(); const t = document.getElementById('kendala') ? 'kendala' : 'kontak'; history.pushState(null, '', '#' + t); goTo(t); }
+});
+addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeMenu(); closeSearch(); } });
 
 // ---------- tema ----------
 $('#themeBtn').onclick = () => {
@@ -148,7 +181,7 @@ function buildSearch(sections) {
     pick(r.getAttribute('href').slice(1), q.value);
   };
   const pick = (slug, term) => {
-    box.hidden = true; q.blur();
+    box.hidden = true; q.blur(); closeSearch();
     const el = document.getElementById(slug);
     // buka accordion yang mengandung kata kunci
     const t = norm(term.trim().split(/\s+/)[0] || '');
@@ -156,7 +189,7 @@ function buildSearch(sections) {
     history.pushState(null, '', '#' + slug);
     goTo(slug);
   };
-  document.addEventListener('click', (e) => { if (!e.target.closest('.search')) box.hidden = true; });
+  document.addEventListener('click', (e) => { if (!e.target.closest('.search') && !e.target.closest('.bnav')) box.hidden = true; });
   document.addEventListener('keydown', (e) => {
     if (e.key === '/' && document.activeElement !== q && !/input|textarea/i.test(document.activeElement.tagName)) { e.preventDefault(); q.focus(); }
   });

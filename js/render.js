@@ -77,6 +77,7 @@ const B = {
           <div class="walk-nav">
             <button class="wbtn" data-prev aria-label="Sebelumnya">‹</button>
             <span class="walk-count"><b data-cur>1</b> / ${items.length}</span>
+            <span class="walk-dots" aria-hidden="true">${items.map((_, n) => `<i class="${n ? '' : 'on'}"></i>`).join('')}</span>
             <button class="wbtn" data-next aria-label="Berikutnya">›</button>
             <button class="wbtn zoom" data-zoomcur aria-label="Perbesar gambar">⤢</button>
           </div>
@@ -168,12 +169,17 @@ export function wire(root = document) {
     const slides = [...w.querySelectorAll('.phone-slide')];
     const steps = [...w.querySelectorAll('[data-step]')];
     const cur = w.querySelector('[data-cur]');
+    const dots = [...w.querySelectorAll('.walk-dots i')];
     let n = 0;
+    w.classList.add('is-first');
     const go = (k) => {
       n = (k + slides.length) % slides.length;
       slides.forEach((s, i) => s.classList.toggle('on', i === n));
       steps.forEach((s, i) => s.classList.toggle('on', i === n));
       cur.textContent = n + 1;
+      dots.forEach((d, i) => d.classList.toggle('on', i === n));
+      w.classList.toggle('is-first', n === 0);
+      w.classList.toggle('is-last', n === slides.length - 1);
     };
     w.querySelector('[data-prev]').onclick = () => go(n - 1);
     w.querySelector('[data-next]').onclick = () => go(n + 1);
@@ -187,14 +193,17 @@ export function wire(root = document) {
       if (e.key === 'ArrowLeft') go(n - 1);
     });
     const stage = w.querySelector('.phone');
-    let x0 = null;
-    stage.addEventListener('touchstart', (e) => (x0 = e.touches[0].clientX), { passive: true });
-    stage.addEventListener('touchend', (e) => {
+    let x0 = null, y0 = null;
+    w.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    w.addEventListener('touchend', (e) => {
       if (x0 == null) return;
-      const dx = e.changedTouches[0].clientX - x0;
-      if (Math.abs(dx) > 40) go(n + (dx < 0 ? 1 : -1));
+      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+        const k = n + (dx < 0 ? 1 : -1);
+        if (k >= 0 && k < slides.length) go(k);
+      }
       x0 = null;
-    });
+    }, { passive: true });
     stage.addEventListener('click', () => go(n + 1));
     w.querySelector('[data-zoomcur]').onclick = () => {
       const imgs = slides.map((s) => s.querySelector('img')).filter(Boolean);
@@ -222,7 +231,14 @@ export function lightbox() {
   lb.querySelector('.lb-x').onclick = close;
   lb.querySelector('.lb-p').onclick = (e) => { e.stopPropagation(); k = (k - 1 + list.length) % list.length; show(); };
   lb.querySelector('.lb-n').onclick = (e) => { e.stopPropagation(); k = (k + 1) % list.length; show(); };
-  lb.onclick = (e) => { if (e.target === lb) close(); };
+  lb.onclick = (e) => { if (e.target === lb || e.target.tagName === 'FIGURE') close(); };
+  let lx = null;
+  lb.addEventListener('touchstart', (e) => (lx = e.touches[0].clientX), { passive: true });
+  lb.addEventListener('touchend', (e) => {
+    if (lx == null || list.length < 2) return;
+    const dx = e.changedTouches[0].clientX - lx; lx = null;
+    if (Math.abs(dx) > 50) { k = (k + (dx < 0 ? 1 : -1) + list.length) % list.length; show(); }
+  }, { passive: true });
   document.addEventListener('keydown', (e) => {
     if (!lb.classList.contains('open')) return;
     if (e.key === 'Escape') close();

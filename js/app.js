@@ -1,5 +1,5 @@
-import { renderSection, sectionText, wire, lightbox, esc, md } from './render.js';
-import { loadGuide } from './data.js';
+import { renderSection, sectionText, wire, lightbox, esc, md } from './render.js?v=20261216a';
+import { loadGuide } from './data.js?v=20261216a';
 
 const $ = (s) => document.querySelector(s);
 const content = $('#content');

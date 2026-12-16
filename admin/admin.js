@@ -1,5 +1,5 @@
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
-import { renderSection, wire, lightbox, esc, asset } from '../js/render.js';
+import { renderSection, wire, lightbox, esc, asset } from '../js/render.js?v=20261216a';
 
 const CFG = window.GUIDE_CONFIG || {};
 const BUCKET = CFG.storageBucket || 'guide';

@@ -56,7 +56,7 @@
       "sort_order": 30,
       "published": true,
       "blocks": [
-        { "type": "steps", "style": "list", "aside": "img/ios-hand.webp", "items": [
+        { "type": "steps", "style": "list", "aside": "img/ios-install.svg", "items": [
           { "title": "Buka Safari di iPhone kamu", "text": "Dari Layar Utama, ketuk ikon Safari (kompas biru). Instalasi GODA **hanya bisa dilakukan lewat Safari**, bukan aplikasi lain." },
           { "title": "Ketik alamat aplikasi di address bar", "text": "Ketuk kolom pencarian, lalu masukkan:\nhttps://goda-resource.cloud/app/login" },
           { "title": "Buat shortcut di iPhone/iPad kamu", "text": "Setelah halaman berhasil terbuka di Safari, ketuk tombol **Share (Bagikan)**. Pilih menu **\"Add to Home Screen\"** (Tambah ke Layar Utama). Ketuk **Add (Tambah)** untuk menyimpan aplikasi ke layar utama perangkat." },

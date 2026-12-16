@@ -1,6 +1,6 @@
 # GODA Mobile Apps — Guidebook Online
 
-**Live:** https://hafidhizza06.github.io/goda-guidebook/  ·  **Admin:** https://hafidhizza06.github.io/goda-guidebook/admin/
+**Live:** https://goda-retail.github.io/guidebook/  ·  **Admin:** https://goda-retail.github.io/guidebook/admin/
 
 Hosting: **GitHub Pages** dari branch `gh-pages` (isi folder `public/`). Database & gambar: Supabase project *Cobain Dulu*.
 Update isi panduan cukup lewat panel admin — tidak perlu deploy ulang. Deploy ulang hanya kalau kode diubah: salin isi `public/` ke branch `gh-pages` lalu push.

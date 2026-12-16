@@ -23,6 +23,18 @@ function inline(s) {
   return t;
 }
 
+const COPY_ICON = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>';
+
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch {}
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;top:-1000px;opacity:0';
+    document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
+    const ok = document.execCommand('copy'); ta.remove(); return ok;
+  } catch { return false; }
+}
+
 // Markdown mini: paragraf, **tebal**, *miring*, `kode`, [link](url), list -, list 1., blok ```kode```
 export function md(src = '') {
   const lines = String(src).replace(/\r/g, '').split('\n');
@@ -32,7 +44,9 @@ export function md(src = '') {
     if (/^```/.test(l)) {
       const buf = []; i++;
       while (i < lines.length && !/^```/.test(lines[i])) buf.push(lines[i++]);
-      i++; out += `<pre class="code">${esc(buf.join('\n'))}</pre>`; continue;
+      i++;
+      out += `<div class="code-box"><button type="button" class="copy-btn" aria-label="Salin format">${COPY_ICON}<span>Salin</span></button><pre class="code">${esc(buf.join('\n'))}</pre></div>`;
+      continue;
     }
     if (/^\s*[-•]\s+/.test(l)) {
       out += '<ul>';
@@ -162,8 +176,21 @@ export function sectionText(s) {
   return parts.join(' \n ');
 }
 
-// Interaksi: walkthrough + lightbox. Panggil setelah render.
+// Interaksi: walkthrough + lightbox + tombol salin. Panggil setelah render.
 export function wire(root = document) {
+  root.querySelectorAll('.copy-btn').forEach((b) => {
+    if (b._wired) return; b._wired = true;
+    b.addEventListener('click', async (e) => {
+      e.preventDefault(); e.stopPropagation();
+      const text = b.parentElement.querySelector('pre').textContent;
+      const ok = await copyText(text);
+      const label = b.querySelector('span');
+      b.classList.toggle('done', ok);
+      label.textContent = ok ? 'Tersalin ✓' : 'Gagal, salin manual';
+      clearTimeout(b._t);
+      b._t = setTimeout(() => { b.classList.remove('done'); label.textContent = 'Salin'; }, 2000);
+    });
+  });
   root.querySelectorAll('[data-walk]').forEach((w) => {
     if (w._wired) return; w._wired = true;
     const slides = [...w.querySelectorAll('.phone-slide')];

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin · GODA Guidebook</title>
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="../config.js"></script>
+</head>
+<body class="admin">
+  <!-- LOGIN -->
+  <div id="loginView" class="login" hidden>
+    <form id="loginForm" class="login-card">
+      <img src="../img/logo.png" alt="" width="56" height="56">
+      <h1>Admin Guidebook</h1>
+      <p class="muted">Masuk dengan akun admin untuk mengubah isi panduan.</p>
+      <label>Email<input type="email" id="email" required autocomplete="username"></label>
+      <label>Password<input type="password" id="password" required autocomplete="current-password"></label>
+      <button class="btn-p" type="submit">Masuk</button>
+      <div class="err" id="loginErr"></div>
+    </form>
+  </div>
+
+  <!-- BELUM DIKONFIGURASI -->
+  <div id="setupView" class="login" hidden>
+    <div class="login-card">
+      <img src="../img/logo.png" alt="" width="56" height="56">
+      <h1>Backend belum disambungkan</h1>
+      <p class="muted">Isi <code>supabaseUrl</code> dan <code>supabaseAnonKey</code> di file <code>config.js</code>, lalu deploy ulang. Panduan langkah demi langkah ada di <code>README.md</code>.</p>
+      <a class="btn-p" href="../">Lihat guidebook</a>
+    </div>
+  </div>
+
+  <!-- APP -->
+  <div id="appView" class="adm" hidden>
+    <header class="adm-top">
+      <a class="brand" href="../" target="_blank"><img src="../img/logo.png" alt=""><span><b>GODA</b> Admin</span></a>
+      <span class="who" id="who"></span>
+      <button class="btn-s" id="metaBtn">⚙ Pengaturan situs</button>
+      <a class="btn-s" href="../" target="_blank">↗ Lihat situs</a>
+      <button class="btn-s" id="logoutBtn">Keluar</button>
+    </header>
+
+    <div class="adm-body">
+      <aside class="adm-list">
+        <div class="list-head">
+          <b>Bagian (section)</b>
+          <button class="btn-p sm" id="newBtn">+ Baru</button>
+        </div>
+        <div id="secList"></div>
+        <div class="seed" id="seedBox" hidden>
+          <p>Database masih kosong.</p>
+          <button class="btn-p" id="seedBtn">Impor isi awal dari content.json</button>
+        </div>
+      </aside>
+
+      <main class="adm-edit" id="editor">
+        <div class="placeholder">Pilih bagian di kiri untuk mulai mengedit.</div>
+      </main>
+
+      <section class="adm-preview">
+        <div class="pv-head"><b>Preview</b><span class="muted">tampilan seperti di situs</span></div>
+        <div class="pv" id="preview"></div>
+      </section>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

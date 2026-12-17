@@ -596,6 +596,14 @@
               "md": "**Solusi**\n- Tekan tombol **Salin** pada format di bawah.\n- Lengkapi datanya, lalu kirim ke Retail Specialist area kamu (lihat [Kontak](#kontak)).\n\n**Format**\n```\nPengajuan keluhan : [Unit tidak ditemukan/Unit bukan milik store ini/QR Code tidak tersedia]\n\nNomor dinamo : \nKode toko : \nKode dealer : \nType, warna : \n```"
             },
             {
+              "q": "Perpindahan / Hapus Stok",
+              "md": "Unit yang sudah di-Sell In di satu toko bisa dipindahkan ke toko lain **under dealer yang sama** dengan cara hapus stok terlebih dahulu.\n\n**Langkah**\n1. **Scan** unit terlebih dahulu.\n2. Pastikan unit berstatus **Unit In Stock**.\n3. Scroll ke bawah dan klik **Hapus Stock**.\n4. Unit yang sudah dihapus stok akan berstatus **Available from ERP** dan bisa di-scan **Sell In** di toko lain under dealer yang sama.",
+              "images": [
+                "img/kendala-hapusstok-1.webp",
+                "img/kendala-hapusstok-2.webp"
+              ]
+            },
+            {
               "q": "Sell Out Invalid (GPS invalid)",
               "md": "Jika GPS invalid, ada tiga kemungkinan:\n- Scan dilakukan di luar radius toko yang sudah ditetapkan.\n- GPS device tidak akurat.\n- Titik koordinat salah setting.\n\nSaat Sell Out Invalid, **penjualan tetap dihitung**, namun komisinya menjadi Invalid.\n\n**Solusi**\n- Klik menu **Komisi**, lalu pilih transaksi untuk **Ajukan Review Poin Invalid**.\n- Lampirkan bukti: Foto Unit + Customer, KTP Customer & Nomor Dinamo unit.\n- Kirim dan tunggu review dari tim Backend GODA.",
               "images": [

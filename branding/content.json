@@ -99,11 +99,121 @@
       ]
     },
     {
+      "slug": "contoh",
+      "title": "Contoh Hasil Branding",
+      "category": "Pengenalan",
+      "icon": "📷",
+      "sort_order": 20,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Foto nyata proyek branding GODA dari Guidebook Retail 2026, sebagai gambaran hasil akhir setiap jenis support. Ketuk foto untuk memperbesar."
+        },
+        {
+          "type": "gallery",
+          "variant": "plain",
+          "heading": "Goda Store — sebelum renovasi",
+          "items": [
+            {
+              "image": "img/store-before-1.webp",
+              "caption": "Interior sebelum renovasi"
+            },
+            {
+              "image": "img/store-before-2.webp",
+              "caption": "Lantai dan pintu lipat sebelum renovasi"
+            },
+            {
+              "image": "img/store-before-3.webp",
+              "caption": "Tampak luar sebelum renovasi"
+            },
+            {
+              "image": "img/store-before-4.webp",
+              "caption": "Ruang kosong sebelum renovasi"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "variant": "plain",
+          "heading": "Goda Store — setelah renovasi",
+          "items": [
+            {
+              "image": "img/store-after-1.webp",
+              "caption": "Fasad dengan papan nama GODA"
+            },
+            {
+              "image": "img/store-after-2.webp",
+              "caption": "Neon light GODA dan area display"
+            },
+            {
+              "image": "img/store-after-3.webp",
+              "caption": "Display unit dan light box"
+            },
+            {
+              "image": "img/store-after-4.webp",
+              "caption": "Lantai berpenanda display unit"
+            },
+            {
+              "image": "img/store-after-5.webp",
+              "caption": "Barisan unit dan light box"
+            },
+            {
+              "image": "img/store-after-6.webp",
+              "caption": "Showroom setelah renovasi"
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "heading": "Elemen branding Goda Store",
+          "image": "img/properti-detail.webp",
+          "caption": "Detail properti showroom Goda Store",
+          "md": "Kode elemen yang dipakai pada desain dan BoQ:\n- **Papan Nama (FG)**: fasad utama berlogo GODA.\n- **Light Box (DX)**: materi promosi bercahaya di dinding.\n- **Logo Goda (BF)**: logo dinding interior.\n- **Neon Light (DG 01)**: lampu garis bertuliskan GODA.\n- **Neon Light (DG 02)**: lampu garis keunggulan produk.\n- **Akrilik Gantung (YK 01)**: panel akrilik berlogo GODA."
+        },
+        {
+          "type": "gallery",
+          "variant": "plain",
+          "heading": "Papan Nama / Shop Sign — before & after",
+          "items": [
+            {
+              "image": "img/papan-before.webp",
+              "caption": "Sebelum pemasangan papan nama"
+            },
+            {
+              "image": "img/papan-after.webp",
+              "caption": "Setelah pemasangan papan nama GODA"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "variant": "plain",
+          "heading": "Goda Area — sebelum & sesudah",
+          "items": [
+            {
+              "image": "img/area-before.webp",
+              "caption": "Area kosong sebelum pemasangan"
+            },
+            {
+              "image": "img/area-after.webp",
+              "caption": "Panggung Goda Area setelah pemasangan"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "img/area-hero.webp",
+          "caption": "Goda Area: panggung display maksimal 5 unit dengan backdrop dan lightbox"
+        }
+      ]
+    },
+    {
       "slug": "alur-ruko",
       "title": "Alur Pemeriksaan Lokasi",
       "category": "Pemilihan Ruko",
       "icon": "🧭",
-      "sort_order": 20,
+      "sort_order": 30,
       "published": true,
       "blocks": [
         {
@@ -182,7 +292,7 @@
       "title": "Kriteria per Jenis Support",
       "category": "Pemilihan Ruko",
       "icon": "✅",
-      "sort_order": 30,
+      "sort_order": 40,
       "published": true,
       "blocks": [
         {
@@ -374,7 +484,7 @@
       "title": "Kondisi Bangunan",
       "category": "Pemilihan Ruko",
       "icon": "🧱",
-      "sort_order": 40,
+      "sort_order": 50,
       "published": true,
       "blocks": [
         {
@@ -431,7 +541,7 @@
       "title": "Standar Daya Listrik",
       "category": "Pemilihan Ruko",
       "icon": "⚡",
-      "sort_order": 50,
+      "sort_order": 60,
       "published": true,
       "blocks": [
         {
@@ -484,7 +594,7 @@
       "title": "Grading Goda Store",
       "category": "Pemilihan Ruko",
       "icon": "🏅",
-      "sort_order": 60,
+      "sort_order": 70,
       "published": true,
       "blocks": [
         {
@@ -618,6 +728,80 @@
           "note": null
         },
         {
+          "type": "table",
+          "heading": "Perbandingan grading 2026 vs 2027",
+          "head": [
+            "Aspek",
+            "Guidebook 2026 (lama)",
+            "Guidebook 2027 (berlaku)"
+          ],
+          "rows": [
+            [
+              "Fungsi grading",
+              "Menilai **toko yang sudah beroperasi**, untuk menentukan support bulanan.",
+              "Menilai **calon lokasi** Goda Store, untuk menentukan konsep desain."
+            ],
+            [
+              "Kapan dinilai",
+              "Mulai **3 bulan setelah grand opening**, lalu setiap bulan.",
+              "Saat pemeriksaan awal lokasi, sebelum renovasi."
+            ],
+            [
+              "Indikator",
+              "6 indikator: Komitmen Brand, Performa Penjualan, Kualitas Toko & Branding, Building Quality Check, Disiplin Operasional, Aktivitas & Visibilitas Lokal.",
+              "3 indikator: Traffic (35%), Potensi Penjualan (35%), UMK kota/kabupaten (30%)."
+            ],
+            [
+              "Cara skor",
+              "Checklist per kriteria, poin dijumlah sampai maksimal 100.",
+              "Nilai 0–100 per indikator, lalu dibobot."
+            ],
+            [
+              "Batas grade",
+              "A 85–100 · B 70–84 · C 55–69 · D di bawah 55",
+              "**Sama**: A 85–100 · B 70–84 · C 55–69 · D di bawah 55"
+            ],
+            [
+              "Hasil grade",
+              "Jadwal **support bertahap** (kaos, brosur, banner, katalog, tenda, balon gate, panggung, neon box, Goda Area, KOL). Grade D mendapat surat peringatan sampai pencopotan atribut.",
+              "**Konsep desain**: sisa 2026 semua grade sama; mulai 2027 Grade A–B Flagship, Grade C–D Standard."
+            ],
+            [
+              "Konsistensi",
+              "Support hanya diberikan bila grade sama **3 bulan berturut-turut**. Naik/turun grade = hitungan diulang.",
+              "Tidak ada aturan konsistensi bulanan."
+            ],
+            [
+              "Daya beli wilayah",
+              "Tidak dinilai.",
+              "**UMK** dinilai: di bawah Rp3,5 juta = skor terendah."
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "faq",
+          "heading": "Arsip grading Official Store 2026 (pembanding)",
+          "items": [
+            {
+              "q": "Indikator 1–3: Komitmen Brand, Performa Penjualan, Kualitas Toko",
+              "md": "**1. Komitmen Brand (21 poin)**\n- Kelengkapan stok GODA (8): 100% produk GODA dan tipe lengkap (sepeda > 5, motor > 2), atau ada unit brand lain.\n- Jumlah total stok GODA (8): ideal 60% dari luas toko (≥ 60%, 50–59%, 40–49%, < 40%).\n- Kepatuhan program pusat (5): aktif atau pasif.\n\n**2. Performa Penjualan (25 poin)**\n- Volume penjualan GODA per bulan (20): ≥ 40, 30–40, 20–30, 10–20, < 10 unit.\n- Kerja sama pembiayaan/leasing (5): ≥ 3, 2, 0 leasing.\n\n**3. Kualitas Toko & Branding (30 poin)**\n- Rata-rata traffic 10 menit (4): motor ≥ 200 / 180–199 / 160–179 / ≤ 160; mobil ≥ 60 / 55–60 / 50–55 / ≤ 50.\n- Kecepatan kendaraan (4): motor ≤ 40 / 40–60 / ≥ 60 km/jam; mobil ≤ 30 / 30–50 / ≥ 50 km/jam.\n- Toko aktif radius 100 m (6): ≥ 50, 30–50, 15–30, ≤ 15.\n- Cluster perumahan 2 km (6): ≥ 8, 4–8, ≤ 4.\n- Pusat keramaian 1 km (4,5): Kategori A 1,5/checklist (pasar besar, mall, pusat kota), B 1/checklist (pusat pemerintahan, kuliner terkenal, zona sekolah), C 0,5/checklist (pusat perkantoran, lokasi padat, ibadah besar).\n- Jarak pintu toko ke jalan raya (3): ≤ 3, 3–5, ≥ 5 m.\n- View papan nama terhalang (5): tidak terhalang sampai tidak terlihat sama sekali.\n- Kondisi jalan depan toko (6): dikurangi bila jalan satu arah, jalan desa, separator, tidak rata, macet parah, atau rawan banjir.\n- Bonus exposure (2 + 2 + 2): dekat lampu lalu lintas/persimpangan, dekat objek wisata, dilewati angkutan umum."
+            },
+            {
+              "q": "Indikator 4–6: Kondisi Bangunan, Disiplin Operasional, Aktivitas Lokal",
+              "md": "**4. Building Quality Check (10 poin)**\n- Ada kebocoran (2), kondisi tembok (2), perlu ganti plafon (3), perlu ganti keramik (3).\n\n**5. Disiplin Operasional (15 poin)**\n- Update foto & stok setiap minggu (3).\n- Respons komunikasi ke tim retail (4).\n- Ikut training sesuai jadwal (4).\n- Akun sosmed & Maps toko aktif: FB, TikTok, IG, Maps (4).\n\n**6. Aktivitas & Visibilitas Lokal (19 poin)**\n- Konten media sosial (3): ≥ 10, 6–10, < 6 share/bulan.\n- Aktivitas offline: mini event, sebar brosur, CFD (4): ≥ 3, 1, 0 per bulan.\n- Aktivitas online: live, promo, broadcast (4): ≥ 10, 6–9, < 6 per bulan.\n- Kebersihan & kreativitas foto (4).\n\nCatatan: penilaian berdasarkan kondisi aktual dan bukti yang valid."
+            },
+            {
+              "q": "Support per grade dan aturan konsistensi 2026",
+              "md": "**Grade A (85–100)**: 3 bulan stabil kaos ×3, brosur, banner, katalog, tenda → bulan 4 balon gate → bulan 5 panggung display outdoor → bulan 6 neon box 2 sisi → bulan 7 Goda Area indoor → bulan 8 KOL visit + event.\n**Grade B (70–84)**: 3 bulan stabil kaos ×2, brosur, banner → bulan 4 katalog → bulan 5 tenda.\n**Grade C (55–69)**: 3 bulan stabil brosur, banner → bulan 4 katalog.\n**Grade D (< 55)**: surat pemberitahuan → teguran → teguran II → pencopotan atribut Official Store.\n\n**Aturan wajib**\n- Support hanya diberikan bila grade sama minimal 3 bulan berturut-turut.\n- Grade naik/turun sebelum milestone = hitungan diulang dari bulan ke-0.\n- Tidak ada akumulasi progres antar grade.\n- Neon box, Goda Area, dan KOL maksimal 1× per tahun per toko.\n- Support tidak bisa diuangkan atau dipindahtangankan.\n\n**Contoh**: B-B-B lalu A → dapat support B di bulan 4 dan mulai hitung bulan 1 Grade A. A-B-A → reset terus, belum dapat support."
+            },
+            {
+              "q": "Grading Papan Nama 2026 vs syarat 2027",
+              "md": "**2026**: toko papan nama dinilai 100 poin.\n- Komitmen Brand (33): stok all brand, persentase stok GODA terdisplay, posisi display GODA.\n- Performa Penjualan 3 bulan (25): volume all brand dan porsi GODA (minimal 15 unit baru dihitung).\n- Kualitas Toko & Branding (22): lokasi potensial, luas parkir, luas shopsign.\n- Disiplin Operasional (20): update foto stok, respons, training.\n\n**2027 (berlaku)**: tidak ada skor; syaratnya penjualan GODA minimum **15 unit/bulan**, signage minimum **1,5 × 3 m**, terlihat dari jalan, dan daya minimum 1.200 VA. Lihat [Kriteria per Jenis Support](#kriteria)."
+            }
+          ]
+        },
+        {
           "type": "callout",
           "tone": "info",
           "title": "Sumber UMK",
@@ -636,7 +820,7 @@
       "title": "Standar Service Center",
       "category": "Pemilihan Ruko",
       "icon": "🔧",
-      "sort_order": 70,
+      "sort_order": 80,
       "published": true,
       "blocks": [
         {
@@ -918,7 +1102,7 @@
       "title": "Form Pemeriksaan Awal Lokasi",
       "category": "Pemilihan Ruko",
       "icon": "📝",
-      "sort_order": 80,
+      "sort_order": 90,
       "published": true,
       "blocks": [
         {
@@ -936,7 +1120,7 @@
       "title": "Persiapan Survei",
       "category": "Pengukuran Ruko",
       "icon": "🧰",
-      "sort_order": 90,
+      "sort_order": 100,
       "published": true,
       "blocks": [
         {
@@ -1050,7 +1234,7 @@
       "title": "Metode Dasar Pengukuran",
       "category": "Pengukuran Ruko",
       "icon": "📐",
-      "sort_order": 100,
+      "sort_order": 110,
       "published": true,
       "blocks": [
         {
@@ -1109,7 +1293,7 @@
       "title": "Dimensi Bangunan & Ruang",
       "category": "Pengukuran Ruko",
       "icon": "📏",
-      "sort_order": 110,
+      "sort_order": 120,
       "published": true,
       "blocks": [
         {
@@ -1195,7 +1379,7 @@
       "title": "Kolom, Tangga & Level Lantai",
       "category": "Pengukuran Ruko",
       "icon": "🏛️",
-      "sort_order": 120,
+      "sort_order": 130,
       "published": true,
       "blocks": [
         {
@@ -1279,7 +1463,7 @@
       "title": "Pintu, Jendela & Fasad",
       "category": "Pengukuran Ruko",
       "icon": "🚪",
-      "sort_order": 130,
+      "sort_order": 140,
       "published": true,
       "blocks": [
         {
@@ -1347,7 +1531,7 @@
       "title": "Utilitas & Kondisi Eksisting",
       "category": "Pengukuran Ruko",
       "icon": "🔌",
-      "sort_order": 140,
+      "sort_order": 150,
       "published": true,
       "blocks": [
         {
@@ -1402,7 +1586,7 @@
       "title": "Dokumentasi Foto & Video",
       "category": "Pengukuran Ruko",
       "icon": "📸",
-      "sort_order": 150,
+      "sort_order": 160,
       "published": true,
       "blocks": [
         {
@@ -1503,7 +1687,7 @@
       "title": "Denah Hasil Pengukuran",
       "category": "Pengukuran Ruko",
       "icon": "🗺️",
-      "sort_order": 160,
+      "sort_order": 170,
       "published": true,
       "blocks": [
         {
@@ -1544,7 +1728,7 @@
       "title": "Checklist Hasil Survei",
       "category": "Pengukuran Ruko",
       "icon": "☑️",
-      "sort_order": 170,
+      "sort_order": 180,
       "published": true,
       "blocks": [
         {
@@ -1580,7 +1764,7 @@
       "title": "Batas Tambahan Budget per Proyek",
       "category": "Budget Renovasi",
       "icon": "💰",
-      "sort_order": 180,
+      "sort_order": 190,
       "published": true,
       "blocks": [
         {
@@ -1631,7 +1815,7 @@
       "title": "Dasar Penilaian sebelum SPK",
       "category": "Budget Renovasi",
       "icon": "📄",
-      "sort_order": 190,
+      "sort_order": 200,
       "published": true,
       "blocks": [
         {
@@ -1669,7 +1853,7 @@
       "title": "Tiga Kasus Lapangan",
       "category": "Budget Renovasi",
       "icon": "🧩",
-      "sort_order": 200,
+      "sort_order": 210,
       "published": true,
       "blocks": [
         {
@@ -1700,7 +1884,7 @@
       "title": "Keputusan Retail per Item",
       "category": "Budget Renovasi",
       "icon": "⚖️",
-      "sort_order": 210,
+      "sort_order": 220,
       "published": true,
       "blocks": [
         {
@@ -1735,7 +1919,7 @@
       "title": "Dari Pengajuan hingga Pembayaran",
       "category": "Budget Renovasi",
       "icon": "🔁",
-      "sort_order": 220,
+      "sort_order": 230,
       "published": true,
       "blocks": [
         {
@@ -1773,7 +1957,7 @@
       "title": "Form Perubahan Pekerjaan",
       "category": "Budget Renovasi",
       "icon": "🧾",
-      "sort_order": 230,
+      "sort_order": 240,
       "published": true,
       "blocks": [
         {
@@ -1791,7 +1975,7 @@
       "title": "Penerapan Standar",
       "category": "Budget Renovasi",
       "icon": "📌",
-      "sort_order": 240,
+      "sort_order": 250,
       "published": true,
       "blocks": [
         {

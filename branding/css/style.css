@@ -440,10 +440,8 @@ mark { background: #ffd8b0; color: #2a1d16; border-radius: 3px; padding: 0 2px; 
 }
 
 /* ===== Guidebook Branding: blok tambahan ===== */
-.store-art { bottom: 26px; }
 .gallery.v-plain.n-2 { grid-template-columns: 1fr 1fr; }
 .b-features .features { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
-.store-art img { width: 380px; border: 0; background: transparent; box-shadow: none; border-radius: 0; filter: drop-shadow(0 30px 40px rgba(80,20,0,.35)); transform: none !important; margin: 0 !important; }
 
 .tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
 .tbl { width: 100%; border-collapse: collapse; font-size: 14.5px; }
@@ -563,3 +561,15 @@ figure.single img, .gallery.v-plain img { background: #fff; }
 .gallery.v-plain.n-6 { grid-template-columns: repeat(3, 1fr); }
 .split { grid-template-columns: 1fr 380px; }
 @media (max-width: 960px) { .split { grid-template-columns: 1fr; } }
+.hero:has(.store-art) .hero-inner { padding-right: 540px; }
+.store-art { top: 50%; bottom: auto; transform: translateY(-50%); }
+.store-art figure { margin: 0; position: relative; transform: rotate(1.5deg); }
+.store-art img { width: 500px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 22px; border: 6px solid rgba(255,255,255,.95); background: #fff; box-shadow: 0 40px 70px -24px rgba(70,15,0,.65); transform: none !important; margin: 0 !important; }
+.store-art figcaption { position: absolute; left: 18px; bottom: -14px; background: #fff; color: var(--o1); font-size: 13px; font-weight: 500; padding: 6px 12px; border-radius: 999px; box-shadow: 0 8px 20px -8px rgba(70,15,0,.5); }
+@media (max-width: 1240px) { .hero:has(.store-art) .hero-inner { padding-right: 440px; } .store-art img { width: 400px; } }
+@media (max-width: 1100px) {
+  .hero:has(.store-art) .hero-inner { padding-right: 0; }
+  .hero-art.store-art { display: block; position: relative; right: auto; top: auto; transform: none; max-width: 640px; margin: 28px auto 6px; }
+  .store-art figure { transform: none; }
+  .store-art img { width: 100%; }
+}

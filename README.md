@@ -94,3 +94,10 @@ Jenis tampilan blok **Langkah-langkah**:
   Selama itu, website tetap tampil memakai salinan terakhir di browser pengunjung atau `content.json`.
 - Kalau isi di admin sudah banyak berubah, sesekali perbarui `content.json` sebagai cadangan (opsional).
 - Preview lokal: `cd public && python3 -m http.server 8000` lalu buka `http://localhost:8000`.
+
+---
+
+## Guidebook Branding Retail
+
+Folder `public/branding/` → **https://goda-retail.github.io/guidebook/branding/**
+Isi ada di `public/branding/content.json` (pemilihan ruko, pengukuran, budget renovasi). Situs statis, belum memakai Supabase.

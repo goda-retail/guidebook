@@ -1,0 +1,1750 @@
+{
+  "meta": {
+    "title": "Branding Retail",
+    "kicker": "Guidebook · Retail Development",
+    "tagline": "Pemilihan ruko, pengukuran, dan budget renovasi branding GODA",
+    "intro": "Panduan kerja Tim Area dan Tim Retail untuk proyek branding GODA: memilih lokasi yang layak, mengukur dan mendokumentasikan ruko, sampai mengendalikan budget tambahan renovasi.",
+    "footer": "GODA · Safer Smart EV — Retail Development"
+  },
+  "sections": [
+    {
+      "slug": "tentang",
+      "title": "Tentang Guidebook Ini",
+      "category": "Pengenalan",
+      "icon": "📘",
+      "sort_order": 10,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Guidebook ini menyatukan tiga pedoman kerja Tim Retail dan Tim Area dalam proyek branding toko GODA, dari memilih lokasi sampai menutup tagihan renovasi:"
+        },
+        {
+          "type": "features",
+          "items": [
+            {
+              "icon": "🏪",
+              "title": "Pemilihan Ruko",
+              "text": "Kriteria kelayakan lokasi untuk setiap jenis support, kondisi bangunan, daya listrik, dan grading Goda Store."
+            },
+            {
+              "icon": "📐",
+              "title": "Pengukuran Ruko",
+              "text": "Cara survei, mengukur, mendokumentasikan, dan menyusun denah kondisi eksisting."
+            },
+            {
+              "icon": "💰",
+              "title": "Budget Renovasi",
+              "text": "Batas tambahan biaya per proyek, cara menilai pekerjaan tambahan, dan alur sampai pembayaran."
+            },
+            {
+              "icon": "🧮",
+              "title": "Alat Bantu Interaktif",
+              "text": "Cek kelayakan lokasi, kalkulator grade, kalkulator plafon, dan checklist survei yang bisa dicentang."
+            }
+          ]
+        },
+        {
+          "type": "features",
+          "heading": "Empat jenis support branding",
+          "items": [
+            {
+              "icon": "🏬",
+              "title": "Goda Store",
+              "text": "Official store GODA. Minimum 4 × 8 m, daya 2.200 VA."
+            },
+            {
+              "icon": "🪧",
+              "title": "Papan Nama / Shop Sign",
+              "text": "Papan nama GODA di toko mix brand. Penjualan minimum 15 unit/bulan."
+            },
+            {
+              "icon": "🔧",
+              "title": "Service Center",
+              "text": "Bengkel resmi GODA, Tipe A (Experience) dan Tipe B (Standard). Daya 4.400 VA."
+            },
+            {
+              "icon": "🛵",
+              "title": "Goda Area",
+              "text": "Panggung display maksimal 5 unit di toko. Area kosong minimum 5 × 2 m."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "style": "list",
+          "heading": "Alur besar proyek branding",
+          "aside": null,
+          "items": [
+            {
+              "title": "Pilih ruko",
+              "text": "Periksa kelayakan calon lokasi sesuai jenis support. Lihat [Kriteria per Jenis Support](#kriteria)."
+            },
+            {
+              "title": "Ukur dan dokumentasikan",
+              "text": "Survei kondisi eksisting, buat denah ukur, foto, dan video. Lihat [Persiapan Survei](#persiapan)."
+            },
+            {
+              "title": "Kendalikan budget renovasi",
+              "text": "Nilai setiap pekerjaan tambahan terhadap plafon proyek sebelum vendor bekerja. Lihat [Batas Tambahan Budget](#plafon)."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Status dokumen",
+          "md": "Standar tambahan biaya renovasi masih berupa **usulan untuk pengesahan manajemen**, dan Guidebook Pengukuran berstatus **Draft 02 (11 November 2026)**. Bobot dan batas skor grading Goda Store juga masih usulan. Ikuti keputusan terbaru dari Retail Development bila ada perbedaan."
+        }
+      ]
+    },
+    {
+      "slug": "alur-ruko",
+      "title": "Alur Pemeriksaan Lokasi",
+      "category": "Pemilihan Ruko",
+      "icon": "🧭",
+      "sort_order": 20,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Workbook pemilihan ruko dipakai Tim Area untuk **pemeriksaan awal kelayakan lokasi** dealer/distributor, supaya proses pengumpulan informasi untuk keempat jenis support seragam."
+        },
+        {
+          "type": "steps",
+          "style": "list",
+          "heading": null,
+          "aside": null,
+          "items": [
+            {
+              "title": "Pilih jenis support",
+              "text": "Goda Store, Papan Nama / Shop Sign, Service Center (Tipe A/B), atau Goda Area."
+            },
+            {
+              "title": "Lengkapi identitas lokasi",
+              "text": "Nama dealer/distributor, nama toko, alamat, kota/area, PIC Tim Area, dan tanggal pemeriksaan."
+            },
+            {
+              "title": "Periksa kriteria",
+              "text": "Cocokkan kondisi aktual dengan [kriteria jenis support](#kriteria), [kondisi bangunan](#kondisi), dan [daya listrik](#listrik)."
+            },
+            {
+              "title": "Isi status dan catatan",
+              "text": "Beri status pemeriksaan dan catatan tindak lanjut untuk setiap kekurangan."
+            },
+            {
+              "title": "Kirim untuk evaluasi",
+              "text": "Kirim hasil pemeriksaan ke tim Goda. Pengukuran rinci, foto, dan video mengikuti bagian [Pengukuran Ruko](#persiapan)."
+            }
+          ]
+        },
+        {
+          "type": "status",
+          "items": [
+            {
+              "tone": "ok",
+              "title": "Layak",
+              "text": "Memenuhi kriteria yang sudah ditetapkan."
+            },
+            {
+              "tone": "warn",
+              "title": "Perlu Perbaikan",
+              "text": "Dapat ditindaklanjuti, tetapi ada kekurangan."
+            },
+            {
+              "tone": "danger",
+              "title": "Tidak Layak",
+              "text": "Tidak memenuhi kriteria wajib."
+            },
+            {
+              "tone": "info",
+              "title": "Belum Dicek",
+              "text": "Pemeriksaan belum dilakukan."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Penting",
+          "md": "Status dari Tim Area adalah **hasil pemeriksaan awal**, bukan persetujuan final renovasi atau branding. Keputusan akhir mengikuti evaluasi dan approval internal Goda.\n\nKriteria yang tertulis **belum ditetapkan** tidak boleh diasumsikan sendiri oleh Tim Area."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Format ukuran",
+          "md": "Dimensi selalu ditulis **LEBAR DEPAN × PANJANG KE BELAKANG**. Ukur dimensi aktual, jangan hanya mengandalkan informasi lisan."
+        }
+      ]
+    },
+    {
+      "slug": "kriteria",
+      "title": "Kriteria per Jenis Support",
+      "category": "Pemilihan Ruko",
+      "icon": "✅",
+      "sort_order": 30,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Pilih jenis support untuk melihat ketentuannya, atau isi data lokasi di **Cek Cepat Kelayakan** untuk melihat support mana yang memenuhi syarat dasar."
+        },
+        {
+          "type": "tabs",
+          "items": [
+            {
+              "label": "Goda Store",
+              "icon": "🏬",
+              "rows": [
+                [
+                  "Dimensi",
+                  "Minimum lebar depan 4 m × panjang ke belakang 8 m (32 m²).",
+                  "Ukuran harus aktual."
+                ],
+                [
+                  "Listrik",
+                  "Daya minimum 2.200 VA.",
+                  "Pastikan daya terpasang, bukan perkiraan."
+                ],
+                [
+                  "Grade",
+                  "Grade A/B/C/D berdasarkan traffic dan potensi.",
+                  "Lihat [Grading Goda Store](#grading)."
+                ],
+                [
+                  "Desain 2026",
+                  "Sisa tahun 2026: seluruh grade memakai desain yang sama.",
+                  "Belum ada pembedaan desain per grade."
+                ],
+                [
+                  "Desain 2027",
+                  "Mulai 2027: Grade A–B Flagship, Grade C–D Standard.",
+                  "Minimum dimensi tetap 4 × 8 m."
+                ],
+                [
+                  "Kondisi bangunan",
+                  "Dinding luar tembok permanen, lantai baik, plafon/atap tidak bocor.",
+                  "Lihat [Kondisi Bangunan](#kondisi)."
+                ]
+              ]
+            },
+            {
+              "label": "Papan Nama",
+              "icon": "🪧",
+              "rows": [
+                [
+                  "Dimensi ruko",
+                  "Tidak ada ukuran minimum ruko.",
+                  "—"
+                ],
+                [
+                  "Penjualan",
+                  "Rata-rata penjualan produk Goda minimum **15 unit/bulan**.",
+                  "Wajib melampirkan rekap penjualan bulanan."
+                ],
+                [
+                  "Ukuran signage",
+                  "Tinggi minimum 1,5 m × lebar minimum 3 m.",
+                  "Wajib"
+                ],
+                [
+                  "Visibilitas fasad",
+                  "Papan nama terlihat jelas dari arah jalan, tidak tertutup pohon atau papan nama lain.",
+                  "Wajib"
+                ],
+                [
+                  "Listrik",
+                  "Daya minimum 1.200 VA.",
+                  "—"
+                ]
+              ]
+            },
+            {
+              "label": "Service Center A",
+              "icon": "🔧",
+              "rows": [
+                [
+                  "Konsep",
+                  "Experience Service Centre (Flagship).",
+                  "Kota besar / pusat aktivitas."
+                ],
+                [
+                  "Dimensi",
+                  "Lebar depan **lebih dari 8 m** × panjang **lebih dari 8 m** (lebih dari 64 m²).",
+                  "Wajib"
+                ],
+                [
+                  "Kamar mandi",
+                  "Wajib tersedia.",
+                  "Wajib"
+                ],
+                [
+                  "Listrik",
+                  "Daya minimum 4.400 VA.",
+                  "Wajib"
+                ],
+                [
+                  "Layout/zonasi",
+                  "Tidak perlu disiapkan dealer, dibuat oleh tim Goda.",
+                  "—"
+                ],
+                [
+                  "Fasilitas",
+                  "Service, display, test drive, sparepart, merchandise, aksesoris, customer lounge.",
+                  "Lihat [Service Center](#service-center)."
+                ]
+              ]
+            },
+            {
+              "label": "Service Center B",
+              "icon": "🛠️",
+              "rows": [
+                [
+                  "Konsep",
+                  "Standard Service Centre (Support).",
+                  "Kota berkembang / second tier."
+                ],
+                [
+                  "Dimensi",
+                  "Lebar depan **lebih dari 5 m** × panjang **lebih dari 8 m** (lebih dari 40 m²).",
+                  "Wajib"
+                ],
+                [
+                  "Kamar mandi",
+                  "Wajib tersedia.",
+                  "Wajib"
+                ],
+                [
+                  "Listrik",
+                  "Daya minimum 4.400 VA.",
+                  "Wajib"
+                ],
+                [
+                  "Layout/zonasi",
+                  "Tidak perlu disiapkan dealer, dibuat oleh tim Goda.",
+                  "—"
+                ],
+                [
+                  "Fasilitas",
+                  "Service, sparepart, test drive, merchandise standard.",
+                  "Lihat [Service Center](#service-center)."
+                ]
+              ]
+            },
+            {
+              "label": "Goda Area",
+              "icon": "🛵",
+              "rows": [
+                [
+                  "Dimensi ruko",
+                  "Tidak ada ukuran minimum ruko.",
+                  "Kelayakan dinilai dari kondisi aktual."
+                ],
+                [
+                  "Area panggung",
+                  "Area kosong minimum 5 × 2 m untuk display maksimal 5 unit.",
+                  "Wajib"
+                ],
+                [
+                  "Dinding belakang",
+                  "Polos, tanpa elemen visual yang mengganggu branding.",
+                  "Wajib"
+                ],
+                [
+                  "Eksklusivitas",
+                  "Tidak boleh ada branding Goda lain: Papan Nama, Goda Store, atau Service Center.",
+                  "Wajib"
+                ],
+                [
+                  "Listrik",
+                  "Daya minimum 1.200 VA.",
+                  "—"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "sitecheck"
+        }
+      ]
+    },
+    {
+      "slug": "kondisi",
+      "title": "Kondisi Bangunan",
+      "category": "Pemilihan Ruko",
+      "icon": "🧱",
+      "sort_order": 40,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Untuk **Goda Store** dan **Service Center**, kondisi fisik bangunan wajib diperiksa selain ukuran dan daya listrik."
+        },
+        {
+          "type": "table",
+          "heading": null,
+          "head": [
+            "Elemen",
+            "Ketentuan",
+            "Berlaku untuk"
+          ],
+          "rows": [
+            [
+              "Dinding",
+              "Dinding bagian luar wajib tembok permanen. Seng atau tripleks tidak diperbolehkan. Partisi interior boleh.",
+              "Goda Store, Service Center"
+            ],
+            [
+              "Lantai",
+              "Kondisi baik dan rata, tidak ada retak atau pecah yang signifikan.",
+              "Goda Store, Service Center"
+            ],
+            [
+              "Plafon",
+              "Tidak bocor, tidak berlubang, tidak ada bekas rembesan.",
+              "Goda Store, Service Center"
+            ],
+            [
+              "Atap",
+              "Dalam kondisi baik dan tidak bocor.",
+              "Goda Store, Service Center"
+            ],
+            [
+              "Dak beton",
+              "Boleh tanpa plafon, selama dak kedap air, tidak bocor, dan tidak ada noda atau bekas rembesan.",
+              "Goda Store, Service Center"
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Tidak lolos",
+          "md": "Dinding luar dari **seng atau tripleks**, plafon/dak yang **bocor atau ada bekas rembesan**, dan lantai yang **banyak pecah** membuat lokasi tidak memenuhi kriteria wajib."
+        }
+      ]
+    },
+    {
+      "slug": "listrik",
+      "title": "Standar Daya Listrik",
+      "category": "Pemilihan Ruko",
+      "icon": "⚡",
+      "sort_order": 50,
+      "published": true,
+      "blocks": [
+        {
+          "type": "table",
+          "heading": null,
+          "head": [
+            "Jenis support",
+            "Daya minimum",
+            "Keterangan"
+          ],
+          "rows": [
+            [
+              "Goda Store",
+              "**2.200 VA**",
+              "Berlaku untuk seluruh Grade A–D."
+            ],
+            [
+              "Papan Nama / Shop Sign",
+              "**1.200 VA**",
+              "Toko mix brand dengan dukungan Papan Nama."
+            ],
+            [
+              "Service Center Tipe A",
+              "**4.400 VA**",
+              "Kamar mandi wajib."
+            ],
+            [
+              "Service Center Tipe B",
+              "**4.400 VA**",
+              "Kamar mandi wajib."
+            ],
+            [
+              "Goda Area",
+              "**1.200 VA**",
+              "Panggung display maksimal 5 unit."
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Tips",
+          "md": "Catat daya yang **terpasang** sesuai yang tertera di meter listrik, bukan perkiraan pemilik. Jangan membuka panel listrik saat survei."
+        }
+      ]
+    },
+    {
+      "slug": "grading",
+      "title": "Grading Goda Store",
+      "category": "Pemilihan Ruko",
+      "icon": "🏅",
+      "sort_order": 60,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Grade A, B, C, dan D ditentukan dari **traffic pengunjung** dan **potensi penjualan**, masing-masing berbobot 50%.\n\n**Nilai akhir = (Traffic × 50%) + (Potensi Penjualan × 50%)**"
+        },
+        {
+          "type": "gradecalc"
+        },
+        {
+          "type": "table",
+          "heading": null,
+          "head": [
+            "Grade",
+            "Nilai akhir",
+            "Desain sisa 2026",
+            "Desain mulai 2027"
+          ],
+          "rows": [
+            [
+              "**A**",
+              "85–100",
+              "Desain sama untuk semua grade",
+              "Flagship"
+            ],
+            [
+              "**B**",
+              "70–84",
+              "Desain sama untuk semua grade",
+              "Flagship"
+            ],
+            [
+              "**C**",
+              "55–69",
+              "Desain sama untuk semua grade",
+              "Standard"
+            ],
+            [
+              "**D**",
+              "di bawah 55",
+              "Desain sama untuk semua grade",
+              "Standard"
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "table",
+          "heading": null,
+          "head": [
+            "Indikator",
+            "Cara menilai (0–100)"
+          ],
+          "rows": [
+            [
+              "Traffic",
+              "Volume pengunjung, keramaian lingkungan, visibilitas, dan exposure toko."
+            ],
+            [
+              "Potensi penjualan",
+              "Potensi pasar, daya beli, pengguna kendaraan listrik, dan peluang penjualan Goda."
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Masih usulan",
+          "md": "Bobot dan batas skor grade adalah **usulan awal** yang masih diuji dan menunggu approval Retail Development. Grading **tidak mengubah** minimum dimensi Goda Store 4 × 8 m."
+        }
+      ]
+    },
+    {
+      "slug": "service-center",
+      "title": "Standar Service Center",
+      "category": "Pemilihan Ruko",
+      "icon": "🔧",
+      "sort_order": 70,
+      "published": true,
+      "blocks": [
+        {
+          "type": "table",
+          "heading": "Klasifikasi & persyaratan",
+          "head": [
+            "Aspek",
+            "Tipe A — Experience",
+            "Tipe B — Standard"
+          ],
+          "rows": [
+            [
+              "Target lokasi",
+              "Kota besar / pusat aktivitas",
+              "Kota berkembang / second tier"
+            ],
+            [
+              "Peran jaringan",
+              "Flagship Service Centre",
+              "Support Service Centre"
+            ],
+            [
+              "Lebar × panjang",
+              "Lebih dari 8 m × lebih dari 8 m",
+              "Lebih dari 5 m × lebih dari 8 m"
+            ],
+            [
+              "Luas",
+              "Lebih dari 64 m²",
+              "Lebih dari 40 m²"
+            ],
+            [
+              "Kamar mandi",
+              "Wajib",
+              "Wajib"
+            ],
+            [
+              "Daya listrik",
+              "Minimum 4.400 VA",
+              "Minimum 4.400 VA"
+            ],
+            [
+              "Kontrak kerja sama",
+              "Minimal 2 tahun",
+              "Minimal 2 tahun"
+            ],
+            [
+              "Fasilitas",
+              "Service, display unit, test drive, sparepart, merchandise, aksesoris, customer lounge",
+              "Service, sparepart, test drive, merchandise standard"
+            ],
+            [
+              "Target pasar",
+              "Volume penjualan unit GODA tinggi, potensi sparepart besar",
+              "Pertumbuhan pengguna stabil"
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "table",
+          "heading": "Renovasi, equipment & insentif",
+          "head": [
+            "Komponen",
+            "Tipe A — Experience",
+            "Tipe B — Standard"
+          ],
+          "rows": [
+            [
+              "Renovasi & branding",
+              "Hybrid service, 2 service desk, display unit, customer lounge, 1 brand wall, rak merchandise & aksesoris, kursi tunggu premium, meja kasir, 2 TV 40 inci, papan nama standar",
+              "Mini display unit test drive, 1 service desk, renovasi indoor standar, kursi tunggu standar, meja kasir, 1 TV 40 inci, papan nama standar"
+            ],
+            [
+              "Estimasi renovasi",
+              "Rp130–200 juta",
+              "Rp80–150 juta"
+            ],
+            [
+              "Equipment & tools",
+              "2 rak tool, full tool set, diagnostic tools, rak sparepart, alat safety",
+              "1 rak tool, tool set standar, rak sparepart"
+            ],
+            [
+              "Estimasi equipment",
+              "Rp30 juta",
+              "Rp20 juta"
+            ],
+            [
+              "Mekanik",
+              "2 orang (UMR wilayah + KPI)",
+              "1 orang (UMR wilayah + KPI)"
+            ],
+            [
+              "Stok awal sparepart",
+              "Rp50 juta",
+              "Rp30 juta"
+            ],
+            [
+              "Merchandise",
+              "Lengkap & aksesoris",
+              "Basic"
+            ],
+            [
+              "Unit test drive",
+              "6 unit",
+              "3 unit"
+            ],
+            [
+              "Diskon sparepart",
+              "5% + cashback 7% (> Rp60 jt), 9% (> Rp80 jt), 12% (> Rp100 jt)",
+              "Sama dengan Tipe A"
+            ],
+            [
+              "Syarat pencairan",
+              "Target servis bulanan, patuh SOP, tidak menerima servis brand lain",
+              "Sama dengan Tipe A"
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "table",
+          "heading": "Target operasional",
+          "head": [
+            "Indikator",
+            "Tipe A",
+            "Tipe B"
+          ],
+          "rows": [
+            [
+              "Kapasitas servis per hari",
+              "6–8 unit",
+              "2–4 unit"
+            ],
+            [
+              "Hari operasional",
+              "±26 hari/bulan",
+              "±26 hari/bulan"
+            ],
+            [
+              "Target servis bulanan",
+              "120 unit",
+              "60 unit"
+            ],
+            [
+              "Target sparepart",
+              "Rp40 juta/bulan",
+              "Rp20 juta/bulan"
+            ],
+            [
+              "Target merchandise",
+              "Rp5 juta/bulan",
+              "Rp2,5 juta/bulan"
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "table",
+          "heading": "Tanggung jawab dealer",
+          "head": [
+            "Biaya / tanggung jawab",
+            "Keterangan"
+          ],
+          "rows": [
+            [
+              "Sewa ruko dan kenaikan sewa",
+              "Ditanggung dealer"
+            ],
+            [
+              "Gaji kasir/admin",
+              "Ditanggung dealer"
+            ],
+            [
+              "Listrik, air, internet",
+              "Ditanggung dealer"
+            ],
+            [
+              "Pajak reklame & perizinan daerah",
+              "Ditanggung dealer"
+            ],
+            [
+              "Restock sparepart setelah stok awal",
+              "Ditanggung dealer"
+            ],
+            [
+              "Restock merchandise/aksesoris setelah stok awal",
+              "Ditanggung dealer"
+            ],
+            [
+              "Kerusakan alat akibat kelalaian",
+              "Ditanggung dealer"
+            ],
+            [
+              "Relokasi sebelum kontrak selesai",
+              "Ditanggung dealer"
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "table",
+          "heading": "Operasional & audit",
+          "head": [
+            "Aspek",
+            "Ketentuan",
+            "Frekuensi / konsekuensi"
+          ],
+          "rows": [
+            [
+              "Jasa servis berkala",
+              "Tidak dikenakan biaya",
+              "Wajib"
+            ],
+            [
+              "Harga sparepart & merchandise",
+              "Mengikuti SRP nasional",
+              "Wajib"
+            ],
+            [
+              "Servis brand lain",
+              "Dilarang menerima",
+              "Wajib"
+            ],
+            [
+              "Kepatuhan SOP",
+              "Semua aktivitas servis mengikuti SOP perusahaan",
+              "Wajib"
+            ],
+            [
+              "Audit stok berkala",
+              "Fast moving, pencatatan, dan stok fisik",
+              "Setiap 3 bulan"
+            ],
+            [
+              "Audit mendadak",
+              "Pemeriksaan langsung tanpa pemberitahuan",
+              "Sewaktu-waktu"
+            ],
+            [
+              "Mystery customer",
+              "Evaluasi teknisi, kecepatan, dan pengalaman pelanggan",
+              "Berkala"
+            ],
+            [
+              "Evaluasi KPI",
+              "Volume servis, sparepart, SOP, kepuasan pelanggan",
+              "Setiap bulan"
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "status",
+          "heading": "Tahapan sanksi",
+          "items": [
+            {
+              "tone": "warn",
+              "title": "Tahap 1 — Teguran resmi",
+              "text": "Peringatan tertulis atas pelanggaran SOP."
+            },
+            {
+              "tone": "danger",
+              "title": "Tahap 2 — Penghentian cashback",
+              "text": "Sementara, bila pelanggaran tidak diperbaiki atau target tidak tercapai."
+            },
+            {
+              "tone": "danger",
+              "title": "Tahap 3 — Pencabutan status",
+              "text": "Status Service Centre Resmi dicabut untuk pelanggaran berat atau berulang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "form-lokasi",
+      "title": "Form Pemeriksaan Awal Lokasi",
+      "category": "Pemilihan Ruko",
+      "icon": "📝",
+      "sort_order": 80,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Diisi Tim Area bersama dealer/distributor. **Satu form untuk satu lokasi dan satu jenis support.** Tekan **Salin**, lalu tempel di WhatsApp atau catatan."
+        },
+        {
+          "type": "text",
+          "md": "```\nFORM PEMERIKSAAN AWAL CALON LOKASI\n\nINFORMASI LOKASI\nNama Dealer/Distributor : \nNama Toko : \nAlamat Lengkap : \nKota/Kabupaten & Area : \nNama PIC Tim Area : \nTanggal Pemeriksaan : \nJenis Support : [Goda Store/Papan Nama/Service Center/Goda Area]\nTipe Service Center : [Tipe A/Tipe B/-]\nGrade Goda Store : [A/B/C/D/-]\nTahun rencana implementasi : [2026/2027]\n\nDIMENSI DAN UTILITAS\nLebar depan (m) : \nPanjang ke belakang (m) : \nLuas terukur (m²) : \nDaya listrik terpasang (VA) : \nKamar mandi tersedia : [Ya/Tidak/Tidak relevan]\nRata-rata penjualan bulanan produk Goda : \nPeriode data penjualan : \nKondisi area panggung (Goda Area) : \nBranding Goda lain di lokasi : [Papan Nama/Goda Store/Service Center/Tidak ada]\n\nRINGKASAN PEMERIKSAAN\nKesimpulan awal : [Layak/Perlu Perbaikan/Tidak Layak/Menunggu Evaluasi]\nCatatan dan tindak lanjut : \n```"
+        }
+      ]
+    },
+    {
+      "slug": "persiapan",
+      "title": "Persiapan Survei",
+      "category": "Pengukuran Ruko",
+      "icon": "🧰",
+      "sort_order": 90,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Pedoman ini dipakai Tim Area untuk survei dan pengukuran **kondisi eksisting** ruko yang diajukan untuk support branding Goda. Hasilnya menjadi dasar denah eksisting, evaluasi teknis, desain, dan persiapan renovasi. Pengukuran dilakukan bersama perwakilan dealer/distributor atau pihak yang memahami bangunan."
+        },
+        {
+          "type": "table",
+          "heading": "Prinsip utama survei",
+          "head": [
+            "Prinsip",
+            "Penerapan"
+          ],
+          "rows": [
+            [
+              "**Akurat**",
+              "Gunakan alat ukur yang sesuai dan catat hasil sesuai kondisi aktual."
+            ],
+            [
+              "**Konsisten**",
+              "Gunakan satuan yang sama untuk setiap jenis ukuran (lihat [Metode Dasar](#metode))."
+            ],
+            [
+              "**Terstruktur**",
+              "Ukur dari area luar ke dalam, lalu periksa elemen struktur dan utilitas."
+            ],
+            [
+              "**Dapat ditelusuri**",
+              "Pakai kode ruang/elemen yang sama di catatan, foto, video, dan denah."
+            ],
+            [
+              "**Transparan**",
+              "Bagian yang tidak bisa diakses atau diukur ditulis \"belum terukur\" beserta alasannya."
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "features",
+          "heading": "Peralatan survei",
+          "items": [
+            {
+              "icon": "📏",
+              "title": "Meteran laser",
+              "text": "Dimensi ruang: lebar, panjang, dan tinggi."
+            },
+            {
+              "icon": "🎗️",
+              "title": "Meteran gulung",
+              "text": "Detail, bukaan, ketebalan, dan area yang sulit dijangkau laser."
+            },
+            {
+              "icon": "📱",
+              "title": "Kamera / smartphone",
+              "text": "Foto dan video kondisi eksisting."
+            },
+            {
+              "icon": "🗒️",
+              "title": "Kertas sketsa / tablet",
+              "text": "Bentuk ruang, posisi elemen, dan hasil ukur."
+            },
+            {
+              "icon": "🏷️",
+              "title": "Alat tulis & label",
+              "text": "Kode ruang, bukaan, kolom, dan elemen lain."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "style": "list",
+          "heading": "Urutan kegiatan",
+          "aside": null,
+          "items": [
+            {
+              "title": "Konfirmasi lokasi",
+              "text": "Alamat, jenis support, akses, dan area yang dapat disurvei."
+            },
+            {
+              "title": "Amati bangunan",
+              "text": "Bentuk bangunan, orientasi fasad, akses masuk, dan kondisi sekitar."
+            },
+            {
+              "title": "Ukur dimensi luar",
+              "text": "Dimensi luar bangunan dan posisi batas ruang."
+            },
+            {
+              "title": "Ukur setiap ruang",
+              "text": "Satu per satu, termasuk tinggi dan bukaan."
+            },
+            {
+              "title": "Periksa silang",
+              "text": "Cocokkan catatan, foto/video, dan sketsa."
+            },
+            {
+              "title": "Susun hasil",
+              "text": "Buat denah ukur dan lengkapi form survei."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "danger",
+          "title": "Ketentuan keselamatan",
+          "md": "- Jangan mengakses atap, plafon, ruang panel, atau area servis berisiko tanpa izin dan prosedur keselamatan.\n- Jangan membongkar instalasi, membuka panel listrik, atau memindahkan peralatan milik toko.\n- Area yang tidak aman atau tidak bisa diakses dicatat sebagai **belum terukur**."
+        }
+      ]
+    },
+    {
+      "slug": "metode",
+      "title": "Metode Dasar Pengukuran",
+      "category": "Pengukuran Ruko",
+      "icon": "📐",
+      "sort_order": 100,
+      "published": true,
+      "blocks": [
+        {
+          "type": "split",
+          "image": "img/ukur-denah.png",
+          "caption": "Contoh: arah ukur lebar depan × panjang, dan kode ruang",
+          "md": "**A. Dimensi horizontal**\nUkuran pada bidang denah: lebar, panjang, jarak antar elemen, dan ukuran ruang.\n- **Lebar depan** diukur dari sisi dalam atau batas fisik bangunan pada sisi muka. Tulis titik awal dan akhirnya.\n- **Panjang** dicatat di sisi kiri dan kanan bila bentuk atau dimensinya berbeda.\n- **Lebar belakang** diukur untuk melihat apakah bangunan sejajar, menyempit, atau melebar.\n- Ruang yang tidak siku dicatat pada beberapa sisi.\n- Ukur **diagonal** sebagai pemeriksaan kesikuan ruang.\n\n**B. Dimensi vertikal**\n- Tinggi ruang diukur dari permukaan lantai jadi sampai permukaan bawah plafon."
+        },
+        {
+          "type": "table",
+          "heading": "C. Satuan dan penulisan",
+          "head": [
+            "Objek ukur",
+            "Satuan",
+            "Contoh format"
+          ],
+          "rows": [
+            [
+              "Dimensi bangunan/ruang",
+              "m",
+              "4,25 m"
+            ],
+            [
+              "Tinggi ruang/lantai",
+              "m",
+              "3,20 m"
+            ],
+            [
+              "Ketebalan dinding/elemen",
+              "cm",
+              "15 cm"
+            ],
+            [
+              "Dimensi kolom",
+              "cm",
+              "30 × 50 cm"
+            ],
+            [
+              "Ukuran pintu/jendela",
+              "cm",
+              "90 × 210 cm"
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Jangan dibulatkan",
+          "md": "Catat angka sesuai ketelitian alat ukur. Kalau hasilnya perkiraan, beri tanda **\"estimasi\"** dan jangan disajikan sebagai ukuran terverifikasi."
+        }
+      ]
+    },
+    {
+      "slug": "dimensi",
+      "title": "Dimensi Bangunan & Ruang",
+      "category": "Pengukuran Ruko",
+      "icon": "📏",
+      "sort_order": 110,
+      "published": true,
+      "blocks": [
+        {
+          "type": "table",
+          "heading": "A. Dimensi luar bangunan",
+          "head": [
+            "Parameter",
+            "Cara pencatatan"
+          ],
+          "rows": [
+            [
+              "Lebar depan",
+              "Lebar sisi muka bangunan dari batas kiri ke batas kanan."
+            ],
+            [
+              "Lebar belakang",
+              "Lebar sisi belakang untuk memeriksa perubahan bentuk bangunan."
+            ],
+            [
+              "Panjang sisi kiri",
+              "Dari sisi depan sampai batas belakang pada sisi kiri."
+            ],
+            [
+              "Panjang sisi kanan",
+              "Dari sisi depan sampai batas belakang pada sisi kanan."
+            ],
+            [
+              "Diagonal",
+              "Pemeriksaan bentuk dan kesikuan."
+            ],
+            [
+              "Batas bangunan",
+              "Dinding pembatas, area terbuka, void, halaman, atau area tambahan."
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "text",
+          "md": "**B. Dimensi setiap ruang**\nBeri kode yang konsisten pada setiap ruang, misalnya **R-01, R-02**, dan seterusnya."
+        },
+        {
+          "type": "table",
+          "heading": null,
+          "head": [
+            "Data ruang",
+            "Wajib dicatat"
+          ],
+          "rows": [
+            [
+              "Identitas",
+              "Kode ruang dan nama/fungsi ruang."
+            ],
+            [
+              "Dimensi",
+              "Panjang dan lebar. Tambah dimensi sisi lain untuk ruang tidak beraturan."
+            ],
+            [
+              "Tinggi",
+              "Tinggi bersih ruang."
+            ],
+            [
+              "Ketebalan",
+              "Ketebalan dinding pembatas bila dapat diukur."
+            ],
+            [
+              "Elemen",
+              "Posisi kolom, pintu, jendela, tangga, dan bukaan."
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "C. Pemeriksaan silang",
+          "md": "- Total dimensi ruang harus bisa dibandingkan dengan dimensi keseluruhan bangunan.\n- Ukur ulang area yang punya banyak sudut, ceruk, atau perubahan bentuk.\n- Jangan mengasumsikan semua dinding sejajar atau semua sudut siku-siku."
+        }
+      ]
+    },
+    {
+      "slug": "kolom",
+      "title": "Kolom, Tangga & Level Lantai",
+      "category": "Pengukuran Ruko",
+      "icon": "🏛️",
+      "sort_order": 120,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Kolom **wajib diukur**, bukan hanya ditandai posisinya, karena ukuran dan posisinya memengaruhi tata letak desain, pembagian ruang, dan pekerjaan renovasi."
+        },
+        {
+          "type": "table",
+          "heading": null,
+          "head": [
+            "Elemen",
+            "Data yang dicatat"
+          ],
+          "rows": [
+            [
+              "Kode & posisi",
+              "Kode kolom dan posisinya pada denah/grid atau titik referensi sederhana."
+            ],
+            [
+              "Kolom persegi",
+              "Lebar × panjang sisi penampang, dalam cm."
+            ],
+            [
+              "Kolom bulat",
+              "Diameter, dalam cm."
+            ],
+            [
+              "Tinggi & jarak",
+              "Tinggi kolom yang terlihat (lantai sampai bawah plafon) bila bisa diukur, dan jarak antar kolom."
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Kolom tertutup finishing",
+          "md": "Bila ukuran struktur tidak dapat dipastikan karena tertutup finishing, catat sebagai **ukuran tampak** dan beri keterangan bahwa ukuran inti struktur belum terverifikasi.\n\nJangan menyimpulkan fungsi struktural suatu elemen hanya dari tampilannya. Jika ragu, tulis *\"elemen eksisting — fungsi belum terverifikasi\"*."
+        },
+        {
+          "type": "text",
+          "md": "**Tangga**: ukur setiap tipe anak tangga dan catat bila ada variasi dimensi.\n\n**Level lantai**: tetapkan satu titik referensi sebagai **±0,00** dan gunakan secara konsisten."
+        },
+        {
+          "type": "table",
+          "heading": null,
+          "head": [
+            "Lokasi",
+            "Notasi contoh",
+            "Keterangan"
+          ],
+          "rows": [
+            [
+              "Titik acuan",
+              "±0,00",
+              "Level referensi survei."
+            ],
+            [
+              "Ruang utama",
+              "+0,05",
+              "5 cm lebih tinggi dari acuan."
+            ],
+            [
+              "Teras",
+              "-0,10",
+              "10 cm lebih rendah dari acuan."
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Catatan",
+          "md": "Perbedaan ketinggian lantai cukup direkam secara visual. Video tidak menghasilkan ukuran elevasi yang presisi; jika diperlukan untuk konstruksi, tim teknis melakukan verifikasi terpisah."
+        }
+      ]
+    },
+    {
+      "slug": "bukaan",
+      "title": "Pintu, Jendela & Fasad",
+      "category": "Pengukuran Ruko",
+      "icon": "🚪",
+      "sort_order": 130,
+      "published": true,
+      "blocks": [
+        {
+          "type": "table",
+          "heading": null,
+          "head": [
+            "Objek",
+            "Data pengukuran",
+            "Kode"
+          ],
+          "rows": [
+            [
+              "Pintu",
+              "Lebar, tinggi, arah bukaan, posisi dari sudut/dinding referensi, jenis daun pintu.",
+              "P-01, P-02"
+            ],
+            [
+              "Jendela",
+              "Lebar, tinggi, tinggi ambang/sill, posisi, jenis bukaan.",
+              "J-01, J-02"
+            ],
+            [
+              "Rolling door",
+              "Lebar bersih, tinggi bersih, posisi rel/box, ruang bebas operasional.",
+              "RD-01"
+            ],
+            [
+              "Fasad",
+              "Lebar dan tinggi bidang muka, posisi kolom, kanopi, signage eksisting, elemen menonjol.",
+              "—"
+            ],
+            [
+              "Ventilasi",
+              "Ukuran dan posisi bukaan ventilasi, bila ada.",
+              "—"
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "gallery",
+          "variant": "plain",
+          "heading": null,
+          "items": [
+            {
+              "image": "img/ukur-pintu-jendela.png",
+              "caption": "Ukur lebar × tinggi pintu dan jendela"
+            },
+            {
+              "image": "img/ukur-fasad.png",
+              "caption": "Ukur lebar dan tinggi fasad serta rolling door"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Cara mencatat",
+          "md": "- Catat **dimensi bersih bukaan**, bukan hanya ukuran daun atau kusen.\n- Tunjukkan posisi bukaan di denah dengan jarak dari sudut atau dinding referensi.\n- Untuk fasad, buat **sketsa tampak** sederhana supaya posisi dan proporsi bukaan terbaca."
+        }
+      ]
+    },
+    {
+      "slug": "utilitas",
+      "title": "Utilitas & Kondisi Eksisting",
+      "category": "Pengukuran Ruko",
+      "icon": "🔌",
+      "sort_order": 140,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Tujuannya memberi gambaran kondisi yang bisa memengaruhi desain dan renovasi. Tim Area cukup **mengamati dan mencatat posisi**; pemeriksaan teknis instalasi dilakukan personel berwenang."
+        },
+        {
+          "type": "table",
+          "heading": null,
+          "head": [
+            "Komponen",
+            "Data yang dicatat"
+          ],
+          "rows": [
+            [
+              "Listrik",
+              "Lokasi meter listrik, panel/MCB, kapasitas daya yang tertera, titik stopkontak, sakelar, dan titik lampu."
+            ],
+            [
+              "Air bersih",
+              "Lokasi meter air, titik keran, jalur pipa yang terlihat, dan sumber air."
+            ],
+            [
+              "Sanitasi",
+              "Posisi toilet, wastafel, floor drain, floor trap, dan saluran pembuangan yang terlihat."
+            ],
+            [
+              "AC & ventilasi",
+              "Posisi unit indoor/outdoor, jalur pipa atau duct, dan titik pembuangan kondensat."
+            ],
+            [
+              "Lantai & dinding",
+              "Finishing eksisting, perubahan material, retak/pecah, dan elemen permanen."
+            ],
+            [
+              "Peralatan tetap",
+              "Peralatan yang tidak bisa dipindah atau berpotensi membatasi layout."
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "callout",
+          "tone": "danger",
+          "title": "Batas pemeriksaan",
+          "md": "Tim Area **tidak boleh** membuka panel listrik, membongkar instalasi, atau melakukan pengujian teknis tanpa kewenangan. Catat yang terlihat dan tandai kebutuhan pemeriksaan lanjutan oleh teknisi."
+        }
+      ]
+    },
+    {
+      "slug": "dokumentasi",
+      "title": "Dokumentasi Foto & Video",
+      "category": "Pengukuran Ruko",
+      "icon": "📸",
+      "sort_order": 150,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Dokumentasi harus bisa membantu tim desain memahami bangunan **tanpa kunjungan ulang**. Beri kode foto dan video sesuai ruang atau elemen di form."
+        },
+        {
+          "type": "table",
+          "heading": null,
+          "head": [
+            "Jenis",
+            "Cakupan minimum"
+          ],
+          "rows": [
+            [
+              "Fasad",
+              "Tampak depan menyeluruh, sisi kiri/kanan bila relevan, akses masuk, dan lingkungan sekitar."
+            ],
+            [
+              "Interior",
+              "Setiap ruang dari sudut yang cukup untuk membaca bentuk, dimensi, dan hubungan antar ruang."
+            ],
+            [
+              "Struktur",
+              "Kolom, tangga, dan elemen struktur yang memengaruhi layout."
+            ],
+            [
+              "Bukaan",
+              "Pintu, jendela, rolling door, ventilasi, dan bukaan servis."
+            ],
+            [
+              "Utilitas",
+              "Meter/panel listrik dari luar dengan aman, titik lampu, stopkontak, meter air, toilet, drainase, dan unit AC."
+            ],
+            [
+              "Detail khusus",
+              "Area tidak siku, ceruk, shaft, kebocoran, kerusakan, dan kondisi yang tidak tergambar jelas di denah."
+            ],
+            [
+              "Video walkthrough",
+              "Mulai dari jalan: tampak depan → masuk lewat pintu utama → putar kamera 360° perlahan di interior. Ulangi di setiap ruang terpisah."
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "gallery",
+          "variant": "plain",
+          "heading": null,
+          "items": [
+            {
+              "image": "img/ukur-walkthrough.png",
+              "caption": "Urutan video walkthrough 360°"
+            },
+            {
+              "image": "img/ukur-foto.png",
+              "caption": "Sudut foto: fasad, interior, dan detail"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Standar penamaan file",
+          "head": [
+            "Format",
+            "Contoh"
+          ],
+          "rows": [
+            [
+              "Kodelokasi_JENIS_nomor",
+              "`KODETOKO_FASAD_01`"
+            ],
+            [
+              "Kodelokasi_KODERUANG_nomor",
+              "`KODETOKO_R01_03`"
+            ],
+            [
+              "Kodelokasi_ELEMEN_nomor",
+              "`KODETOKO_KOLOM_01`"
+            ],
+            [
+              "Video walkthrough",
+              "`KODETOKO_VIDEO_WALKTHROUGH_01`"
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "callout",
+          "tone": "ok",
+          "title": "Foto yang baik",
+          "md": "Jelas, tidak buram, dan tidak terhalang. Ambil **tegak lurus** terhadap elemen bila tujuannya menunjukkan bentuk atau ukuran. Foto perspektif tidak menggantikan angka hasil ukur."
+        }
+      ]
+    },
+    {
+      "slug": "denah",
+      "title": "Denah Hasil Pengukuran",
+      "category": "Pengukuran Ruko",
+      "icon": "🗺️",
+      "sort_order": 160,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Denah menggambarkan **kondisi aktual saat survei** dan menjadi referensi awal tim desain sebelum menyusun layout renovasi.\n\n**Informasi minimum pada denah**\n- Nama/kode lokasi, alamat, tanggal survei, dan jenis support.\n- Arah utara atau orientasi yang disepakati, dan penanda sisi depan bangunan.\n- Dimensi keseluruhan bangunan dan setiap ruang.\n- Ketebalan dinding bila terukur, posisi kolom, tangga, dan shaft.\n- Posisi dan ukuran pintu, jendela, rolling door, dan bukaan lain.\n- Posisi utilitas utama dan elemen eksisting yang memengaruhi layout.\n- Legenda, kode elemen, satuan, skala, dan catatan bagian yang belum terukur."
+        },
+        {
+          "type": "table",
+          "heading": "Paket gambar hasil survei",
+          "head": [
+            "Output",
+            "Keterangan"
+          ],
+          "rows": [
+            [
+              "Denah ukur",
+              "Kondisi aktual lengkap dengan dimensi dan kode elemen."
+            ],
+            [
+              "Tampak depan/fasad",
+              "Bidang muka, bukaan, kanopi, dan elemen eksisting."
+            ],
+            [
+              "Daftar bukaan",
+              "Rekap dimensi dan kode pintu, jendela, dan rolling door."
+            ],
+            [
+              "Daftar elemen eksisting",
+              "Rekap posisi dan ukuran kolom, tangga, utilitas, dan elemen tetap."
+            ]
+          ],
+          "note": null
+        }
+      ]
+    },
+    {
+      "slug": "checklist",
+      "title": "Checklist Hasil Survei",
+      "category": "Pengukuran Ruko",
+      "icon": "☑️",
+      "sort_order": 170,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Centang setiap item sebelum hasil survei diserahkan. Centangan tersimpan di HP/laptop ini; tekan **Reset** untuk lokasi berikutnya."
+        },
+        {
+          "type": "checklist",
+          "key": "survei",
+          "items": [
+            "Identitas lokasi dan jenis support telah dicatat.",
+            "Dimensi luar bangunan telah dicatat.",
+            "Dimensi dan tinggi setiap ruang telah dicatat.",
+            "Posisi, bentuk, dan ukuran penampang kolom telah dicatat.",
+            "Pintu, jendela, rolling door, dan bukaan telah dicatat.",
+            "Utilitas dan kondisi eksisting telah dicatat.",
+            "Foto fasad, interior, struktur, bukaan, dan utilitas tersedia.",
+            "Video walkthrough tersedia.",
+            "Denah ukur telah disusun dan diperiksa silang.",
+            "Bagian yang belum terukur telah diberi catatan."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Siap diserahkan",
+          "md": "Hasil survei siap diserahkan ke tim desain setelah semua dimensi utama, elemen eksisting, utilitas, dan dokumentasi diperiksa. Data yang belum bisa diperoleh ditulis terbuka agar bisa dijadwalkan pengukuran ulang."
+        }
+      ]
+    },
+    {
+      "slug": "plafon",
+      "title": "Batas Tambahan Budget per Proyek",
+      "category": "Budget Renovasi",
+      "icon": "💰",
+      "sort_order": 180,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Standar ini dipakai Tim Retail untuk memutuskan **pekerjaan tambahan yang diperlukan, siapa yang membayar, dan berapa yang bisa disetujui**, sejak survei sampai serah terima.\n\nHitung **seluruh tambahan yang menjadi beban GODA** untuk satu proyek renovasi di satu toko, lintas vendor, termin, dan nomor pengajuan. Pakai nilai **bruto termasuk pajak** yang ditagihkan, sebelum potongan pembayaran atau deposit."
+        },
+        {
+          "type": "status",
+          "items": [
+            {
+              "tone": "ok",
+              "title": "Sampai Rp4.000.000",
+              "text": "Retail memverifikasi kebutuhan, volume, dan harga. Ajukan ke atasan sesuai kewenangan anggaran."
+            },
+            {
+              "tone": "warn",
+              "title": "Di atas Rp4.000.000 s.d. Rp5.000.000",
+              "text": "Retail melampirkan sisa plafon, alternatif lebih hemat, dan dampak jika ditunda. Atasan memberi keputusan tertulis atas total kumulatif."
+            },
+            {
+              "tone": "danger",
+              "title": "Di atas Rp5.000.000",
+              "text": "Tolak di jalur tambahan standar dan tunda item terkait. Revisi lingkup, atau ajukan perubahan anggaran tersendiri ke manajemen bila kebutuhan wajib tetap melampaui plafon."
+            }
+          ]
+        },
+        {
+          "type": "plafoncalc",
+          "soft": 4000000,
+          "hard": 5000000
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Total uji plafon",
+          "md": "**Total = tambahan GODA yang sudah disetujui (termasuk yang belum ditagih) + usulan baru.**\n\nPengurangan lingkup mengurangi total setelah kreditnya disahkan dan tercatat pada proyek yang sama. Biaya owner dicatat terpisah. Pemecahan nota tetap dihitung sebagai satu proyek."
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Contoh kumulatif",
+          "md": "Sudah disetujui **Rp3.200.000**. Usulan dudukan **Rp1.300.000** membuat total **Rp4.500.000**, jadi perlu justifikasi tambahan. Jika disetujui, sisa plafon **Rp500.000**. Usulan berikutnya **Rp800.000** membuat total **Rp5.300.000**, sehingga **ditolak** di jalur standar."
+        }
+      ]
+    },
+    {
+      "slug": "spk",
+      "title": "Dasar Penilaian sebelum SPK",
+      "category": "Budget Renovasi",
+      "icon": "📄",
+      "sort_order": 190,
+      "published": true,
+      "blocks": [
+        {
+          "type": "steps",
+          "style": "list",
+          "heading": null,
+          "aside": null,
+          "items": [
+            {
+              "title": "Ukur bersama",
+              "text": "Vendor dan AM mengukur bersama: panjang × tinggi/luas, jumlah titik, satuan, foto ukur, kondisi eksisting, dan bagian yang belum bisa diperiksa."
+            },
+            {
+              "title": "Cocokkan dengan desain",
+              "text": "Retail mencocokkan hasil ukur dengan desain dan daftar volume pekerjaan (BoQ)."
+            },
+            {
+              "title": "Lengkapi lampiran",
+              "text": "BoQ final, spesifikasi, harga satuan, gambar revisi terakhir, pembagian biaya GODA–owner, dan jenis harga (**borongan tetap** atau **ukur ulang**)."
+            },
+            {
+              "title": "Konfirmasi owner",
+              "text": "Owner mengonfirmasi lingkup pekerjaan."
+            },
+            {
+              "title": "Terbitkan SPK",
+              "text": "PIC resmi menerbitkan SPK **sebelum** pelaksanaan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kasus",
+      "title": "Tiga Kasus Lapangan",
+      "category": "Budget Renovasi",
+      "icon": "🧩",
+      "sort_order": 200,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Cara memutuskan tiga situasi yang paling sering muncul saat renovasi berjalan."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Selisih ukuran SPK dan ukuran aktual",
+              "md": "**Langkah**\n- Ukur ulang bersama pada titik yang sama.\n- Lampirkan foto dengan alat ukur, sketsa, ukuran SPK dan aktual, serta penyebab selisih.\n\n**Item ukur ulang**\nKoreksi = perubahan volume terverifikasi × harga satuan SPK, **termasuk pengurangan** bila realisasi lebih kecil.\n\n**Item borongan tetap**\n- Salah ukur vendor pada area yang sudah bisa disurvei, susut material yang sudah termasuk harga, dan pengerjaan ulang akibat kesalahan vendor menjadi **tanggungan vendor** sesuai SPK.\n- Perubahan desain yang diperintahkan GODA bisa diajukan sebesar selisihnya.\n- Bila dasar ukur atau penyebabnya diperselisihkan, **tahan item** sampai kedua pihak memverifikasi bukti dan ketentuan SPK."
+            },
+            {
+              "q": "Kondisi tersembunyi atau pekerjaan tak terduga",
+              "md": "Contoh: setelah panel lama dibuka, dudukannya ternyata rusak.\n\n**Vendor**\n- Hentikan pekerjaan di bagian terdampak.\n- Dokumentasikan kondisi sebelum tertutup kembali, lalu lapor ke AM dan Retail.\n- Bila ada risiko langsung, amankan area dulu dan segera laporkan.\n\n**Retail/QC**\n- Periksa apakah kondisi memang tidak bisa diketahui saat survei, siapa penanggung jawabnya, dan apakah perbaikan minimum diperlukan untuk memasang elemen GODA.\n- Bandingkan opsi perbaikan, harga, dan dampak jadwal.\n- Perbaikan bangunan milik owner mengikuti pembagian tanggung jawab yang disepakati.\n- Item yang baru muncul di tagihan akhir diperiksa terhadap izin awal."
+            },
+            {
+              "q": "Tambahan atas permintaan owner",
+              "md": "- AM mencatat lokasi, jumlah, alasan, dan pihak pembayar.\n- Lampu dekoratif tambahan atau ganti keramik karena selera owner diarahkan ke **penawaran dan pembayaran terpisah atas nama owner**.\n- Retail memeriksa kesesuaian desain dan dampak jadwal sebelum pekerjaan dimulai.\n\n**Jika tambahan lampu diperlukan untuk desain pencahayaan GODA**\n- Cek BoQ dulu. Bila sudah tercakup, vendor menyelesaikan sesuai SPK.\n- Bila GODA mengubah desain, Retail mengajukan hanya **selisih kebutuhan minimum** lewat jalur persetujuan GODA.\n\n**Instruksi owner kepada tukang tidak memberi otorisasi biaya GODA.**"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "keputusan",
+      "title": "Keputusan Retail per Item",
+      "category": "Budget Renovasi",
+      "icon": "⚖️",
+      "sort_order": 210,
+      "published": true,
+      "blocks": [
+        {
+          "type": "status",
+          "items": [
+            {
+              "tone": "danger",
+              "title": "Auto-reject biaya GODA",
+              "text": "Item sudah termasuk SPK, klaim ganda, perbaikan kesalahan vendor yang terbukti, atau upgrade pribadi owner. Cantumkan nomor item dan alasan penolakan."
+            },
+            {
+              "tone": "danger",
+              "title": "Auto-reject jalur standar",
+              "text": "Vendor mengerjakan tambahan tanpa izin tertulis PIC berwenang lalu mengajukannya saat reimbursement, atau kumulatif melampaui plafon. Pemecahan nota tetap dihitung satu proyek."
+            },
+            {
+              "tone": "warn",
+              "title": "Kembalikan untuk dilengkapi",
+              "text": "Foto, ukuran, penyebab, rincian harga, atau identitas pemberi persetujuan belum jelas. Tahan item. Bila izin sudah ada sebelum pekerjaan, vendor dapat mengirim salinannya."
+            },
+            {
+              "tone": "ok",
+              "title": "Layak diajukan",
+              "text": "Kebutuhan dan penanggung biaya terverifikasi, harga wajar, total dalam plafon. Tunggu persetujuan tertulis sebelum memulai item."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "alur-bayar",
+      "title": "Dari Pengajuan hingga Pembayaran",
+      "category": "Budget Renovasi",
+      "icon": "🔁",
+      "sort_order": 220,
+      "published": true,
+      "blocks": [
+        {
+          "type": "steps",
+          "style": "list",
+          "heading": null,
+          "aside": null,
+          "items": [
+            {
+              "title": "Vendor mengajukan, AM memverifikasi",
+              "text": "Vendor mengirim usulan bernomor per toko **sebelum pelaksanaan**. AM memverifikasi lokasi dan bukti."
+            },
+            {
+              "title": "Retail mengecek",
+              "text": "Lingkup, hitungan, harga, dan saldo plafon. Pakai harga SPK untuk spesifikasi yang sama dan bandingkan dengan kolom **GODA OFFERING** di daftar harga. Untuk item baru, minta rincian material/upah dan pembanding setara."
+            },
+            {
+              "title": "Atasan memutuskan",
+              "text": "Atasan berwenang memutuskan nominal dan pihak pembayar. PIC resmi GODA menyampaikan persetujuan perubahan SPK ke vendor **secara tertulis** (item, batas nilai, dampak waktu). Retail memperbarui register perubahan."
+            },
+            {
+              "title": "QC memeriksa",
+              "text": "QC mencocokkan volume terpasang dan mutu dengan persetujuan, lalu mencatatnya di **BAST**."
+            },
+            {
+              "title": "Finance membayar",
+              "text": "Finance mencocokkan invoice dengan SPK, perubahan yang disetujui, QC, dan BAST. Baris yang berselisih ditahan untuk rekonsiliasi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "form-perubahan",
+      "title": "Form Perubahan Pekerjaan",
+      "category": "Budget Renovasi",
+      "icon": "🧾",
+      "sort_order": 230,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Isi **satu form per pengajuan**. Beri satu nomor pada setiap pengajuan, lalu cantumkan nomor itu di bukti, persetujuan, BAST, dan invoice. Diisi oleh vendor, AM, dan Retail."
+        },
+        {
+          "type": "text",
+          "md": "```\nFORM PERUBAHAN PEKERJAAN\nNo. Pengajuan : \n\nIDENTITAS\nToko/kode : \nVendor : \nAM : \nTanggal : \n\nREFERENSI\nSPK : \nNomor perubahan : \nItem BoQ/gambar : \n\nTEMUAN\nLokasi : \nPenyebab : \nTanggal ditemukan : \n\nDASAR KEBUTUHAN\nDampak jika ditunda : \nAlternatif termurah yang memenuhi standar : \n\nPERHITUNGAN PER ITEM\nSpesifikasi : \nSatuan : \nVolume awal : \nVolume revisi : \nSelisih : \nHarga satuan : \nNilai perubahan : \n\nPEMBAGIAN BIAYA\nGODA Rp : \nOwner Rp : \nVendor Rp : \nPajak yang ditagihkan : \n\nKONTROL PLAFON GODA\nDisetujui sebelumnya Rp : \nUsulan ini Rp : \nKumulatif Rp : \nSisa plafon Rp : \n\nLAMPIRAN\nFoto awal/temuan, sketsa ukur, penawaran, perbandingan harga, dampak jadwal : \n\nKEPUTUSAN\nStatus : [Disetujui/Dikembalikan/Ditolak]\nAlasan : \nNilai disetujui : \nPejabat & tanggal : \nReferensi instruksi PIC : \n\nPENUTUPAN\nVolume aktual : \nNilai diterima : \nQC/BAST : \nInvoice : \n```"
+        }
+      ]
+    },
+    {
+      "slug": "penerapan",
+      "title": "Penerapan Standar",
+      "category": "Budget Renovasi",
+      "icon": "📌",
+      "sort_order": 240,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "- Gunakan standar ini setelah **pengesahan manajemen**, dan cantumkan ketentuan perubahan pada SPK baru.\n- Untuk proyek yang sedang berjalan, periksa PKS/SPK yang sudah ditandatangani dan dokumentasikan kesepakatan sebelum menerapkan perubahan."
+        },
+        {
+          "type": "table",
+          "heading": null,
+          "head": [
+            "Acuan internal",
+            "Bagian yang dipakai"
+          ],
+          "rows": [
+            [
+              "PKS Vendor – TEMPLATE",
+              "Lingkup SPK per toko, instruksi tertulis melalui PIC, QC, dan BAST."
+            ],
+            [
+              "Goda Project Offering – Standard Pricing",
+              "Spesifikasi, satuan, ukuran, kuantitas, dan GODA OFFERING."
+            ]
+          ],
+          "note": null
+        }
+      ]
+    }
+  ]
+}

@@ -106,11 +106,12 @@ const B = {
       <p class="tool-foot">Hasil ini hanya cek syarat angka. Kondisi bangunan, visibilitas papan nama, dan approval akhir tetap diperiksa terpisah.</p>
     </div>`,
 
-  gradecalc: () => `<div class="tool" data-grade>
-      <div class="tool-head"><span class="tool-ic">🏅</span><div><h4>Kalkulator Grade Goda Store</h4><p>Geser nilai traffic dan potensi penjualan (0–100).</p></div></div>
-      <div class="tool-form one">
+  gradecalc: (b) => `<div class="tool" data-grade data-cfg="${esc(JSON.stringify({ w: b.weights || { t: 35, p: 35, u: 30 }, bands: b.umkBands || [] }))}">
+      <div class="tool-head"><span class="tool-ic">🏅</span><div><h4>Kalkulator Grade Goda Store</h4><p>Geser nilai traffic dan potensi penjualan (0–100), lalu isi UMK kota/kabupaten lokasi.</p></div></div>
+      <div class="tool-form">
         <label>Traffic pengunjung <b data-v="t">50</b><input type="range" min="0" max="100" value="50" name="t"></label>
         <label>Potensi penjualan <b data-v="p">50</b><input type="range" min="0" max="100" value="50" name="p"></label>
+        <label>UMK kota/kabupaten (Rp) <b data-v="u"></b><input type="text" inputmode="numeric" name="u" placeholder="mis. 3.450.000"></label>
       </div>
       <div class="tool-out" data-out></div>
     </div>`,
@@ -277,17 +278,35 @@ function wireTools(root) {
 
   root.querySelectorAll('[data-grade]').forEach((w) => {
     if (w._wired) return; w._wired = true;
+    const cfg = JSON.parse(w.dataset.cfg || '{}');
+    const bands = (cfg.bands || []).slice().sort((a, b) => b.min - a.min);
+    const umkScore = (u) => { for (const x of bands) if (u >= x.min) return x; return bands[bands.length - 1]; };
+    const ui = w.querySelector('[name="u"]');
     const run = () => {
       const t = +w.querySelector('[name="t"]').value, p = +w.querySelector('[name="p"]').value;
+      const u = num(ui.value);
       w.querySelector('[data-v="t"]').textContent = t; w.querySelector('[data-v="p"]').textContent = p;
-      const s = t * 0.5 + p * 0.5;
+      const out = w.querySelector('[data-out]');
+      if (!u) { w.querySelector('[data-v="u"]').textContent = ''; out.innerHTML = '<div class="g-wait">Isi UMK kota/kabupaten untuk melihat grade.</div>'; return; }
+      const band = umkScore(u);
+      w.querySelector('[data-v="u"]').textContent = 'skor ' + band.score;
+      const W = cfg.w;
+      const s = (t * W.t + p * W.p + band.score * W.u) / 100;
       const g = s >= 85 ? 'A' : s >= 70 ? 'B' : s >= 55 ? 'C' : 'D';
       const d = g <= 'B' ? 'Flagship' : 'Standard';
-      w.querySelector('[data-out]').innerHTML = `<div class="grade-out g-${g}"><div class="g-badge">${g}</div>
-        <div><div class="g-score">Nilai akhir <b>${s.toLocaleString('id-ID', { maximumFractionDigits: 1 })}</b></div>
-        <div class="g-note">Sisa 2026: desain sama untuk semua grade · Mulai 2027: <b>${d}</b></div></div></div>`;
+      const f = (x) => x.toLocaleString('id-ID', { maximumFractionDigits: 1 });
+      out.innerHTML = `<div class="grade-out g-${g}"><div class="g-badge">${g}</div>
+        <div><div class="g-score">Nilai akhir <b>${f(s)}</b></div>
+        <div class="g-calc">(${t} × ${W.t}%) + (${p} × ${W.p}%) + (UMK ${band.score} × ${W.u}%)</div>
+        <div class="g-note">UMK ${rupiah(u)}: <b>${esc(band.label)}</b> · Mulai 2027: <b>${d}</b></div></div></div>`;
     };
-    w.querySelectorAll('input').forEach((i) => i.addEventListener('input', run));
+    w.querySelectorAll('input[type=range]').forEach((i) => i.addEventListener('input', run));
+    ui.addEventListener('input', () => {
+      const pos = ui.value.length - ui.selectionStart, n = num(ui.value);
+      ui.value = ui.value.trim() === '' || isNaN(n) ? '' : n.toLocaleString('id-ID');
+      try { const q = ui.value.length - pos; ui.setSelectionRange(q, q); } catch {}
+      run();
+    });
     run();
   });
 

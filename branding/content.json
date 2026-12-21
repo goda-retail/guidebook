@@ -40,7 +40,7 @@
             {
               "icon": "🧮",
               "title": "Alat Bantu Interaktif",
-              "text": "Cek kelayakan lokasi, kalkulator grade, kalkulator plafon, dan checklist survei yang bisa dicentang."
+              "text": "Cek kelayakan lokasi, kalkulator grade (dengan UMK), kalkulator plafon, dan checklist survei yang bisa dicentang."
             }
           ]
         },
@@ -208,7 +208,7 @@
                 ],
                 [
                   "Grade",
-                  "Grade A/B/C/D berdasarkan traffic dan potensi.",
+                  "Grade A/B/C/D berdasarkan traffic, potensi penjualan, dan UMK kota/kabupaten.",
                   "Lihat [Grading Goda Store](#grading)."
                 ],
                 [
@@ -489,14 +489,73 @@
       "blocks": [
         {
           "type": "text",
-          "md": "Grade A, B, C, dan D ditentukan dari **traffic pengunjung** dan **potensi penjualan**, masing-masing berbobot 50%.\n\n**Nilai akhir = (Traffic × 50%) + (Potensi Penjualan × 50%)**"
+          "md": "Grade A, B, C, dan D ditentukan dari tiga indikator: **traffic pengunjung**, **potensi penjualan**, dan **UMK kota/kabupaten** lokasi.\n\n**Nilai akhir = (Traffic × 35%) + (Potensi Penjualan × 35%) + (Skor UMK × 30%)**"
         },
         {
-          "type": "gradecalc"
+          "type": "gradecalc",
+          "weights": {
+            "t": 35,
+            "p": 35,
+            "u": 30
+          },
+          "umkBands": [
+            {
+              "min": 0,
+              "score": 25,
+              "label": "Terendah (di bawah Rp3,5 juta)"
+            },
+            {
+              "min": 3500000,
+              "score": 50,
+              "label": "Sedang (Rp3,5–4,5 juta)"
+            },
+            {
+              "min": 4500000,
+              "score": 75,
+              "label": "Tinggi (Rp4,5–5,5 juta)"
+            },
+            {
+              "min": 5500000,
+              "score": 100,
+              "label": "Sangat tinggi (Rp5,5 juta ke atas)"
+            }
+          ]
         },
         {
           "type": "table",
-          "heading": null,
+          "heading": "Skor UMK",
+          "head": [
+            "UMK kota/kabupaten",
+            "Skor UMK",
+            "Keterangan"
+          ],
+          "rows": [
+            [
+              "Di bawah Rp3.500.000",
+              "**25**",
+              "Terendah. Harga unit GODA termurah 3 jutaan, hampir setara satu bulan UMK."
+            ],
+            [
+              "Rp3.500.000 – di bawah Rp4.500.000",
+              "**50**",
+              "Sedang."
+            ],
+            [
+              "Rp4.500.000 – di bawah Rp5.500.000",
+              "**75**",
+              "Tinggi."
+            ],
+            [
+              "Rp5.500.000 ke atas",
+              "**100**",
+              "Sangat tinggi."
+            ]
+          ],
+          "note": null
+        },
+        {
+          "type": "table",
+          "heading": "Batas grade",
           "head": [
             "Grade",
             "Nilai akhir",
@@ -533,22 +592,36 @@
         },
         {
           "type": "table",
-          "heading": null,
+          "heading": "Indikator penilaian",
           "head": [
             "Indikator",
-            "Cara menilai (0–100)"
+            "Bobot",
+            "Cara menilai"
           ],
           "rows": [
             [
               "Traffic",
-              "Volume pengunjung, keramaian lingkungan, visibilitas, dan exposure toko."
+              "35%",
+              "Nilai 0–100 dari volume pengunjung, keramaian lingkungan, visibilitas, dan exposure toko."
             ],
             [
               "Potensi penjualan",
-              "Potensi pasar, daya beli, pengguna kendaraan listrik, dan peluang penjualan Goda."
+              "35%",
+              "Nilai 0–100 dari potensi pasar, pengguna kendaraan listrik, dan peluang penjualan Goda."
+            ],
+            [
+              "UMK kota/kabupaten",
+              "30%",
+              "Skor otomatis dari UMK tahun berjalan di kota/kabupaten lokasi toko (tabel Skor UMK)."
             ]
           ],
           "note": null
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Sumber UMK",
+          "md": "Pakai UMK **tahun berjalan** sesuai SK Gubernur untuk kota/kabupaten lokasi toko. Bila daerah tersebut tidak menetapkan UMK, pakai UMP provinsinya."
         },
         {
           "type": "callout",
@@ -854,7 +927,7 @@
         },
         {
           "type": "text",
-          "md": "```\nFORM PEMERIKSAAN AWAL CALON LOKASI\n\nINFORMASI LOKASI\nNama Dealer/Distributor : \nNama Toko : \nAlamat Lengkap : \nKota/Kabupaten & Area : \nNama PIC Tim Area : \nTanggal Pemeriksaan : \nJenis Support : [Goda Store/Papan Nama/Service Center/Goda Area]\nTipe Service Center : [Tipe A/Tipe B/-]\nGrade Goda Store : [A/B/C/D/-]\nTahun rencana implementasi : [2026/2027]\n\nDIMENSI DAN UTILITAS\nLebar depan (m) : \nPanjang ke belakang (m) : \nLuas terukur (m²) : \nDaya listrik terpasang (VA) : \nKamar mandi tersedia : [Ya/Tidak/Tidak relevan]\nRata-rata penjualan bulanan produk Goda : \nPeriode data penjualan : \nKondisi area panggung (Goda Area) : \nBranding Goda lain di lokasi : [Papan Nama/Goda Store/Service Center/Tidak ada]\n\nRINGKASAN PEMERIKSAAN\nKesimpulan awal : [Layak/Perlu Perbaikan/Tidak Layak/Menunggu Evaluasi]\nCatatan dan tindak lanjut : \n```"
+          "md": "```\nFORM PEMERIKSAAN AWAL CALON LOKASI\n\nINFORMASI LOKASI\nNama Dealer/Distributor : \nNama Toko : \nAlamat Lengkap : \nKota/Kabupaten & Area : \nNama PIC Tim Area : \nTanggal Pemeriksaan : \nJenis Support : [Goda Store/Papan Nama/Service Center/Goda Area]\nTipe Service Center : [Tipe A/Tipe B/-]\nGrade Goda Store : [A/B/C/D/-]\nUMK kota/kabupaten (Rp) : \nTahun rencana implementasi : [2026/2027]\n\nDIMENSI DAN UTILITAS\nLebar depan (m) : \nPanjang ke belakang (m) : \nLuas terukur (m²) : \nDaya listrik terpasang (VA) : \nKamar mandi tersedia : [Ya/Tidak/Tidak relevan]\nRata-rata penjualan bulanan produk Goda : \nPeriode data penjualan : \nKondisi area panggung (Goda Area) : \nBranding Goda lain di lokasi : [Papan Nama/Goda Store/Service Center/Tidak ada]\n\nRINGKASAN PEMERIKSAAN\nKesimpulan awal : [Layak/Perlu Perbaikan/Tidak Layak/Menunggu Evaluasi]\nCatatan dan tindak lanjut : \n```"
         }
       ]
     },

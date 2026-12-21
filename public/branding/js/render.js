@@ -191,7 +191,7 @@ const B = {
         <li class="t-${esc(s.tone || 'info')}"><span class="dot"></span><div><h4>${esc(s.title)}</h4><div class="prose sm">${md(s.text)}</div></div></li>`).join('')}</ul>
       ${b.aside ? `<div class="aside">${img(b.aside, '', '', `${ctx.slug}-${ctx.i}`)}</div>` : ''}</div>`,
 
-  faq: (b, ctx) => `<div class="faq">${(b.items || []).map((f, n) => `
+  faq: (b, ctx) => `${H(b)}<div class="faq">${(b.items || []).map((f, n) => `
       <details${n === 0 ? ' open' : ''}><summary><span>${esc(f.q)}</span><i></i></summary>
         <div class="faq-body"><div class="prose sm">${md(f.md)}</div>
         ${(f.images || []).length ? `<div class="faq-imgs">${f.images.map((s) => img(s, f.q, '', `${ctx.slug}-${ctx.i}-${n}`)).join('')}</div>` : ''}</div>

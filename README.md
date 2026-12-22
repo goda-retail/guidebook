@@ -101,3 +101,10 @@ Jenis tampilan blok **Langkah-langkah**:
 
 Folder `public/branding/` → **https://goda-retail.github.io/guidebook/branding/**
 Isi ada di `public/branding/content.json` (pemilihan ruko, pengukuran, budget renovasi). Situs statis, belum memakai Supabase.
+
+## Bahasa (Indonesia / English / 中文)
+
+Pilihan bahasa ada di tombol 🌐 di kanan atas (atau tambahkan `?lang=en` / `?lang=zh` di alamat).
+Bahasa Indonesia diambil dari Supabase seperti biasa. Versi EN/ZH dibaca dari `public/content.en.json` dan `public/content.zh.json`,
+yang dibuat oleh `python3 tools/build_i18n.py` dari terjemahan di `tools/i18n/`. **Kalau isi Indonesia diubah lewat admin, terjemahannya perlu diperbarui juga**;
+bagian yang belum diterjemahkan otomatis tampil dalam bahasa Indonesia.

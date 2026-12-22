@@ -1,0 +1,660 @@
+{
+  "meta": {
+    "title": "GODA Mobile Apps",
+    "kicker": "使用手册 · 零售部",
+    "tagline": "GODA 集中化运营系统",
+    "intro": "GODA Mobile APP 完整使用指南：安装、入库（Sell In）、销售出库（Sell Out）、佣金、申诉、评级报告以及常见问题处理。",
+    "footer": "GODA · Safer Smart EV — 零售部"
+  },
+  "sections": [
+    {
+      "slug": "kenalan",
+      "title": "认识 GODA Mobile APP",
+      "category": "简介",
+      "icon": "👋",
+      "sort_order": 10,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "一体化运营平台，用于监控车辆库存、扫码活动、交易验证、门店佣金和门店业绩——全部集中在一个透明、可衡量的数字生态系统中。"
+        },
+        {
+          "type": "features",
+          "items": [
+            {
+              "icon": "📦",
+              "title": "库存监控",
+              "text": "准确、实时地掌握车辆库存状况。"
+            },
+            {
+              "icon": "🔳",
+              "title": "二维码验证",
+              "text": "通过扫描车辆二维码或条形码验证交易。"
+            },
+            {
+              "icon": "💰",
+              "title": "佣金监控",
+              "text": "每笔交易的门店佣金公开透明。"
+            },
+            {
+              "icon": "📈",
+              "title": "门店业绩",
+              "text": "全面监控门店业绩。"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "variant": "phones",
+          "items": [
+            {
+              "image": "img/app-1.webp",
+              "caption": "门店业绩"
+            },
+            {
+              "image": "img/app-2.webp",
+              "caption": "首页"
+            },
+            {
+              "image": "img/app-3.webp",
+              "caption": "首页与积分"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kenapa",
+      "title": "为什么使用 GODA Mobile APP？",
+      "category": "简介",
+      "icon": "💡",
+      "sort_order": 20,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "GODA 应用帮助所有用户在日常工作中**更快、更准确、更可控**。\n\n过去需要手工完成的工作，现在都可以在一个集成系统中完成，数据更容易监控，决策也可以基于最新信息。"
+        },
+        {
+          "type": "features",
+          "items": [
+            {
+              "icon": "⚡",
+              "title": "快速验证",
+              "text": "基于二维码的自动验证，让入库和销售出库更快。"
+            },
+            {
+              "icon": "🛡️",
+              "title": "防止欺诈",
+              "text": "GPS 与经销商验证可防止交易和佣金被滥用。"
+            },
+            {
+              "icon": "🎯",
+              "title": "更好的决策",
+              "text": "集中化数据支持更精准、可衡量的运营策略。"
+            },
+            {
+              "icon": "🧾",
+              "title": "告别手工操作",
+              "text": "系统帮助管理层取消手工流程，使数据更准确。"
+            },
+            {
+              "icon": "📡",
+              "title": "实时监控",
+              "text": "实时掌握门店业绩，快速做出决策。"
+            },
+            {
+              "icon": "✅",
+              "title": "库存准确",
+              "text": "车辆库存数据准确、及时更新，并可随时核实。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "instalasi-ios",
+      "title": "iOS 安装方法",
+      "category": "安装",
+      "icon": "🍎",
+      "sort_order": 30,
+      "published": true,
+      "blocks": [
+        {
+          "type": "steps",
+          "style": "list",
+          "aside": "img/ios-install.svg",
+          "items": [
+            {
+              "title": "在 iPhone 上打开 Safari",
+              "text": "在主屏幕点击 Safari 图标（蓝色指南针）。GODA **只能通过 Safari 安装**，不能使用其他应用。"
+            },
+            {
+              "title": "在地址栏输入应用网址",
+              "text": "点击搜索栏，然后输入：\nhttps://goda-resource.cloud/app/login"
+            },
+            {
+              "title": "在 iPhone/iPad 上创建快捷方式",
+              "text": "页面在 Safari 中打开后，点击**分享（Share）**按钮，选择 **\"添加到主屏幕\"（Add to Home Screen）**，再点击**添加（Add）**将应用保存到主屏幕。"
+            },
+            {
+              "title": "登录后即可使用 GODA Mobile APP",
+              "text": "通过主屏幕上的图标打开应用，并使用分配给你的账号登录。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "instalasi-android",
+      "title": "Android 安装方法",
+      "category": "安装",
+      "icon": "🤖",
+      "sort_order": 40,
+      "published": true,
+      "blocks": [
+        {
+          "type": "steps",
+          "style": "list",
+          "aside": "img/android-phone.webp",
+          "items": [
+            {
+              "title": "在 Android 上打开浏览器",
+              "text": "打开 Google Chrome，然后访问：\nhttps://goda-resource.cloud/app/login"
+            },
+            {
+              "title": "安装 GODA Mobile App",
+              "text": "页面打开后，点击 **Install GODA App** 按钮。"
+            },
+            {
+              "title": "开始安装",
+              "text": "点击 **Instal**（安装）开始安装应用，等待安装完成。"
+            },
+            {
+              "title": "安装成功",
+              "text": "应用已安装成功。你可以直接打开应用，并使用分配给你的账号登录。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sell-in",
+      "title": "如何入库（Sell In）",
+      "category": "交易",
+      "icon": "📥",
+      "sort_order": 50,
+      "published": true,
+      "blocks": [
+        {
+          "type": "steps",
+          "style": "list",
+          "items": [
+            {
+              "title": "打开 GODA Mobile APP",
+              "text": "打开 GODA Mobile 应用，确认有待处理的车辆。"
+            },
+            {
+              "title": "开始扫码",
+              "text": "点击 **Scan**（扫码），将摄像头对准车辆条形码，直到成功识别。"
+            },
+            {
+              "title": "摄像头无法识别二维码时",
+              "text": "向下滑动，使用 **Input Manual QR Code**（手动输入二维码）。输入二维码贴纸上的序列号，然后点击 **Cek QR Code**（检查二维码）。"
+            },
+            {
+              "title": "核对 GODA 车辆信息",
+              "text": "车辆信息出现后，点击 **Sell In**，稍等片刻直到处理完成。"
+            },
+            {
+              "title": "入库成功",
+              "text": "车辆状态将变为 **In Stock**（在库），可在 **Stok**（库存）菜单中查看。"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "style": "walkthrough",
+          "heading": "入库分步说明",
+          "items": [
+            {
+              "title": "打开 GODA Mobile APP",
+              "text": "点击中间的 **SCAN** 图标，将摄像头对准车辆上的二维码贴纸。",
+              "image": "img/sellin-1.webp"
+            },
+            {
+              "title": "ERP 中有该车辆",
+              "text": "成功后会提示车辆在 ERP 中可用。如果显示的画面不同，请截图并报告给联系人。",
+              "image": "img/sellin-2.webp"
+            },
+            {
+              "title": "点击 Sell In",
+              "text": "点击 **SELL IN** 将车辆加入门店库存。按钮位于 *Hasil Scan*（扫码结果）页面底部。",
+              "image": "img/sellin-3.webp"
+            },
+            {
+              "title": "确认入库",
+              "text": "点击 **OKE** 继续，然后再次点击 **SELL IN**。",
+              "image": "img/sellin-4.webp"
+            },
+            {
+              "title": "扫码成功",
+              "text": "车辆已成功加入库存，现在可以进行销售出库。",
+              "image": "img/sellin-5.webp"
+            },
+            {
+              "title": "删除库存",
+              "text": "如果车辆要从本店调到同一范围内的其他门店，请点击 **HAPUS STOCK**（删除库存），之后即可重新扫码。",
+              "image": "img/sellin-6.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sell-out",
+      "title": "如何销售出库（Sell Out）",
+      "category": "交易",
+      "icon": "📤",
+      "sort_order": 60,
+      "published": true,
+      "blocks": [
+        {
+          "type": "steps",
+          "style": "list",
+          "items": [
+            {
+              "title": "打开 GODA Mobile APP",
+              "text": "打开 GODA Mobile 应用，确认有待处理的车辆。"
+            },
+            {
+              "title": "开始扫码",
+              "text": "点击 **Scan**（扫码），将摄像头对准车辆条形码，直到成功识别。"
+            },
+            {
+              "title": "核对 GODA 车辆信息",
+              "text": "车辆信息出现后，点击 **Sell Out**。"
+            },
+            {
+              "title": "填写客户资料",
+              "text": "按要求填写客户资料。全部填写正确后，点击 **Simpan**（保存）保存交易。"
+            },
+            {
+              "title": "销售出库成功",
+              "text": "请确认上传 **100% 完成**且销售出库成功。交易数据已保存，车辆状态已更新。"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "注意——在半径范围外销售出库",
+          "md": "按要求填写客户资料。全部填写正确后，点击 **Simpan**（保存）保存交易。另请参阅[常见问题处理](#kendala)。"
+        },
+        {
+          "type": "steps",
+          "style": "walkthrough",
+          "heading": "销售出库分步说明",
+          "items": [
+            {
+              "title": "打开 GODA Mobile APP",
+              "text": "点击中间的 **SCAN** 图标，将摄像头对准车辆上的二维码贴纸。",
+              "image": "img/sellout-1.webp"
+            },
+            {
+              "title": "车辆在库",
+              "text": "成功后会提示车辆 **In Stock**（在库）。向下滑动并点击 **SELL OUT**。",
+              "image": "img/sellout-2.webp"
+            },
+            {
+              "title": "销售出库",
+              "text": "按字段要求填写客户资料。",
+              "image": "img/sellout-3.webp"
+            },
+            {
+              "title": "销售出库附件",
+              "text": "按照规定标准上传销售出库附件（参见[销售出库附件](#lampiran-sell-out)）。点击页面底部的 **SELL OUT** 并确认。",
+              "image": "img/sellout-4.webp"
+            },
+            {
+              "title": "销售出库成功",
+              "text": "车辆状态变为 **\"Unit Sudah Sold Out\"**（已售出），佣金进入 **KOMISI**（佣金）菜单。",
+              "image": "img/sellout-5.webp"
+            },
+            {
+              "title": "佣金状态",
+              "text": "当 GPS 与总部设置一致时，佣金计为**有效**。如果佣金无效，请查看[佣金](#komisi)页面并报告给联系人。",
+              "image": "img/sellout-6.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lampiran-sell-out",
+      "title": "销售出库附件",
+      "category": "交易",
+      "icon": "📸",
+      "sort_order": 70,
+      "published": true,
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "ok",
+          "title": "正确的附件",
+          "md": "1. **车辆与客户合照**，清晰可见。不得翻拍其他设备的屏幕。\n2. **车辆电机照片**，需显示电机序列号。\n3. **身份证（KTP）/ 已填写的保修手册照片**，二者其一即有效。"
+        },
+        {
+          "type": "gallery",
+          "variant": "good",
+          "items": [
+            {
+              "image": "img/lampiran-benar.webp",
+              "caption": "正确附件示例"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "danger",
+          "title": "不予受理",
+          "md": "1. 不允许翻拍其他设备。\n2. 带时间水印的照片仅用于申诉，不用于销售出库。"
+        },
+        {
+          "type": "gallery",
+          "variant": "bad",
+          "items": [
+            {
+              "image": "img/lampiran-tidak.webp",
+              "caption": "不予受理"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "variant": "bad",
+          "heading": "错误的附件",
+          "items": [
+            {
+              "image": "img/lampiran-salah-1.webp",
+              "caption": "错误示例 1"
+            },
+            {
+              "image": "img/lampiran-salah-2.webp",
+              "caption": "错误示例 2"
+            },
+            {
+              "image": "img/lampiran-salah-3.webp",
+              "caption": "错误示例 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "komisi",
+      "title": "佣金",
+      "category": "佣金",
+      "icon": "💰",
+      "sort_order": 80,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "佣金有 3 种状态：**审核中**、**无效**和**有效**。"
+        },
+        {
+          "type": "status",
+          "aside": "img/komisi.webp",
+          "items": [
+            {
+              "tone": "info",
+              "title": "审核中",
+              "text": "你的佣金正在审核，审核后会变为有效或无效。"
+            },
+            {
+              "tone": "ok",
+              "title": "佣金有效",
+              "text": "佣金已获后台团队批准，可以提现。"
+            },
+            {
+              "tone": "danger",
+              "title": "佣金无效",
+              "text": "销售出库的资料格式不符合要求时，佣金为无效。"
+            },
+            {
+              "tone": "warn",
+              "title": "复审无效积分",
+              "text": "无效的积分/佣金可重新提交复审/申诉：点击 **Review**，然后选择要提交的积分。"
+            },
+            {
+              "tone": "warn",
+              "title": "提交无效复审",
+              "text": "附上证明材料和说明。勾选 *\"Saya memastikan data pengajuan review komisi invalid sudah benar\"*（我确认资料正确），然后点击 **Kirim Pengajuan Review**（提交复审）。"
+            },
+            {
+              "tone": "info",
+              "title": "无效复审状态",
+              "text": "总部后台/管理员团队将审核你的申请。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "banding",
+      "title": "提交申诉",
+      "category": "佣金",
+      "icon": "⚖️",
+      "sort_order": 90,
+      "published": true,
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "重要",
+          "md": "- 被拒绝**超过 45 天**的佣金不能再申请复审。\n- 申诉机会**最多 2 次**。"
+        },
+        {
+          "type": "steps",
+          "style": "walkthrough",
+          "items": [
+            {
+              "title": "查看无效佣金",
+              "text": "点击 SCAN 右侧的 **KOMISI** 图标打开佣金页面，然后在无效佣金部分点击 **REVIEW**。",
+              "image": "img/banding-1.webp"
+            },
+            {
+              "title": "选择要申诉的佣金",
+              "text": "选择要申诉的佣金。被拒绝超过 45 天后将无法申请复审。",
+              "image": "img/banding-2.webp"
+            },
+            {
+              "title": "查看拒绝原因",
+              "text": "申诉前先查看拒绝原因，并核对原申请附件是否符合要求。",
+              "image": "img/banding-3.webp"
+            },
+            {
+              "title": "提交无效积分复审",
+              "text": "了解拒绝原因后，点击 **AJUKAN REVIEW SEKARANG**（立即申请复审）。",
+              "image": "img/banding-4.webp"
+            },
+            {
+              "title": "验证附件",
+              "text": "附上证明材料以及该佣金应被批准的理由，确保证据和理由可被接受。",
+              "image": "img/banding-5.webp"
+            },
+            {
+              "title": "申请状态",
+              "text": "提交成功后，状态变为 **SEDANG DIREVIEW**（审核中）。管理员可能拒绝申请。申诉机会最多 2 次。",
+              "image": "img/banding-6.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "report-grading",
+      "title": "门店评级报告",
+      "category": "门店活动",
+      "icon": "🏅",
+      "sort_order": 100,
+      "published": true,
+      "blocks": [
+        {
+          "type": "steps",
+          "style": "walkthrough",
+          "items": [
+            {
+              "title": "打开 GODA Mobile APP",
+              "text": "打开 GODA Mobile 应用，选择 **Akun**（账户）菜单。",
+              "image": "img/grading-1.webp"
+            },
+            {
+              "title": "选择活动",
+              "text": "向下滑动，选择要提交评级报告的活动。",
+              "image": "img/grading-2.webp"
+            },
+            {
+              "title": "填写活动资料",
+              "text": "按要上传的活动填写资料。",
+              "image": "img/grading-3.webp"
+            },
+            {
+              "title": "上传活动照片",
+              "text": "直接拍照，或从相册中选择已有的活动照片。",
+              "image": "img/grading-4.webp"
+            },
+            {
+              "title": "提交资料",
+              "text": "活动报告将发送给零售专员团队验证。验证期间状态为 **pending review**（待审核）。",
+              "image": "img/grading-5.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "contoh-dokumentasi",
+      "title": "资料示例",
+      "category": "门店活动",
+      "icon": "🗂️",
+      "sort_order": 110,
+      "published": true,
+      "blocks": [
+        {
+          "type": "steps",
+          "style": "cards",
+          "items": [
+            {
+              "title": "仓库报告",
+              "text": "用一张照片展示店内全部陈列。",
+              "image": "img/dok-warehouse.webp"
+            },
+            {
+              "title": "培训证明",
+              "text": "格式：**[课程名称 – 日期 – 讲师]**。照片需与发布的培训日程一致。",
+              "image": "img/dok-training.webp"
+            },
+            {
+              "title": "线上活动",
+              "text": "按要上传的活动填写资料。",
+              "image": "img/dok-online.webp"
+            },
+            {
+              "title": "线下活动",
+              "text": "直接拍照上传，或从相册中选择已有的活动照片。",
+              "image": "img/dok-offline.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kendala",
+      "title": "常见问题处理",
+      "category": "帮助",
+      "icon": "🛠️",
+      "sort_order": 120,
+      "published": true,
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "入库无效（GPS 无效）",
+              "md": "GPS 无效有三种可能：\n- 扫码地点不在门店设定的半径范围内。\n- 设备 GPS 不准确。\n- 坐标设置错误。\n\n**解决方法**\n- 进入 **Akun** → **Informasi Store Lengkap**（门店完整信息）查看。\n- 点击 **Cek Lokasi Saya**（查看我的位置）。\n- 如果设备在半径范围外，请截图并报告给区域经理或零售专员。\n\n**报告格式**（请用印尼语发送）\n```\nCode Store  : GD__-______\nTitik Store : __________\nTitik Device: __________\nScreenshot\nShareloc Update\n```",
+              "images": [
+                "img/kendala-sellin-1.webp",
+                "img/kendala-sellin-2.webp",
+                "img/kendala-sellin-3.webp"
+              ]
+            },
+            {
+              "q": "入库——找不到车辆 / 车辆不属于本店",
+              "md": "**解决方法**\n- 点击下方格式上的 **Salin**（复制）按钮。\n- 填写资料后发送给所在区域的零售专员（参见[联系方式](#kontak)）。\n\n**格式**（请用印尼语发送）\n```\nPengajuan keluhan : [Unit tidak ditemukan/Unit bukan milik store ini/QR Code tidak tersedia]\n\nNomor dinamo : \nKode toko : \nKode dealer : \nType, warna : \n```"
+            },
+            {
+              "q": "调店 / 删除库存",
+              "md": "已在一家门店入库的车辆，可以先删除库存，再调到**同一经销商旗下**的其他门店。\n\n**步骤**\n1. 先**扫码**车辆。\n2. 确认车辆状态为 **Unit In Stock**（在库）。\n3. 向下滑动并点击 **Hapus Stock**（删除库存）。\n4. 删除库存后，车辆状态变为 **Available from ERP**，可在同一经销商旗下的其他门店扫码**入库**。",
+              "images": [
+                "img/kendala-hapusstok-1.webp",
+                "img/kendala-hapusstok-2.webp"
+              ]
+            },
+            {
+              "q": "销售出库无效（GPS 无效）",
+              "md": "GPS 无效有三种可能：\n- 扫码地点不在门店设定的半径范围内。\n- 设备 GPS 不准确。\n- 坐标设置错误。\n\n销售出库无效时，**销量仍会计入**，但佣金为无效。\n\n**解决方法**\n- 打开 **Komisi**（佣金）菜单，选择交易并点击 **Ajukan Review Poin Invalid**（申请复审无效积分）。\n- 附上证明：车辆与客户合照、客户身份证（KTP）及车辆电机号。\n- 提交并等待 GODA 后台团队审核。",
+              "images": [
+                "img/kendala-sellout-1.webp",
+                "img/kendala-sellout-2.webp",
+                "img/kendala-sellout-3.webp"
+              ]
+            },
+            {
+              "q": "送货上门销售出库",
+              "md": "如果客户通过线上或聊天向门店下单，车辆需要送货，销售出库仍必须**符合 SOP**：\n1. 车辆与客户合照，不得翻拍其他设备。\n2. 电机号照片，不得翻拍其他设备。\n3. 身份证（KTP）/ 已填写的保修手册照片。\n\n由于在半径范围外，销售会被记录为无效，但报告仍然合规。\n\n**解决方法**\n- 附上聊天 / 订单证明。\n- 照片需带有**同一天**的时间水印。\n- 附上有效附件提交销售申诉。\n- **附件不符者不予受理。**"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kontak",
+      "title": "升级处理与联系方式",
+      "category": "帮助",
+      "icon": "📞",
+      "sort_order": 130,
+      "published": true,
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "应该向谁报告？",
+          "md": "- **日常问题** → 区域经理（Area Manager）\n- **数据 / 系统问题** → 零售专员（Retail Specialist）"
+        },
+        {
+          "type": "contact",
+          "items": [
+            {
+              "label": "零售专员 第 1 区",
+              "area": "万丹、大雅加达地区、西爪哇和中爪哇",
+              "phone": "085707725662"
+            },
+            {
+              "label": "零售专员 第 2 区",
+              "area": "东爪哇、巴厘—努沙登加拉、加里曼丹和苏拉威西",
+              "phone": "085707725667"
+            },
+            {
+              "label": "零售专员 第 3 区",
+              "area": "苏门答腊",
+              "phone": "085707725664"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

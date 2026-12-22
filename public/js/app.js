@@ -1,24 +1,26 @@
-import { renderSection, sectionText, wire, lightbox, esc, md } from './render.js?v=20261216b';
-import { loadGuide } from './data.js?v=20261216b';
+import { renderSection, sectionText, wire, lightbox, esc, md } from './render.js?v=20261222a';
+import { loadGuide } from './data.js?v=20261222a';
+import { t, lang, LANGS, setLang, applyStatic } from './i18n.js?v=20261222a';
+applyStatic();
 
 const $ = (s) => document.querySelector(s);
 const content = $('#content');
 
 function fmtDate(iso) {
   try {
-    return new Date(iso).toLocaleString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+    return new Date(iso).toLocaleString(t('locale'), { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
   } catch { return ''; }
 }
 
 function render(data) {
   const { meta = {}, sections } = data;
-  document.title = `Guidebook ${meta.title || 'GODA Mobile Apps'}`;
+  document.title = t('pageTitle');
   $('#kicker').textContent = meta.kicker || 'Handbook';
   $('#heroTitle').textContent = meta.title || 'GODA Mobile Apps';
   $('#tagline').textContent = meta.tagline || '';
   $('#intro').innerHTML = md(meta.intro || '');
   $('#footer').textContent = meta.footer || 'GODA';
-  $('#updated').textContent = data.updated_at ? `Terakhir diperbarui ${fmtDate(data.updated_at)}` : '';
+  $('#updated').textContent = (t('fallbackNote') ? t('fallbackNote') + ' · ' : '') + (data.updated_at ? `${t('updated')} ${fmtDate(data.updated_at)}` : '');
 
   // daftar isi per kategori
   const cats = [];
@@ -28,7 +30,7 @@ function render(data) {
     if (!g) cats.push((g = { name: c, items: [] }));
     g.items.push({ s, i });
   });
-  $('#toc').innerHTML = `<div class="toc-title">Daftar Isi</div>` + cats.map((g) => `
+  $('#toc').innerHTML = `<div class="toc-title">${esc(t('toc'))}</div>` + cats.map((g) => `
     <div class="toc-group"><div class="toc-cat">${esc(g.name)}</div>
     ${g.items.map(({ s, i }) => `<a href="#${esc(s.slug)}" data-link="${esc(s.slug)}"><span class="ti">${esc(s.icon || '•')}</span><span>${esc(s.title)}</span><em>${String(i + 1).padStart(2, '0')}</em></a>`).join('')}
     </div>`).join('');
@@ -127,6 +129,14 @@ $('#bnav').addEventListener('click', (e) => {
 });
 addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeMenu(); closeSearch(); } });
 
+// ---------- bahasa ----------
+const langBtn = $('#langBtn'), langMenu = $('#langMenu');
+langBtn.querySelector('span').textContent = LANGS.find((l) => l.code === lang).short;
+langMenu.innerHTML = LANGS.map((l) => `<button type="button" role="menuitemradio" aria-checked="${l.code === lang}" data-lang="${l.code}"><b>${l.short}</b>${esc(l.name)}${l.code === lang ? '<i>✓</i>' : ''}</button>`).join('');
+langBtn.onclick = (e) => { e.stopPropagation(); const open = langMenu.hidden; langMenu.hidden = !open; langBtn.setAttribute('aria-expanded', open); };
+langMenu.onclick = (e) => { const b = e.target.closest('[data-lang]'); if (b) setLang(b.dataset.lang); };
+document.addEventListener('click', (e) => { if (!e.target.closest('.lang')) { langMenu.hidden = true; langBtn.setAttribute('aria-expanded', 'false'); } });
+
 // ---------- tema ----------
 $('#themeBtn').onclick = () => {
   const cur = document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
@@ -164,7 +174,7 @@ function buildSearch(sections) {
     sel = 0;
     box.innerHTML = hits.length
       ? hits.map((h) => `<a class="r" href="#${esc(h.x.s.slug)}"><b>${esc(h.x.s.icon || '')} ${esc(h.x.s.title)}</b><span>${h.snip}</span></a>`).join('')
-      : `<div class="empty">Tidak ditemukan untuk “${esc(q.value)}”.<br>Coba kata lain, atau hubungi <a href="#kontak">Contact Person</a>.</div>`;
+      : `<div class="empty">${esc(t('notFound'))} “${esc(q.value)}”.<br>${esc(t('tryOther'))} <a href="#kontak">${esc(t('contact'))}</a>.</div>`;
     box.hidden = false; paint();
   };
   q.onkeydown = (e) => {
@@ -195,11 +205,11 @@ function buildSearch(sections) {
   });
 }
 
-loadGuide()
+loadGuide(lang)
   .then(render)
   .catch((e) => {
     console.error(e);
-    content.innerHTML = `<div class="callout t-danger"><h4>Gagal memuat panduan</h4><p>Periksa koneksi internet lalu muat ulang halaman.</p></div>`;
+    content.innerHTML = `<div class="callout t-danger"><h4>${esc(t('loadFail'))}</h4><p>${esc(t('loadFailMsg'))}</p></div>`;
   });
 
 addEventListener('popstate', () => location.hash && goTo(location.hash.slice(1)));

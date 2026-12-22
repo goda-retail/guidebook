@@ -1,3 +1,4 @@
+import { t } from './i18n.js?v=20261222a';
 // Shared renderer — dipakai oleh halaman publik dan preview di admin.
 const ROOT = new URL('../', import.meta.url);
 
@@ -45,7 +46,7 @@ export function md(src = '') {
       const buf = []; i++;
       while (i < lines.length && !/^```/.test(lines[i])) buf.push(lines[i++]);
       i++;
-      out += `<div class="code-box"><button type="button" class="copy-btn" aria-label="Salin format">${COPY_ICON}<span>Salin</span></button><pre class="code">${esc(buf.join('\n'))}</pre></div>`;
+      out += `<div class="code-box"><button type="button" class="copy-btn" aria-label="${t('copyAria')}">${COPY_ICON}<span>${t('copy')}</span></button><pre class="code">${esc(buf.join('\n'))}</pre></div>`;
       continue;
     }
     if (/^\s*[-•]\s+/.test(l)) {
@@ -89,11 +90,11 @@ const B = {
         <div class="walk-stage">
           <div class="phone">${items.map((s, n) => `<div class="phone-slide${n ? '' : ' on'}">${img(s.image, s.title, '', g, true)}</div>`).join('')}</div>
           <div class="walk-nav">
-            <button class="wbtn" data-prev aria-label="Sebelumnya">‹</button>
+            <button class="wbtn" data-prev aria-label="${t('prev')}">‹</button>
             <span class="walk-count"><b data-cur>1</b> / ${items.length}</span>
             <span class="walk-dots" aria-hidden="true">${items.map((_, n) => `<i class="${n ? '' : 'on'}"></i>`).join('')}</span>
-            <button class="wbtn" data-next aria-label="Berikutnya">›</button>
-            <button class="wbtn zoom" data-zoomcur aria-label="Perbesar gambar">⤢</button>
+            <button class="wbtn" data-next aria-label="${t('next')}">›</button>
+            <button class="wbtn zoom" data-zoomcur aria-label="${t('zoom')}">⤢</button>
           </div>
         </div>
         <ol class="walk-steps">${items.map((s, n) => `
@@ -119,7 +120,7 @@ const B = {
 
   gallery: (b, ctx) => {
     const g = `${ctx.slug}-${ctx.i}`;
-    const badge = b.variant === 'good' ? '<span class="badge ok">✓ Benar</span>' : b.variant === 'bad' ? '<span class="badge bad">✕ Salah</span>' : '';
+    const badge = b.variant === 'good' ? `<span class="badge ok">${t('good')}</span>` : b.variant === 'bad' ? `<span class="badge bad">${t('bad')}</span>` : '';
     return `${b.heading ? `<h3 class="block-h">${esc(b.heading)}</h3>` : ''}
       <div class="gallery v-${esc(b.variant || 'plain')} n-${(b.items || []).length}">${(b.items || []).map((it) => `
         <figure>${badge}${img(it.image, it.caption, '', g)}${it.caption ? `<figcaption>${esc(it.caption)}</figcaption>` : ''}</figure>`).join('')}</div>`;
@@ -143,7 +144,7 @@ const B = {
       const digits = String(c.phone || '').replace(/\D/g, '');
       const wa = digits.replace(/^0/, '62');
       return `<div class="contact"><div><h4>${esc(c.label)}</h4><p>${esc(c.area || '')}</p><div class="phone-no">${esc(c.phone || '')}</div></div>
-        <div class="c-actions"><a class="btn wa" href="https://wa.me/${wa}" target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost" href="tel:${digits}">Telepon</a></div></div>`;
+        <div class="c-actions"><a class="btn wa" href="https://wa.me/${wa}" target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost" href="tel:${digits}">${t('call')}</a></div></div>`;
     }).join('')}</div>`,
 
   image: (b, ctx) => `<figure class="single">${img(b.src, b.caption, '', `${ctx.slug}-${ctx.i}`)}${b.caption ? `<figcaption>${esc(b.caption)}</figcaption>` : ''}</figure>`,
@@ -158,7 +159,7 @@ export function renderSection(s, index) {
   return `<section class="sec" id="${esc(s.slug)}" data-slug="${esc(s.slug)}">
     <header class="sec-head"><span class="sec-icon">${esc(s.icon || '📘')}</span>
       <div><div class="sec-cat">${String(index + 1).padStart(2, '0')} · ${esc(s.category || '')}</div><h2>${esc(s.title)}</h2></div>
-      <a class="anchor" href="#${esc(s.slug)}" aria-label="Link ke bagian ini">#</a></header>
+      <a class="anchor" href="#${esc(s.slug)}" aria-label="${t('anchor')}">#</a></header>
     ${(s.blocks || []).map((b, i) => renderBlock(b, { slug: s.slug, i })).join('')}
   </section>`;
 }
@@ -186,9 +187,9 @@ export function wire(root = document) {
       const ok = await copyText(text);
       const label = b.querySelector('span');
       b.classList.toggle('done', ok);
-      label.textContent = ok ? 'Tersalin ✓' : 'Gagal, salin manual';
+      label.textContent = ok ? t('copied') : t('copyFail');
       clearTimeout(b._t);
-      b._t = setTimeout(() => { b.classList.remove('done'); label.textContent = 'Salin'; }, 2000);
+      b._t = setTimeout(() => { b.classList.remove('done'); label.textContent = t('copy'); }, 2000);
     });
   });
   root.querySelectorAll('[data-walk]').forEach((w) => {
@@ -244,8 +245,8 @@ export function lightbox() {
   if (lb) return;
   lb = document.createElement('div');
   lb.className = 'lb';
-  lb.innerHTML = `<button class="lb-x" aria-label="Tutup">✕</button><button class="lb-p" aria-label="Sebelumnya">‹</button>
-    <figure><img alt=""><figcaption></figcaption></figure><button class="lb-n" aria-label="Berikutnya">›</button>`;
+  lb.innerHTML = `<button class="lb-x" aria-label="${t('close')}">✕</button><button class="lb-p" aria-label="${t('prev')}">‹</button>
+    <figure><img alt=""><figcaption></figcaption></figure><button class="lb-n" aria-label="${t('next')}">›</button>`;
   document.body.appendChild(lb);
   let list = [], k = 0;
   const show = () => {

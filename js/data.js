@@ -26,7 +26,30 @@ async function fromBundle() {
   return { ...j, source: 'bundle' };
 }
 
-export async function loadGuide() {
+async function translate(d, lang) {
+  if (!lang || lang === 'id') return d;
+  try {
+    const r = await fetch(new URL(`../content.${lang}.json`, import.meta.url), { cache: 'no-cache' });
+    if (!r.ok) throw new Error(r.status);
+    const tr = await r.json();
+    const bySlug = Object.fromEntries((tr.sections || []).map((s) => [s.slug, s]));
+    return {
+      ...d,
+      meta: { ...d.meta, ...(tr.meta || {}) },
+      sections: d.sections.map((s) => (bySlug[s.slug] ? { ...bySlug[s.slug], sort_order: s.sort_order, slug: s.slug } : s)),
+      lang,
+    };
+  } catch (e) {
+    console.warn('[guide] terjemahan tidak tersedia:', e.message);
+    return d;
+  }
+}
+
+export async function loadGuide(lang = 'id') {
+  return translate(await loadBase(), lang);
+}
+
+async function loadBase() {
   if (hasBackend()) {
     try {
       const d = await fromSupabase();

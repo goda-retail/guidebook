@@ -1,0 +1,660 @@
+{
+  "meta": {
+    "title": "GODA Mobile Apps",
+    "kicker": "Handbook · Retail Department",
+    "tagline": "Centralized Operational System for GODA",
+    "intro": "The complete guide to using the GODA Mobile APP: installation, Sell In, Sell Out, commissions, appeals, grading reports and troubleshooting.",
+    "footer": "GODA · Safer Smart EV — Retail Department"
+  },
+  "sections": [
+    {
+      "slug": "kenalan",
+      "title": "Get to Know the GODA Mobile APP",
+      "category": "Introduction",
+      "icon": "👋",
+      "sort_order": 10,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "An integrated operational platform for monitoring unit stock, scan activity, transaction validation, store commissions and store performance — all in one transparent, measurable digital ecosystem."
+        },
+        {
+          "type": "features",
+          "items": [
+            {
+              "icon": "📦",
+              "title": "Stock Monitoring",
+              "text": "Track unit stock positions accurately and in real time."
+            },
+            {
+              "icon": "🔳",
+              "title": "QR Validation",
+              "text": "Validate transactions by scanning the unit's QR code or barcode."
+            },
+            {
+              "icon": "💰",
+              "title": "Commission Monitoring",
+              "text": "Transparent store commission for every transaction."
+            },
+            {
+              "icon": "📈",
+              "title": "Store Performance",
+              "text": "Complete monitoring of store performance."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "variant": "phones",
+          "items": [
+            {
+              "image": "img/app-1.webp",
+              "caption": "Store Performance"
+            },
+            {
+              "image": "img/app-2.webp",
+              "caption": "Home"
+            },
+            {
+              "image": "img/app-3.webp",
+              "caption": "Home & Points"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kenapa",
+      "title": "Why the GODA Mobile APP?",
+      "category": "Introduction",
+      "icon": "💡",
+      "sort_order": 20,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The GODA app helps every user work **faster, more accurately and with more control** in their daily activities.\n\nTasks that used to be done manually now run in one integrated system, so data is easier to monitor and decisions can be based on up-to-date information."
+        },
+        {
+          "type": "features",
+          "items": [
+            {
+              "icon": "⚡",
+              "title": "Fast Validation",
+              "text": "Faster sell in and sell out with automatic QR-based validation."
+            },
+            {
+              "icon": "🛡️",
+              "title": "Fraud Prevention",
+              "text": "GPS and dealer validation prevent misuse of transactions and commissions."
+            },
+            {
+              "icon": "🎯",
+              "title": "Better Decisions",
+              "text": "Centralized data supports more precise, measurable operational strategy."
+            },
+            {
+              "icon": "🧾",
+              "title": "No More Manual Work",
+              "text": "The app helps management remove manual processes for more accurate data."
+            },
+            {
+              "icon": "📡",
+              "title": "Real-Time Monitoring",
+              "text": "Live visibility of store performance for quick decisions."
+            },
+            {
+              "icon": "✅",
+              "title": "Stock Accuracy",
+              "text": "Accurate, up-to-date unit inventory that can be verified at any time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "instalasi-ios",
+      "title": "Installing on iOS",
+      "category": "Installation",
+      "icon": "🍎",
+      "sort_order": 30,
+      "published": true,
+      "blocks": [
+        {
+          "type": "steps",
+          "style": "list",
+          "aside": "img/ios-install.svg",
+          "items": [
+            {
+              "title": "Open Safari on your iPhone",
+              "text": "From the Home Screen, tap the Safari icon (blue compass). GODA can **only be installed through Safari**, not other apps."
+            },
+            {
+              "title": "Type the app address in the address bar",
+              "text": "Tap the search field, then enter:\nhttps://goda-resource.cloud/app/login"
+            },
+            {
+              "title": "Create a shortcut on your iPhone/iPad",
+              "text": "Once the page opens in Safari, tap the **Share** button. Choose **\"Add to Home Screen\"**, then tap **Add** to save the app to your home screen."
+            },
+            {
+              "title": "Log in — the GODA Mobile APP is ready",
+              "text": "Open the app from the icon on your home screen and log in with the account you were given."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "instalasi-android",
+      "title": "Installing on Android",
+      "category": "Installation",
+      "icon": "🤖",
+      "sort_order": 40,
+      "published": true,
+      "blocks": [
+        {
+          "type": "steps",
+          "style": "list",
+          "aside": "img/android-phone.webp",
+          "items": [
+            {
+              "title": "Open the browser on your Android",
+              "text": "Open Google Chrome, then go to:\nhttps://goda-resource.cloud/app/login"
+            },
+            {
+              "title": "Install the GODA Mobile App",
+              "text": "When the page opens, tap the **Install GODA App** button."
+            },
+            {
+              "title": "Start the installation",
+              "text": "Tap **Instal** to start installing the app. Wait until the installation finishes."
+            },
+            {
+              "title": "Installation complete",
+              "text": "The app is installed. You can open it right away and log in with the account you were given."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sell-in",
+      "title": "How to Sell In",
+      "category": "Transactions",
+      "icon": "📥",
+      "sort_order": 50,
+      "published": true,
+      "blocks": [
+        {
+          "type": "steps",
+          "style": "list",
+          "items": [
+            {
+              "title": "Open the GODA Mobile APP",
+              "text": "Open the GODA Mobile app and make sure there is a unit ready to be processed."
+            },
+            {
+              "title": "Start scanning",
+              "text": "Tap **Scan**, then point the camera at the unit's barcode until it is read."
+            },
+            {
+              "title": "If the camera can't detect the QR code",
+              "text": "Scroll down and use **Input Manual QR Code**. Enter the Serial Number printed on the QR sticker, then tap **Cek QR Code**."
+            },
+            {
+              "title": "Check the GODA unit details",
+              "text": "When the unit details appear, tap **Sell In**. Wait a moment until the process finishes."
+            },
+            {
+              "title": "SELL-IN successful",
+              "text": "The unit status changes to **In Stock** and can be checked in the **Stok** menu."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "style": "walkthrough",
+          "heading": "Sell In step by step",
+          "items": [
+            {
+              "title": "Open the GODA Mobile APP",
+              "text": "Tap the **SCAN** icon in the middle and point the camera at the QR sticker on the unit.",
+              "image": "img/sellin-1.webp"
+            },
+            {
+              "title": "Unit available from ERP",
+              "text": "If successful, a notice shows the unit is available in ERP. If you see a different screen, take a screenshot and report it to the Contact Person.",
+              "image": "img/sellin-2.webp"
+            },
+            {
+              "title": "Tap Sell In",
+              "text": "Add the unit to store stock by tapping **SELL IN**. The button is at the bottom of the *Hasil Scan* (scan result) page.",
+              "image": "img/sellin-3.webp"
+            },
+            {
+              "title": "Confirm Sell In",
+              "text": "Tap **OKE** to continue, then tap **SELL IN** again.",
+              "image": "img/sellin-4.webp"
+            },
+            {
+              "title": "Scan successful",
+              "text": "The unit has been added to stock and can now be Sold Out.",
+              "image": "img/sellin-5.webp"
+            },
+            {
+              "title": "Remove stock",
+              "text": "If the unit is moving from this store to another store in the same group, tap **HAPUS STOCK** (remove stock). The unit can then be scanned again.",
+              "image": "img/sellin-6.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sell-out",
+      "title": "How to Sell Out",
+      "category": "Transactions",
+      "icon": "📤",
+      "sort_order": 60,
+      "published": true,
+      "blocks": [
+        {
+          "type": "steps",
+          "style": "list",
+          "items": [
+            {
+              "title": "Open the GODA Mobile APP",
+              "text": "Open the GODA Mobile app and make sure there is a unit ready to be processed."
+            },
+            {
+              "title": "Start scanning",
+              "text": "Tap **Scan**, then point the camera at the unit's barcode until it is read."
+            },
+            {
+              "title": "Check the GODA unit details",
+              "text": "When the unit details appear, tap **Sell Out**."
+            },
+            {
+              "title": "Fill in the customer data",
+              "text": "Fill in the customer data as requested. When everything is correct, tap **Simpan** (Save) to save the transaction."
+            },
+            {
+              "title": "SELL-OUT successful",
+              "text": "Make sure the upload is **100% complete** and the Sell Out succeeded. The transaction is saved and the unit status is updated."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Note — Sell Out outside the radius",
+          "md": "Fill in the customer data as requested. When everything is correct, tap **Simpan** (Save) to save the transaction. See also [Troubleshooting](#kendala)."
+        },
+        {
+          "type": "steps",
+          "style": "walkthrough",
+          "heading": "Sell Out step by step",
+          "items": [
+            {
+              "title": "Open the GODA Mobile APP",
+              "text": "Tap the **SCAN** icon in the middle and point the camera at the QR sticker on the unit.",
+              "image": "img/sellout-1.webp"
+            },
+            {
+              "title": "Unit In Stock",
+              "text": "If successful, a notice shows the unit is **In Stock**. Scroll down and tap **SELL OUT**.",
+              "image": "img/sellout-2.webp"
+            },
+            {
+              "title": "Sell Out",
+              "text": "Fill in the customer data in the requested fields.",
+              "image": "img/sellout-3.webp"
+            },
+            {
+              "title": "Sell Out attachments",
+              "text": "Upload the Sell Out attachments according to the standard (see [Sell Out Attachments](#lampiran-sell-out)). Tap **SELL OUT** at the bottom of the page, then confirm.",
+              "image": "img/sellout-4.webp"
+            },
+            {
+              "title": "Sell Out successful",
+              "text": "The unit is now marked **\"Unit Sudah Sold Out\"** and its commission appears in the **KOMISI** menu.",
+              "image": "img/sellout-5.webp"
+            },
+            {
+              "title": "Commission status",
+              "text": "The commission counts as **valid** when the GPS matches the central setting. If a commission is invalid, check the [Commission](#komisi) page and report it to the Contact Person.",
+              "image": "img/sellout-6.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lampiran-sell-out",
+      "title": "Sell Out Attachments",
+      "category": "Transactions",
+      "icon": "📸",
+      "sort_order": 70,
+      "published": true,
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "ok",
+          "title": "CORRECT attachments",
+          "md": "1. **Photo of the unit & customer**, clearly visible. Do not photograph another device's screen.\n2. **Photo of the unit's dynamo** showing the dynamo serial number.\n3. **Photo of the ID card (KTP) / filled-in warranty book**. Either one is valid."
+        },
+        {
+          "type": "gallery",
+          "variant": "good",
+          "items": [
+            {
+              "image": "img/lampiran-benar.webp",
+              "caption": "Example of a correct attachment"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "danger",
+          "title": "NOT ACCEPTED",
+          "md": "1. Photographing another device is not allowed.\n2. Timestamp/timemark photos are only for appeals, not for sell out."
+        },
+        {
+          "type": "gallery",
+          "variant": "bad",
+          "items": [
+            {
+              "image": "img/lampiran-tidak.webp",
+              "caption": "Not accepted"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "variant": "bad",
+          "heading": "WRONG attachments",
+          "items": [
+            {
+              "image": "img/lampiran-salah-1.webp",
+              "caption": "Wrong example 1"
+            },
+            {
+              "image": "img/lampiran-salah-2.webp",
+              "caption": "Wrong example 2"
+            },
+            {
+              "image": "img/lampiran-salah-3.webp",
+              "caption": "Wrong example 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "komisi",
+      "title": "Commission",
+      "category": "Commission",
+      "icon": "💰",
+      "sort_order": 80,
+      "published": true,
+      "blocks": [
+        {
+          "type": "text",
+          "md": "There are 3 commission statuses: **Under Review**, **Invalid** and **Valid**."
+        },
+        {
+          "type": "status",
+          "aside": "img/komisi.webp",
+          "items": [
+            {
+              "tone": "info",
+              "title": "Under Review",
+              "text": "Your commission is being reviewed. After review it becomes Valid or Invalid."
+            },
+            {
+              "tone": "ok",
+              "title": "Valid Commission",
+              "text": "The commission has been approved by the Back End team and is ready to be paid out."
+            },
+            {
+              "tone": "danger",
+              "title": "Invalid Commission",
+              "text": "A commission becomes Invalid when the Sell Out documentation does not meet the format."
+            },
+            {
+              "tone": "warn",
+              "title": "Review invalid points",
+              "text": "Invalid points/commissions can be resubmitted for review/appeal by tapping **Review** and choosing which points to submit."
+            },
+            {
+              "tone": "warn",
+              "title": "Invalid review request",
+              "text": "Attach supporting evidence and your explanation. Tick *\"Saya memastikan data pengajuan review komisi invalid sudah benar\"* (I confirm the data is correct), then tap **Kirim Pengajuan Review**."
+            },
+            {
+              "tone": "info",
+              "title": "Invalid request status",
+              "text": "The central Back End/Admin team will review your request."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "banding",
+      "title": "Submitting an Appeal",
+      "category": "Commission",
+      "icon": "⚖️",
+      "sort_order": 90,
+      "published": true,
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Important",
+          "md": "- Commissions rejected **more than 45 days** ago can no longer be reviewed.\n- You can appeal **at most 2 times**."
+        },
+        {
+          "type": "steps",
+          "style": "walkthrough",
+          "items": [
+            {
+              "title": "Check invalid commissions",
+              "text": "Tap the **KOMISI** icon to the right of SCAN to open the commission page, then tap **REVIEW** in the Invalid Commission section.",
+              "image": "img/banding-1.webp"
+            },
+            {
+              "title": "Choose the commission to appeal",
+              "text": "Choose the commission you want to appeal. More than 45 days after rejection it can no longer be reviewed.",
+              "image": "img/banding-2.webp"
+            },
+            {
+              "title": "Check the rejection reason",
+              "text": "Check the rejection reason and whether the attachments of the original submission were correct before appealing.",
+              "image": "img/banding-3.webp"
+            },
+            {
+              "title": "Submit the invalid point review",
+              "text": "Once you understand the rejection reason, tap **AJUKAN REVIEW SEKARANG**.",
+              "image": "img/banding-4.webp"
+            },
+            {
+              "title": "Validation attachments",
+              "text": "Attach evidence and the reason this commission should be approved. Make sure the evidence and reason are acceptable.",
+              "image": "img/banding-5.webp"
+            },
+            {
+              "title": "Request status",
+              "text": "After submitting, the status becomes **SEDANG DIREVIEW** (under review). Admin can reject the request. You can appeal at most 2 times.",
+              "image": "img/banding-6.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "report-grading",
+      "title": "Store Grading Report",
+      "category": "Store Activity",
+      "icon": "🏅",
+      "sort_order": 100,
+      "published": true,
+      "blocks": [
+        {
+          "type": "steps",
+          "style": "walkthrough",
+          "items": [
+            {
+              "title": "Open the GODA Mobile APP",
+              "text": "Open the GODA Mobile app and choose the **Akun** (Account) menu.",
+              "image": "img/grading-1.webp"
+            },
+            {
+              "title": "Choose the activity",
+              "text": "Scroll down and choose the activity you want to report for grading.",
+              "image": "img/grading-2.webp"
+            },
+            {
+              "title": "Fill in the activity data",
+              "text": "Fill in the data for the activity you are uploading.",
+              "image": "img/grading-3.webp"
+            },
+            {
+              "title": "Upload activity documentation",
+              "text": "Take a photo directly, or choose from the gallery if you already have documentation.",
+              "image": "img/grading-4.webp"
+            },
+            {
+              "title": "Send the documentation",
+              "text": "The activity report is sent to the Retail Specialist team for validation. During validation the data shows **pending review**.",
+              "image": "img/grading-5.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "contoh-dokumentasi",
+      "title": "Documentation Examples",
+      "category": "Store Activity",
+      "icon": "🗂️",
+      "sort_order": 110,
+      "published": true,
+      "blocks": [
+        {
+          "type": "steps",
+          "style": "cards",
+          "items": [
+            {
+              "title": "Warehouse Report",
+              "text": "Shows the entire in-store display in one photo.",
+              "image": "img/dok-warehouse.webp"
+            },
+            {
+              "title": "Training Proof",
+              "text": "Format: **[Session Title – Date – Speaker]**. The photo must match the shared training schedule.",
+              "image": "img/dok-training.webp"
+            },
+            {
+              "title": "Online Event",
+              "text": "Fill in the data for the activity you are uploading.",
+              "image": "img/dok-online.webp"
+            },
+            {
+              "title": "Offline Event",
+              "text": "Upload documentation by taking a photo directly, or choose from the gallery if you already have it.",
+              "image": "img/dok-offline.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kendala",
+      "title": "Troubleshooting",
+      "category": "Help",
+      "icon": "🛠️",
+      "sort_order": 120,
+      "published": true,
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Sell In Invalid (GPS invalid)",
+              "md": "If the GPS is invalid, there are three possibilities:\n- The scan was done outside the store's set radius.\n- The device GPS is inaccurate.\n- The coordinates were set incorrectly.\n\n**Solution**\n- Check **Akun** → **Informasi Store Lengkap**.\n- Tap **Cek Lokasi Saya**.\n- If the device is outside the radius, take a screenshot and report it to the Area Manager or Retail Specialist.\n\n**Report format** (send in Indonesian)\n```\nCode Store  : GD__-______\nTitik Store : __________\nTitik Device: __________\nScreenshot\nShareloc Update\n```",
+              "images": [
+                "img/kendala-sellin-1.webp",
+                "img/kendala-sellin-2.webp",
+                "img/kendala-sellin-3.webp"
+              ]
+            },
+            {
+              "q": "Sell In – Unit not found / Unit does not belong to this store",
+              "md": "**Solution**\n- Tap **Salin** (Copy) on the format below.\n- Fill in the data and send it to your area's Retail Specialist (see [Contact](#kontak)).\n\n**Format** (send in Indonesian)\n```\nPengajuan keluhan : [Unit tidak ditemukan/Unit bukan milik store ini/QR Code tidak tersedia]\n\nNomor dinamo : \nKode toko : \nKode dealer : \nType, warna : \n```"
+            },
+            {
+              "q": "Moving / Removing Stock",
+              "md": "A unit that was Sold In at one store can be moved to another store **under the same dealer** by removing it from stock first.\n\n**Steps**\n1. **Scan** the unit first.\n2. Make sure the unit status is **Unit In Stock**.\n3. Scroll down and tap **Hapus Stock** (remove stock).\n4. The removed unit becomes **Available from ERP** and can be scanned for **Sell In** at another store under the same dealer.",
+              "images": [
+                "img/kendala-hapusstok-1.webp",
+                "img/kendala-hapusstok-2.webp"
+              ]
+            },
+            {
+              "q": "Sell Out Invalid (GPS invalid)",
+              "md": "If the GPS is invalid, there are three possibilities:\n- The scan was done outside the store's set radius.\n- The device GPS is inaccurate.\n- The coordinates were set incorrectly.\n\nWhen a Sell Out is invalid, **the sale still counts**, but the commission becomes Invalid.\n\n**Solution**\n- Open **Komisi**, then choose the transaction to **Ajukan Review Poin Invalid** (request an invalid point review).\n- Attach evidence: photo of the unit + customer, customer ID card (KTP) and the unit's dynamo number.\n- Submit and wait for the GODA Backend team's review.",
+              "images": [
+                "img/kendala-sellout-1.webp",
+                "img/kendala-sellout-2.webp",
+                "img/kendala-sellout-3.webp"
+              ]
+            },
+            {
+              "q": "Sell Out by Delivery (unit delivered)",
+              "md": "If a customer orders online or via chat and the unit must be delivered, the sell out must still **FOLLOW THE SOP**:\n1. Photo of the unit + customer, not photographing another device.\n2. Photo of the dynamo number, not photographing another device.\n3. Photo of the ID card (KTP) / filled-in warranty book.\n\nThe sale will be recorded as invalid because it is outside the radius, but the report is still correct.\n\n**Solution**\n- Attach the chat / order evidence.\n- Photos with a timestamp/timemark **ON THE SAME DAY**.\n- Submit a sales appeal with valid attachments.\n- **NOT ACCEPTED IF THE ATTACHMENTS DO NOT MATCH.**"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kontak",
+      "title": "Escalation & Contact Information",
+      "category": "Help",
+      "icon": "📞",
+      "sort_order": 130,
+      "published": true,
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Who should I report to?",
+          "md": "- **Daily issues** → Area Manager\n- **Data / system issues** → Retail Specialist"
+        },
+        {
+          "type": "contact",
+          "items": [
+            {
+              "label": "Retail Specialist Area 1",
+              "area": "Banten, Greater Jakarta, West Java & Central Java",
+              "phone": "085707725662"
+            },
+            {
+              "label": "Retail Specialist Area 2",
+              "area": "East Java, Bali–Nusa Tenggara, Kalimantan & Sulawesi",
+              "phone": "085707725667"
+            },
+            {
+              "label": "Retail Specialist Area 3",
+              "area": "Sumatra",
+              "phone": "085707725664"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

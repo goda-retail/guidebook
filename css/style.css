@@ -438,3 +438,15 @@ mark { background: #ffd8b0; color: #2a1d16; border-radius: 3px; padding: 0 2px; 
 @media (display-mode: standalone) and (max-width: 760px) {
   .hero { padding-top: calc(env(safe-area-inset-top) + 20px); }
 }
+
+/* ===== Pilihan bahasa ===== */
+.lang { position: relative; flex: none; }
+.lang-btn { width: auto; padding: 0 10px; gap: 6px; display: inline-flex; font-size: 13px; font-weight: 500; }
+.lang-btn span { line-height: 1; }
+.lang-menu { position: absolute; right: 0; top: 48px; z-index: 70; min-width: 190px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); padding: 6px; }
+.lang-menu button { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; border: 0; background: none; color: var(--ink); padding: 10px 12px; border-radius: 10px; font-size: 14px; }
+.lang-menu button:hover { background: var(--surface-2); }
+.lang-menu b { min-width: 34px; font-size: 12px; color: var(--o1); }
+.lang-menu i { margin-left: auto; font-style: normal; color: var(--ok); }
+.lang-menu button[aria-checked="true"] { background: var(--surface-2); }
+html[lang^="zh"] body { font-family: 'Lexend', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif; font-weight: 400; }

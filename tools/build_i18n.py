@@ -1,10 +1,10 @@
-"""Buat public/content.en.json & public/content.zh.json dari public/content.json + terjemahan di tools/i18n/<lang>.json.
+"""Buat public/retail-app/content.en.json & public/retail-app/content.zh.json dari public/retail-app/content.json + terjemahan di tools/i18n/<lang>.json.
 Kunci terjemahan = path teks di content.json, mis. "sections[2].blocks[0].items[1].text".
 Jalankan: python3 tools/build_i18n.py   (cetak kunci yang belum diterjemahkan)"""
 import json, re, copy, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KEYS = {'title', 'category', 'md', 'text', 'q', 'caption', 'label', 'heading', 'area', 'kicker', 'tagline', 'intro', 'footer'}
-base = json.loads((ROOT / 'public/content.json').read_text())
+base = json.loads((ROOT / "public/retail-app/content.json").read_text())
 
 def flat(v, path='', out=None):
     out = {} if out is None else out
@@ -31,5 +31,5 @@ for lang in ('en', 'zh'):
     missing = [k for k in src if k not in tr]
     for k, v in tr.items():
         if k in src: setp(out, k, v)
-    (ROOT / f'public/content.{lang}.json').write_text(json.dumps(out, ensure_ascii=False, indent=2))
+    (ROOT / f"public/retail-app/content.{lang}.json").write_text(json.dumps(out, ensure_ascii=False, indent=2))
     print(lang, 'ok', 'belum diterjemahkan:', missing or '-')

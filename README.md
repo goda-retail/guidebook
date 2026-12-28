@@ -1,6 +1,6 @@
 # GODA Mobile Apps — Guidebook Online
 
-**Live:** https://goda-retail.github.io/guidebook/  ·  **Admin:** https://goda-retail.github.io/guidebook/admin/
+**Live:** https://goda-retail.github.io/guidebook/retail-app/  ·  **Admin:** https://goda-retail.github.io/guidebook/retail-app/admin/
 
 Hosting: **GitHub Pages** dari branch `gh-pages` (isi folder `public/`). Database & gambar: Supabase project *Cobain Dulu*.
 Update isi panduan cukup lewat panel admin — tidak perlu deploy ulang. Deploy ulang hanya kalau kode diubah: salin isi `public/` ke branch `gh-pages` lalu push.
@@ -36,7 +36,7 @@ Langkah 1–3 diperlukan supaya isi bisa diupdate dari panel admin tanpa coding.
    - **Project URL** → `supabaseUrl`
    - **anon public key** → `supabaseAnonKey`
 
-## 2. Isi `public/config.js`
+## 2. Isi `public/retail-app/config.js`
 
 ```js
 window.GUIDE_CONFIG = {
@@ -105,6 +105,12 @@ Isi ada di `public/branding/content.json` (pemilihan ruko, pengukuran, budget re
 ## Bahasa (Indonesia / English / 中文)
 
 Pilihan bahasa ada di tombol 🌐 di kanan atas (atau tambahkan `?lang=en` / `?lang=zh` di alamat).
-Bahasa Indonesia diambil dari Supabase seperti biasa. Versi EN/ZH dibaca dari `public/content.en.json` dan `public/content.zh.json`,
+Bahasa Indonesia diambil dari Supabase seperti biasa. Versi EN/ZH dibaca dari `public/retail-app/content.en.json` dan `public/retail-app/content.zh.json`,
 yang dibuat oleh `python3 tools/build_i18n.py` dari terjemahan di `tools/i18n/`. **Kalau isi Indonesia diubah lewat admin, terjemahannya perlu diperbarui juga**;
 bagian yang belum diterjemahkan otomatis tampil dalam bahasa Indonesia.
+
+## Struktur alamat
+
+- Guidebook GODA Mobile Apps: `public/retail-app/` → https://goda-retail.github.io/guidebook/retail-app/
+- Guidebook Branding Retail: `public/branding/` → https://goda-retail.github.io/guidebook/branding/
+- `public/index.html` dan `public/admin/index.html` hanya mengalihkan link lama ke `retail-app/` (query `?lang=` dan `#bagian` ikut terbawa).

@@ -1,0 +1,548 @@
+{
+ "meta": {
+  "title": "Distributor GODA",
+  "kicker": "Guidebook · Distributor / Pelanggan",
+  "tagline": "Panduan memantau toko, stok, dan komisi di GODA Resource",
+  "intro": "Cara memakai **system.goda-resource.cloud/admin** untuk dealer: cek toko, stok, penjualan, komisi, dan grade.",
+  "footer": "GODA · Safer Smart EV — Retail Department",
+  "roles": [
+   {
+    "id": "master_distributor",
+    "label": "Distributor / Pelanggan",
+    "icon": "🏢",
+    "desc": "Dealer: memantau store, stok, dan komisi miliknya."
+   }
+  ],
+  "single": true
+ },
+ "updated_at": "2026-12-30T03:04:21.545464+00:00",
+ "sections": [
+  {
+   "slug": "tentang",
+   "title": "Selamat Datang, Distributor GODA",
+   "category": "Pengenalan",
+   "icon": "🤝",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 10,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Guidebook ini khusus untuk **Distributor / Pelanggan GODA**. Lewat **system.goda-resource.cloud/admin**, kamu bisa memantau toko-toko milikmu: data store, stok unit, penjualan, dan komisi, tanpa harus menanyakan satu per satu ke tim GODA."
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "🏪",
+       "title": "Toko milikmu",
+       "text": "Data dan status setiap store di bawah dealer kamu."
+      },
+      {
+       "icon": "📦",
+       "title": "Stok & penjualan",
+       "text": "Posisi stok per toko dan per tipe, serta riwayat Sell In / Sell Out."
+      },
+      {
+       "icon": "💸",
+       "title": "Komisi",
+       "text": "Status komisi tiap unit terjual, sampai dicairkan ke rekening dealer."
+      },
+      {
+       "icon": "🏅",
+       "title": "Grade toko",
+       "text": "Nilai grade toko yang menentukan besar komisi per unit."
+      }
+     ],
+     "heading": "Yang bisa kamu pantau"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Data yang tampil",
+     "md": "Kamu hanya melihat data toko di bawah kode dealer kamu. Jika ada toko yang tidak muncul atau seharusnya bukan milikmu, hubungi AM/CM atau RM wilayahmu."
+    }
+   ]
+  },
+  {
+   "slug": "login",
+   "title": "Masuk & Ganti Password",
+   "category": "Pengenalan",
+   "icon": "🔐",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 20,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Buka alamat backend",
+       "text": "Buka **system.goda-resource.cloud/admin** di Chrome (laptop atau HP)."
+      },
+      {
+       "title": "Isi email dan password",
+       "text": "Gunakan email dealer yang diberikan tim GODA, misalnya berformat kode dealer."
+      },
+      {
+       "title": "Klik Sign in",
+       "text": "Kamu masuk ke Dashboard."
+      },
+      {
+       "title": "Keluar setelah selesai",
+       "text": "Klik nama akun di kanan atas lalu **Sign out**, terutama di komputer bersama."
+      }
+     ],
+     "heading": "Cara login"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Buka Reset Password Saya",
+       "text": "Di menu **System Management**."
+      },
+      {
+       "title": "Isi password baru",
+       "text": "Gunakan password yang tidak dipakai di tempat lain, lalu simpan."
+      }
+     ],
+     "heading": "Ganti password"
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Jaga akunmu",
+     "md": "Akun dealer menampilkan data komisi dan rekening. Jangan bagikan password ke pihak lain, termasuk staf toko."
+    }
+   ]
+  },
+  {
+   "slug": "navigasi",
+   "title": "Cara Memakai Tabel, Filter & Export",
+   "category": "Pengenalan",
+   "icon": "🧭",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 30,
+   "blocks": [
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "🔎",
+       "title": "Cari",
+       "text": "Kotak pencarian di atas tabel: ketik nama toko, kode store, atau serial number."
+      },
+      {
+       "icon": "⚙️",
+       "title": "Filter",
+       "text": "Ikon corong untuk menyaring per toko, status, tipe unit, atau tanggal."
+      },
+      {
+       "icon": "↕️",
+       "title": "Urutkan",
+       "text": "Klik judul kolom."
+      },
+      {
+       "icon": "📄",
+       "title": "Per halaman",
+       "text": "Atur jumlah baris (5–50) di bawah tabel."
+      },
+      {
+       "icon": "⬇️",
+       "title": "Export",
+       "text": "Unduh data sesuai filter (jika tombolnya tersedia di akunmu)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "toko",
+   "title": "Data Toko Milikmu",
+   "category": "Toko",
+   "icon": "🏪",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 40,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Menu **Stores** menampilkan toko di bawah dealermu: kode store, nama, promotor, AM/CM, kota, area, grade, dan status aktif."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Cek data toko",
+       "text": "Pastikan nama, alamat, dan nomor PIC benar."
+      },
+      {
+       "title": "Cek status",
+       "text": "Toko **nonaktif** tidak bisa bertransaksi di aplikasi."
+      },
+      {
+       "title": "Minta perubahan",
+       "text": "Perubahan data toko (alamat, titik GPS, PIC) diajukan ke AM/CM atau RM. Dealer tidak mengubah data sendiri."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Titik GPS toko penting",
+     "md": "Sell Out divalidasi dengan lokasi toko. Jika titik GPS toko salah, komisi bisa **Tidak Valid**. Laporkan ke AM/CM bila toko sering mendapat komisi invalid karena jarak."
+    }
+   ]
+  },
+  {
+   "slug": "stok",
+   "title": "Stok Toko",
+   "category": "Stok & Penjualan",
+   "icon": "📦",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 50,
+   "blocks": [
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "info",
+       "title": "Available From ERP",
+       "text": "Unit sudah dikirim dari gudang dan menunggu di-scan Sell In oleh toko."
+      },
+      {
+       "tone": "ok",
+       "title": "In Stock",
+       "text": "Unit sudah diterima dan ada di toko."
+      },
+      {
+       "tone": "warn",
+       "title": "Waiting Receive / Transfer Pending",
+       "text": "Sedang dipindah antar toko."
+      },
+      {
+       "tone": "ok",
+       "title": "Sold Out",
+       "text": "Sudah terjual ke customer."
+      },
+      {
+       "tone": "danger",
+       "title": "Deleted",
+       "text": "Dihapus dari stok toko (misalnya salah toko); bisa di-Sell In di toko lain di bawah dealer yang sama."
+      }
+     ],
+     "heading": "Arti status unit"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Ringkasan Stok Store",
+       "text": "Lihat jumlah unit per toko × tipe × status. Filter **Status = In Stock** untuk stok yang benar-benar ada."
+      },
+      {
+       "title": "Serial Unit",
+       "text": "Cari satu unit dengan serial number, QR, atau nomor baterai untuk melihat posisinya."
+      },
+      {
+       "title": "Cocokkan dengan fisik",
+       "text": "Lakukan cek stok rutin. Jika berbeda, minta toko memastikan semua unit sudah di-Sell In."
+      }
+     ],
+     "heading": "Cara mengecek"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Unit dikirim tapi belum masuk stok toko",
+     "md": "Jika status masih **Available From ERP**, artinya toko belum scan Sell In. Ingatkan toko untuk scan saat unit tiba."
+    }
+   ]
+  },
+  {
+   "slug": "transaksi",
+   "title": "Riwayat Sell In & Sell Out",
+   "category": "Stok & Penjualan",
+   "icon": "🧾",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 60,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Jenis",
+      "Artinya"
+     ],
+     "rows": [
+      [
+       "Sell In",
+       "Toko menerima unit"
+      ],
+      [
+       "Sell Out",
+       "Unit terjual ke customer"
+      ],
+      [
+       "Deleted",
+       "Stok dihapus dari toko"
+      ],
+      [
+       "Transfer / Receive",
+       "Unit dipindah antar toko dan diterima"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "md": "Status transaksi: **Sukses**, **Waiting**, **Gagal**, **Dibatalkan**. Klik **View** untuk melihat unit di dalam transaksi."
+    }
+   ]
+  },
+  {
+   "slug": "komisi",
+   "title": "Alur Komisi sampai Cair",
+   "category": "Komisi",
+   "icon": "🔁",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 70,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Toko Sell Out di aplikasi",
+       "text": "Sistem membuat komisi sesuai tipe unit dan **grade toko**."
+      },
+      {
+       "title": "Validasi otomatis",
+       "text": "Komisi menjadi **Valid** atau **Tidak Valid** (misalnya lokasi scan terlalu jauh dari toko atau lampiran kurang)."
+      },
+      {
+       "title": "Toko mengajukan pencairan",
+       "text": "Dari aplikasi. Komisi tidak valid bisa diajukan **Review Komisi Invalid**."
+      },
+      {
+       "title": "Review tim GODA",
+       "text": "Pengajuan disetujui atau ditolak."
+      },
+      {
+       "title": "Transfer",
+       "text": "Komisi dicairkan ke **rekening utama dealer**."
+      }
+     ]
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "ok",
+       "title": "Valid",
+       "text": "Siap diajukan."
+      },
+      {
+       "tone": "danger",
+       "title": "Tidak Valid",
+       "text": "Gagal validasi, bisa diajukan review."
+      },
+      {
+       "tone": "warn",
+       "title": "Sedang Diajukan",
+       "text": "Menunggu review."
+      },
+      {
+       "tone": "ok",
+       "title": "Disetujui",
+       "text": "Menunggu transfer."
+      },
+      {
+       "tone": "danger",
+       "title": "Ditolak",
+       "text": "Tidak dibayar; cek alasannya."
+      },
+      {
+       "tone": "ok",
+       "title": "Selesai Dicairkan",
+       "text": "Sudah ditransfer."
+      }
+     ],
+     "heading": "Status komisi"
+    }
+   ]
+  },
+  {
+   "slug": "laporan-komisi",
+   "title": "Membaca Laporan Komisi",
+   "category": "Komisi",
+   "icon": "📑",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 80,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "**Commission Report** menampilkan komisi per unit: toko, tipe unit, serial, nomor Sell Out, nominal, status, **Jarak GPS**, tanggal earned, dan tanggal cair."
+    },
+    {
+     "type": "checklist",
+     "key": "cl-dealer-komisi",
+     "items": [
+      "Komisi Valid sudah diajukan oleh toko",
+      "Tidak ada komisi Tidak Valid yang dibiarkan tanpa review",
+      "Rekening utama dealer aktif dan benar",
+      "Komisi Disetujui sudah masuk ke rekening"
+     ],
+     "heading": "Cek rutin tiap minggu"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Banyak komisi invalid karena jarak?",
+     "md": "Lihat kolom **Jarak GPS**. Jika jaraknya hampir selalu besar di satu toko, kemungkinan titik GPS toko salah. Laporkan ke AM/CM."
+    }
+   ]
+  },
+  {
+   "slug": "rekening",
+   "title": "Rekening Dealer",
+   "category": "Komisi",
+   "icon": "🏦",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 90,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Komisi hanya ditransfer ke rekening yang terdaftar sebagai **Rekening Utama** dan **Aktif**."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Cek rekening terdaftar",
+       "text": "Pastikan bank, nomor rekening, dan atas nama sesuai."
+      },
+      {
+       "title": "Ganti rekening",
+       "text": "Ajukan ke tim GODA melalui AM/CM atau RM. Siapkan buku tabungan atas nama dealer."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "danger",
+     "title": "Data pribadi",
+     "md": "Jangan membagikan screenshot halaman rekening ke grup."
+    }
+   ]
+  },
+  {
+   "slug": "grade",
+   "title": "Grade Toko & Besar Komisi",
+   "category": "Grade",
+   "icon": "🏅",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 100,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Besar komisi per unit mengikuti **grade toko (A–D)**. Grade dihitung dari KPI: **Sales, Stock, Warehouse, Training, Event**."
+    },
+    {
+     "type": "text",
+     "md": "Lihat nilai tiap periode di **Store Grade Report** (Grade KPI, nilai per indikator, dan nilai akhir)."
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "📈",
+       "title": "Sales",
+       "text": "Capai target penjualan."
+      },
+      {
+       "icon": "📦",
+       "title": "Stock",
+       "text": "Jaga stok sesuai standar."
+      },
+      {
+       "icon": "🏬",
+       "title": "Warehouse",
+       "text": "Upload dokumentasi toko/gudang yang rapi."
+      },
+      {
+       "icon": "🎓",
+       "title": "Training",
+       "text": "Ikuti training dan upload buktinya."
+      },
+      {
+       "icon": "🎉",
+       "title": "Event",
+       "text": "Ikut event online/offline dan upload buktinya."
+      }
+     ],
+     "heading": "Cara menaikkan grade"
+    }
+   ]
+  },
+  {
+   "slug": "faq",
+   "title": "Pertanyaan Umum",
+   "category": "Bantuan",
+   "icon": "❓",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 110,
+   "blocks": [
+    {
+     "type": "faq",
+     "items": [
+      {
+       "q": "Ada toko saya yang tidak muncul",
+       "md": "Hubungi AM/CM atau RM wilayahmu untuk mengecek kode dealer di data toko."
+      },
+      {
+       "q": "Stok di sistem berbeda dengan fisik",
+       "md": "Pastikan toko scan Sell In setiap unit datang dan Sell Out setiap unit terjual. Unit salah toko bisa dihapus stoknya dari aplikasi lalu di-Sell In di toko yang benar."
+      },
+      {
+       "q": "Komisi belum cair",
+       "md": "Cek status di Commission Report. **Valid** berarti toko belum mengajukan; **Sedang Diajukan** sedang direview; **Disetujui** menunggu transfer."
+      },
+      {
+       "q": "Lupa password",
+       "md": "Klik **Forgot password?** di halaman login, atau hubungi tim GODA."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

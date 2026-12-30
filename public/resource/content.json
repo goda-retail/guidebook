@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "GODA Resource",
-  "kicker": "Guidebook · Backend System",
+  "kicker": "Guidebook Internal · Backend System",
   "tagline": "Panduan pengoperasian backend GODA, disesuaikan dengan role akunmu",
   "intro": "Cara memakai **system.goda-resource.cloud/admin**: memantau performa, mengelola store dan stok, memproses komisi, dan membina profil toko.",
   "footer": "GODA · Safer Smart EV — Retail Department",
@@ -25,12 +25,6 @@
     "desc": "Mengelola operasional harian: store, stok, komisi, profil toko, dan user."
    },
    {
-    "id": "master_distributor",
-    "label": "Distributor / Pelanggan",
-    "icon": "🏢",
-    "desc": "Dealer: memantau store, stok, dan komisi miliknya."
-   },
-   {
     "id": "master_region",
     "label": "Master Region (RM)",
     "icon": "🗺️",
@@ -44,7 +38,7 @@
    }
   ]
  },
- "updated_at": "2026-12-30T02:54:49.025425+00:00",
+ "updated_at": "2026-12-30T03:03:38.460922+00:00",
  "sections": [
   {
    "slug": "tentang",
@@ -55,7 +49,6 @@
     "super_admin",
     "super_spectator",
     "master_admin",
-    "master_distributor",
     "master_region",
     "master_area"
    ],
@@ -119,7 +112,6 @@
     "super_admin",
     "super_spectator",
     "master_admin",
-    "master_distributor",
     "master_region",
     "master_area"
    ],
@@ -195,7 +187,6 @@
     "super_admin",
     "super_spectator",
     "master_admin",
-    "master_distributor",
     "master_region",
     "master_area"
    ],
@@ -258,7 +249,6 @@
     "super_admin",
     "super_spectator",
     "master_admin",
-    "master_distributor",
     "master_region",
     "master_area"
    ],
@@ -293,11 +283,6 @@
        "Semua menu (Tipe Unit hanya lihat)"
       ],
       [
-       "🏢 Distributor / Pelanggan",
-       "Dealer",
-       "Store, stok, dan komisi miliknya"
-      ],
-      [
        "🗺️ Master Region (RM)",
        "Pantau region",
        "Executive Monitoring, Stores, Stok, Komisi (lihat), Grade"
@@ -308,7 +293,7 @@
        "Executive Monitoring, Stores, Stok, Dokumentasi, Grade"
       ]
      ],
-     "note": "Guidebook ini hanya untuk enam role di atas."
+     "note": "Guidebook Internal ini hanya untuk lima role di atas. Distributor / Pelanggan memakai Guidebook Distributor tersendiri."
     }
    ]
   },
@@ -621,7 +606,6 @@
     "super_admin",
     "super_spectator",
     "master_admin",
-    "master_distributor",
     "master_region",
     "master_area"
    ],
@@ -756,7 +740,6 @@
     "super_admin",
     "super_spectator",
     "master_admin",
-    "master_distributor",
     "master_region",
     "master_area"
    ],
@@ -816,7 +799,6 @@
     "super_admin",
     "super_spectator",
     "master_admin",
-    "master_distributor",
     "master_region",
     "master_area"
    ],
@@ -922,7 +904,6 @@
     "super_admin",
     "super_spectator",
     "master_admin",
-    "master_distributor",
     "master_region",
     "master_area"
    ],
@@ -1215,7 +1196,6 @@
     "super_admin",
     "super_spectator",
     "master_admin",
-    "master_distributor",
     "master_region",
     "master_area"
    ],
@@ -1292,8 +1272,7 @@
    "icon": "🏦",
    "roles": [
     "super_admin",
-    "master_admin",
-    "master_distributor"
+    "master_admin"
    ],
    "published": true,
    "sort_order": 240,
@@ -1412,7 +1391,6 @@
     "super_admin",
     "super_spectator",
     "master_admin",
-    "master_distributor",
     "master_region",
     "master_area"
    ],
@@ -1595,7 +1573,6 @@
     "super_admin",
     "super_spectator",
     "master_admin",
-    "master_distributor",
     "master_region",
     "master_area"
    ],
@@ -1666,7 +1643,6 @@
     "super_admin",
     "super_spectator",
     "master_admin",
-    "master_distributor",
     "master_region",
     "master_area"
    ],

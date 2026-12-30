@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261230b">
+  <link rel="stylesheet" href="css/style.css?v=20261230c">
   <script>
     try { const t = localStorage.getItem('goda-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -25,6 +25,18 @@
 </head>
 <body>
   <div class="progress" id="progress"></div>
+  <div class="gate" id="gate" hidden>
+    <form class="gate-card" id="loginForm" autocomplete="on">
+      <img src="img/logo.png" alt="" width="56" height="56">
+      <h1>Guidebook Internal GODA Resource</h1>
+      <p>Masuk dengan akun yang terdaftar di GODA Resource. Khusus role Super Admin, Super Spectator, Master Admin, Master Region, dan Master Area.</p>
+      <label>Email<input type="email" id="lgEmail" required autocomplete="username"></label>
+      <label>Password guidebook<input type="password" id="lgPass" required autocomplete="current-password"></label>
+      <div class="gate-err" id="lgErr" role="alert"></div>
+      <button type="submit" id="lgBtn">Masuk</button>
+      <small>Belum punya password atau lupa? Hubungi Master Admin.</small>
+    </form>
+  </div>
 
   <header class="topbar">
     <button class="icon-btn menu-btn" id="menuBtn" aria-label="Buka daftar isi">☰</button>
@@ -37,6 +49,7 @@
       <kbd class="s-kbd">/</kbd>
       <div class="results" id="results" hidden></div>
     </div>
+    <button class="icon-btn" id="logoutBtn" aria-label="Keluar" title="Keluar" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg></button>
     <button class="icon-btn" id="themeBtn" aria-label="Ganti tema terang/gelap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
   </header>
 
@@ -74,6 +87,6 @@
     <button data-nav="help"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg><span>Role</span></button>
   </nav>
 
-  <script type="module" src="js/app.js?v=20261230b"></script>
+  <script type="module" src="js/app.js?v=20261230c"></script>
 </body>
 </html>

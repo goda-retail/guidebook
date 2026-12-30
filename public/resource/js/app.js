@@ -1,5 +1,6 @@
-import { renderSection, sectionText, wire, lightbox, esc, md } from './render.js?v=20261230b';
-import { loadGuide } from './data.js?v=20261230b';
+import { renderSection, sectionText, wire, lightbox, esc, md } from './render.js?v=20261230c';
+import { loadGuide } from './data.js?v=20261230c';
+import { authOn, hasSession, signIn, signOut, loadLocked, sessionEmail } from './auth.js?v=20261230c';
 
 const $ = (s) => document.querySelector(s);
 const content = $('#content');
@@ -22,6 +23,11 @@ function render(data) {
 
   ALLDATA = data;
   ROLES = meta.roles || [];
+  if (data.myRole) {
+    MYROLE = data.myRole;
+    if (!['super_admin', 'master_admin'].includes(MYROLE)) { ROLES = ROLES.filter((x) => x.id === MYROLE); role = MYROLE; }
+    else if (!ROLES.some((x) => x.id === role)) role = 'all';
+  }
   roleUI();
   paint();
 }
@@ -48,7 +54,7 @@ function paint() {
 
   for (const k in sectionsById) delete sectionsById[k];
   sections.forEach((s) => (sectionsById[s.slug] = s));
-  content.innerHTML = (r ? `<div class="role-banner"><span>${esc(r.icon)}</span><div><b>Panduan untuk ${esc(r.label)}</b><small>${sections.length} dari ${all.length} bagian ditampilkan. ${esc(r.desc)}</small></div><button type="button" data-role-pick="all">Tampilkan semua</button></div>` : '') + sections.map(renderSection).join('');
+  content.innerHTML = (r ? `<div class="role-banner"><span>${esc(r.icon)}</span><div><b>Panduan untuk ${esc(r.label)}</b><small>${sections.length} dari ${all.length} bagian ditampilkan. ${esc(r.desc)}</small></div>${ROLES.length > 1 ? '<button type="button" data-role-pick="all">Tampilkan semua</button>' : ''}</div>` : '') + sections.map(renderSection).join('');
   if (!r) content.querySelectorAll('.sec').forEach((el) => {
     const s = sectionsById[el.id];
     if (!s?.roles || s.roles.length >= ROLES.length) return;
@@ -62,18 +68,19 @@ function paint() {
 }
 
 // ---------- pilihan role ----------
-let ALLDATA = null, ROLES = [];
+let ALLDATA = null, ROLES = [], MYROLE = null;
 let role = (() => { try { return new URLSearchParams(location.search).get('role') || localStorage.getItem('goda-res-role') || 'all'; } catch { return 'all'; } })();
 function roleUI() {
   const sel = $('#roleSel');
-  sel.innerHTML = `<option value="all">🌐 Semua role</option>` + ROLES.map((x) => `<option value="${esc(x.id)}">${esc(x.icon)} ${esc(x.label)}</option>`).join('');
+  sel.innerHTML = (ROLES.length > 1 ? `<option value="all">🌐 Semua role</option>` : '') + ROLES.map((x) => `<option value="${esc(x.id)}">${esc(x.icon)} ${esc(x.label)}</option>`).join('');
   sel.onchange = () => setRole(sel.value);
   markRole();
 }
 function markRole() {
   const r = ROLES.find((x) => x.id === role);
   $('#roleSel').value = r ? role : 'all';
-  $('#roleNote').textContent = r ? r.desc : 'Pilih role akunmu untuk menyaring panduan.';
+  $('#roleNote').textContent = (MYROLE ? `Masuk sebagai ${sessionEmail()}. ` : '') + (r ? r.desc : 'Pilih role akunmu untuk menyaring panduan.');
+  $('#roleSel').disabled = ROLES.length < 2;
 }
 function setRole(id) {
   role = id;
@@ -241,11 +248,28 @@ function buildSearch(sections) {
   });
 }
 
-loadGuide()
-  .then(render)
-  .catch((e) => {
-    console.error(e);
-    content.innerHTML = `<div class="callout t-danger"><h4>Gagal memuat panduan</h4><p>Periksa koneksi internet lalu muat ulang halaman.</p></div>`;
-  });
+// ---------- login ----------
+const gate = $('#gate');
+function showGate(msg = '') { gate.hidden = false; document.body.classList.add('locked'); $('#lgErr').textContent = msg; setTimeout(() => $('#lgEmail').focus(), 50); }
+function fail(e) {
+  console.error(e);
+  if (e.message === 'NOAUTH') return showGate();
+  if (e.message === 'NOTALLOWED') { signOut(); return showGate('Akun ini tidak punya akses ke guidebook. Hanya email terdaftar dengan role yang diizinkan dan status aktif.'); }
+  content.innerHTML = `<div class="callout t-danger"><h4>Gagal memuat panduan</h4><p>Periksa koneksi internet lalu muat ulang halaman.</p></div>`;
+}
+function start() {
+  if (!authOn()) return loadGuide().then(render).catch(fail); // mode pratinjau (tanpa login)
+  if (!hasSession()) return showGate();
+  return loadLocked().then((d) => { gate.hidden = true; document.body.classList.remove('locked'); $('#logoutBtn').hidden = false; render(d); }).catch(fail);
+}
+$('#loginForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const btn = $('#lgBtn'); btn.disabled = true; btn.textContent = 'Memeriksa…'; $('#lgErr').textContent = '';
+  try { await signIn($('#lgEmail').value, $('#lgPass').value); $('#lgPass').value = ''; await start(); }
+  catch (err) { $('#lgErr').textContent = /invalid/i.test(err.message) ? 'Email atau password salah.' : err.message; }
+  finally { btn.disabled = false; btn.textContent = 'Masuk'; }
+});
+$('#logoutBtn').onclick = () => { signOut(); location.replace(location.pathname); };
+start();
 
 addEventListener('popstate', () => location.hash && goTo(location.hash.slice(1)));

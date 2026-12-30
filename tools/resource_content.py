@@ -18,7 +18,7 @@ ROLES = [
   {"id": "support", "label": "Support", "icon": "🤝", "desc": "Membantu toko: dokumentasi, materi, reset perangkat, dan pengumuman."},
   {"id": "store", "label": "Single Store", "icon": "🏪", "desc": "Akun toko. Pekerjaan harian dilakukan di GODA Mobile APP."},
 ]
-KEEP = ["super_admin", "super_spectator", "master_admin", "master_distributor", "master_region", "master_area"]  # hanya role ini yang boleh membuka guidebook (Hazzen, 30 Des 2026)
+KEEP = ["super_admin", "super_spectator", "master_admin", "master_region", "master_area"]  # Guidebook Internal; Distributor punya guidebook sendiri (Hazzen, 30 Des 2026)
 ROLES = sorted([r for r in ROLES if r["id"] in KEEP], key=lambda r: KEEP.index(r["id"]))
 ALL = [r["id"] for r in ROLES]
 ADM = ["super_admin", "master_admin"]
@@ -77,10 +77,9 @@ sec("role", "Role & Menu yang Bisa Diakses", "Pengenalan", "🧑‍💼", ["*"],
      [["👑 Super Admin", "Akses penuh", "Semua menu"],
       ["👁️ Super Spectator", "Pantau tanpa mengubah", "Executive Monitoring dan laporan"],
       ["🛠️ Master Admin", "Operasional harian", "Semua menu (Tipe Unit hanya lihat)"],
-      ["🏢 Distributor / Pelanggan", "Dealer", "Store, stok, dan komisi miliknya"],
       ["🗺️ Master Region (RM)", "Pantau region", "Executive Monitoring, Stores, Stok, Komisi (lihat), Grade"],
       ["📍 Master Area (AM/CM)", "Bina store di area", "Executive Monitoring, Stores, Stok, Dokumentasi, Grade"]],
-     note="Guidebook ini hanya untuk enam role di atas."),
+     note="Guidebook Internal ini hanya untuk lima role di atas. Distributor / Pelanggan memakai Guidebook Distributor tersendiri."),
 )
 
 # ================= EXECUTIVE MONITORING =================
@@ -331,7 +330,7 @@ for s in S:
     s["roles"] = ALL if s["roles"] == ["*"] else [r for r in ALL if r in s["roles"]]
 S = [s for s in S if s["roles"]]
 for i, s in enumerate(S): s["sort_order"] = i * 10 + 10
-meta = {"title": "GODA Resource", "kicker": "Guidebook · Backend System", "tagline": "Panduan pengoperasian backend GODA, disesuaikan dengan role akunmu",
+meta = {"title": "GODA Resource", "kicker": "Guidebook Internal · Backend System", "tagline": "Panduan pengoperasian backend GODA, disesuaikan dengan role akunmu",
         "intro": f"Cara memakai **{URL}**: memantau performa, mengelola store dan stok, memproses komisi, dan membina profil toko.",
         "footer": "GODA · Safer Smart EV — Retail Department", "roles": ROLES}
 out = {"meta": meta, "updated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(), "sections": S}

@@ -1,5 +1,5 @@
-import { renderSection, sectionText, wire, lightbox, esc, md } from './render.js?v=20261230a';
-import { loadGuide } from './data.js?v=20261230a';
+import { renderSection, sectionText, wire, lightbox, esc, md } from './render.js?v=20261230b';
+import { loadGuide } from './data.js?v=20261230b';
 
 const $ = (s) => document.querySelector(s);
 const content = $('#content');
@@ -65,13 +65,14 @@ function paint() {
 let ALLDATA = null, ROLES = [];
 let role = (() => { try { return new URLSearchParams(location.search).get('role') || localStorage.getItem('goda-res-role') || 'all'; } catch { return 'all'; } })();
 function roleUI() {
-  $('#roleGrid').innerHTML = `<button type="button" class="rbtn" data-role-pick="all"><span>🌐</span>Semua role</button>` +
-    ROLES.map((x) => `<button type="button" class="rbtn" data-role-pick="${esc(x.id)}" title="${esc(x.desc)}"><span>${esc(x.icon)}</span>${esc(x.label)}</button>`).join('');
+  const sel = $('#roleSel');
+  sel.innerHTML = `<option value="all">🌐 Semua role</option>` + ROLES.map((x) => `<option value="${esc(x.id)}">${esc(x.icon)} ${esc(x.label)}</option>`).join('');
+  sel.onchange = () => setRole(sel.value);
   markRole();
 }
 function markRole() {
-  document.querySelectorAll('.rbtn').forEach((b) => b.classList.toggle('on', b.dataset.rolePick === (ROLES.some((x) => x.id === role) ? role : 'all')));
   const r = ROLES.find((x) => x.id === role);
+  $('#roleSel').value = r ? role : 'all';
   $('#roleNote').textContent = r ? r.desc : 'Pilih role akunmu untuk menyaring panduan.';
 }
 function setRole(id) {

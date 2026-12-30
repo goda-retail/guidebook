@@ -600,3 +600,13 @@ figure.single img, .gallery.v-plain img { background: #fff; }
   .role-card { width: auto; }
 }
 @media (max-width: 520px) { .role-banner button { width: 100%; } .role-grid { grid-template-columns: 1fr 1fr; } .rbtn { font-size: 12px; padding: 8px; } .role-banner { flex-wrap: wrap; } }
+.role-card { width: 400px; }
+.role-sel { position: relative; }
+.role-sel::after { content: ''; position: absolute; right: 16px; top: 50%; width: 9px; height: 9px; border-right: 2px solid #F04E23; border-bottom: 2px solid #F04E23; transform: translateY(-70%) rotate(45deg); pointer-events: none; }
+.role-sel select { width: 100%; appearance: none; -webkit-appearance: none; font: inherit; font-size: 15px; font-weight: 500; color: inherit; background: rgba(240,78,35,.06); border: 1.5px solid rgba(240,78,35,.35); border-radius: 14px; padding: 13px 44px 13px 14px; cursor: pointer; }
+.role-sel select:focus { outline: none; border-color: #F04E23; box-shadow: 0 0 0 3px rgba(240,78,35,.18); }
+[data-theme="dark"] .role-sel select option { background: #1e1612; }
+.hero:has(.role-art) .hero-inner { padding-right: 460px; }
+.rc-h { display: block; }
+@media (max-width: 1240px) { .hero:has(.role-art) .hero-inner { padding-right: 420px; } .role-card { width: 370px; } }
+@media (max-width: 1100px) { .hero:has(.role-art) .hero-inner { padding-right: 0; } .role-card { width: auto; } }

@@ -1,4 +1,4 @@
-"""Guidebook Distributor / Pelanggan (GODA Resource) -> public/resource-dealer/content.json
+"""Guidebook Distributor / Pelanggan (GODA Resource) -> public/backend-dealer/content.json
 Jalankan: python3 tools/resource_dealer_content.py"""
 import json, pathlib, datetime
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -98,5 +98,5 @@ meta = {"title": "Distributor GODA", "kicker": "Guidebook · Distributor / Pelan
         "intro": f"Cara memakai **{URL}** untuk dealer: cek toko, stok, penjualan, komisi, dan grade.",
         "footer": "GODA · Safer Smart EV — Retail Department", "roles": [{"id": "master_distributor", "label": "Distributor / Pelanggan", "icon": "🏢", "desc": "Dealer: memantau store, stok, dan komisi miliknya."}], "single": True}
 out = {"meta": meta, "updated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(), "sections": S}
-(ROOT / "public/resource-dealer/content.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+(ROOT / "public/backend-dealer/content.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
 print(len(S), "sections")

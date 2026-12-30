@@ -10,7 +10,7 @@ print("delete from public.res_allowlist;")
 for r in rows:
     print(f"insert into public.res_allowlist(email,nama,role,aktif) values({q(r['Email'].strip().lower())},{q(r['Nama'].strip())},{q(r['Role'])},{'true' if r['Status']=='Aktif' else 'false'});")
 print("delete from public.res_sections; delete from public.res_meta;")
-for guide, folder in (("internal", "resource"), ("dealer", "resource-dealer")):
+for guide, folder in (("internal", "backend-internal"), ("dealer", "backend-dealer")):
     c = json.loads((ROOT / f"public/{folder}/content.json").read_text())
     for s in c["sections"]:
         d = {k: s[k] for k in ("title","category","icon","blocks")}

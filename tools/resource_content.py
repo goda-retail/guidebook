@@ -1,4 +1,4 @@
-"""Generator isi Guidebook GODA Resource (backend) -> public/resource/content.json
+"""Generator isi Guidebook GODA Resource (backend) -> public/backend-internal/content.json
 Jalankan: python3 tools/resource_content.py
 Setiap section punya `roles`: daftar id role yang melihat bagian itu ('*' = semua role)."""
 import json, pathlib, datetime
@@ -334,6 +334,6 @@ meta = {"title": "GODA Resource", "kicker": "Guidebook Internal · Backend Syste
         "intro": f"Cara memakai **{URL}**: memantau performa, mengelola store dan stok, memproses komisi, dan membina profil toko.",
         "footer": "GODA · Safer Smart EV — Retail Department", "roles": ROLES}
 out = {"meta": meta, "updated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(), "sections": S}
-p = ROOT / "public/resource/content.json"
+p = ROOT / "public/backend-internal/content.json"
 p.write_text(json.dumps(out, ensure_ascii=False, indent=1))
 print(len(S), "sections;", {r["id"]: sum(r["id"] in s["roles"] for s in S) for r in ROLES})

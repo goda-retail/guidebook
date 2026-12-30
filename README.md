@@ -114,3 +114,9 @@ bagian yang belum diterjemahkan otomatis tampil dalam bahasa Indonesia.
 - Guidebook GODA Mobile Apps: `public/retail-app/` → https://goda-retail.github.io/guidebook/retail-app/
 - Guidebook Branding Retail: `public/branding/` → https://goda-retail.github.io/guidebook/branding/
 - `public/index.html` dan `public/admin/index.html` hanya mengalihkan link lama ke `retail-app/` (query `?lang=` dan `#bagian` ikut terbawa).
+
+## Guidebook Backend GODA Resource
+
+- Internal (Super Admin, Super Spectator, Master Admin, Master Region, Master Area): `public/backend-internal/` → https://goda-retail.github.io/guidebook/backend-internal/ — isi dibuat oleh `python3 tools/resource_content.py`
+- Distributor / Pelanggan: `public/backend-dealer/` → https://goda-retail.github.io/guidebook/backend-dealer/ — `python3 tools/resource_dealer_content.py`
+- Tanpa login (keputusan Desember 2026). Kode login Supabase (`js/auth.js`, `tools/resource/`) disiapkan tapi tidak aktif selama `config.js` kosong.

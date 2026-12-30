@@ -1,0 +1,1684 @@
+{
+ "meta": {
+  "title": "GODA Resource",
+  "kicker": "Guidebook Internal · Backend System",
+  "tagline": "Panduan pengoperasian backend GODA, disesuaikan dengan role akunmu",
+  "intro": "Cara memakai **system.goda-resource.cloud/admin**: memantau performa, mengelola store dan stok, memproses komisi, dan membina profil toko.",
+  "footer": "GODA · Safer Smart EV — Retail Department",
+  "roles": [
+   {
+    "id": "super_admin",
+    "label": "Super Admin",
+    "icon": "👑",
+    "desc": "Akses penuh ke semua menu dan pengaturan sistem."
+   },
+   {
+    "id": "super_spectator",
+    "label": "Super Spectator",
+    "icon": "👁️",
+    "desc": "Memantau dashboard dan laporan tanpa mengubah data."
+   },
+   {
+    "id": "master_admin",
+    "label": "Master Admin",
+    "icon": "🛠️",
+    "desc": "Mengelola operasional harian: store, stok, komisi, profil toko, dan user."
+   },
+   {
+    "id": "master_region",
+    "label": "Master Region (RM)",
+    "icon": "🗺️",
+    "desc": "Memantau store, stok, komisi, dan grade di region yang dipegang."
+   },
+   {
+    "id": "master_area",
+    "label": "Master Area (AM / CM)",
+    "icon": "📍",
+    "desc": "Memantau dan membina store di area yang dipegang."
+   }
+  ]
+ },
+ "updated_at": "2026-12-30T03:03:38.460922+00:00",
+ "sections": [
+  {
+   "slug": "tentang",
+   "title": "Tentang GODA Resource",
+   "category": "Pengenalan",
+   "icon": "📘",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 10,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "**GODA Resource** adalah sistem backend (website admin) di **system.goda-resource.cloud/admin** yang menjadi pusat data GODA Mobile APP. Semua yang dilakukan toko di aplikasi, seperti Sell In, Sell Out, komisi, dokumentasi, dan grade, tercatat dan dikelola di sini."
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "🏪",
+       "title": "Store Management",
+       "text": "Data store, dealer, dan penanggung jawab (RM, AM/CM, Promotor)."
+      },
+      {
+       "icon": "📦",
+       "title": "Stock Management",
+       "text": "Serial unit, transaksi stok, ringkasan stok per store, tipe unit, dan import ERP."
+      },
+      {
+       "icon": "📱",
+       "title": "Store App",
+       "text": "Reset password & perangkat toko, pengumuman, dan iklan popup di aplikasi."
+      },
+      {
+       "icon": "📊",
+       "title": "Executive Monitoring",
+       "text": "Dashboard performa, stok & scan, komisi, grade, alert, dan kesehatan sistem."
+      },
+      {
+       "icon": "💸",
+       "title": "Commission Management",
+       "text": "Rekening dealer, pengajuan, pencairan, dan laporan komisi."
+      },
+      {
+       "icon": "🏅",
+       "title": "Profile Management",
+       "text": "Dokumentasi toko, training, misi reward, dan laporan grade."
+      }
+     ],
+     "heading": "Enam area utama"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Menu mengikuti role akun",
+     "md": "Setiap akun hanya melihat menu dan data sesuai **role**-nya. Pilih role kamu di bagian atas halaman ini supaya panduan yang tampil hanya yang relevan."
+    }
+   ]
+  },
+  {
+   "slug": "login",
+   "title": "Masuk, Keluar & Ganti Password",
+   "category": "Pengenalan",
+   "icon": "🔐",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 20,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Buka alamat backend",
+       "text": "Buka **system.goda-resource.cloud/admin** di browser (Chrome disarankan, di laptop atau HP)."
+      },
+      {
+       "title": "Isi email dan password",
+       "text": "Masukkan **Email address** dan **Password** akun yang terdaftar. Centang **Remember me** hanya di perangkat pribadi."
+      },
+      {
+       "title": "Klik Sign in",
+       "text": "Setelah berhasil, kamu masuk ke **Dashboard** dengan sapaan nama akun."
+      },
+      {
+       "title": "Keluar",
+       "text": "Klik nama/avatar di kanan atas lalu pilih **Sign out**, terutama di komputer bersama."
+      }
+     ],
+     "heading": "Cara login"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Buka menu Reset Password Saya",
+       "text": "Ada di grup **System Management** di sidebar."
+      },
+      {
+       "title": "Isi password baru",
+       "text": "Ikuti petunjuk di form, lalu simpan."
+      },
+      {
+       "title": "Login ulang bila diminta",
+       "text": "Gunakan password baru untuk login berikutnya."
+      }
+     ],
+     "heading": "Ganti password sendiri"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "q": "Lupa password?",
+       "md": "Klik **Forgot password?** di halaman login dan ikuti instruksi di email. Jika email tidak masuk, hubungi Master Admin untuk direset lewat menu **Users**."
+      },
+      {
+       "q": "Akun tidak bisa login padahal password benar",
+       "md": "Kemungkinan akun **nonaktif**. Minta Master Admin mengecek kolom **Aktif** di menu **Users**."
+      },
+      {
+       "q": "Akun toko lupa password aplikasi",
+       "md": "Itu ditangani lewat **Reset Password Store** (khusus admin), bukan dari halaman login backend."
+      }
+     ],
+     "heading": "Kendala login"
+    }
+   ]
+  },
+  {
+   "slug": "navigasi",
+   "title": "Cara Memakai Tabel, Filter & Export",
+   "category": "Pengenalan",
+   "icon": "🧭",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 30,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Hampir semua menu berbentuk **tabel**. Cara pakainya sama di semua halaman:"
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "🔎",
+       "title": "Cari",
+       "text": "Kotak pencarian di kanan atas tabel mencari di kolom utama (nama, kode, serial)."
+      },
+      {
+       "icon": "⚙️",
+       "title": "Filter",
+       "text": "Ikon corong membuka filter (status, store, tanggal, dll.). Jumlah filter aktif tampil sebagai angka."
+      },
+      {
+       "icon": "↕️",
+       "title": "Urutkan",
+       "text": "Klik judul kolom untuk mengurutkan naik/turun."
+      },
+      {
+       "icon": "📄",
+       "title": "Per halaman",
+       "text": "Atur jumlah baris (5/10/25/50) di bawah tabel. Pilihan ini tersimpan selama sesi."
+      },
+      {
+       "icon": "⬇️",
+       "title": "Export",
+       "text": "Tombol **Export Data / Export Excel** mengunduh data sesuai filter yang sedang aktif."
+      },
+      {
+       "icon": "👁️",
+       "title": "Aksi baris",
+       "text": "Tombol di ujung baris: **View**, **Edit**, **Detail**, **Approve/Reject**, dll."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Tips",
+     "md": "Pasang filter dulu sebelum export supaya file kecil dan cepat. Link halaman (URL) ikut menyimpan filter, jadi bisa dibagikan ke rekan dengan role yang sama."
+    }
+   ]
+  },
+  {
+   "slug": "role",
+   "title": "Role & Menu yang Bisa Diakses",
+   "category": "Pengenalan",
+   "icon": "🧑‍💼",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 40,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Ringkasan hak akses per role. **Draf ini disusun dari menu akun Master Admin dan nama role di sistem, jadi perlu dikonfirmasi** dengan tim developer sebelum dipakai resmi."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Role",
+      "Fungsi utama",
+      "Grup menu"
+     ],
+     "rows": [
+      [
+       "👑 Super Admin",
+       "Akses penuh",
+       "Semua menu"
+      ],
+      [
+       "👁️ Super Spectator",
+       "Pantau tanpa mengubah",
+       "Executive Monitoring dan laporan"
+      ],
+      [
+       "🛠️ Master Admin",
+       "Operasional harian",
+       "Semua menu (Tipe Unit hanya lihat)"
+      ],
+      [
+       "🗺️ Master Region (RM)",
+       "Pantau region",
+       "Executive Monitoring, Stores, Stok, Komisi (lihat), Grade"
+      ],
+      [
+       "📍 Master Area (AM/CM)",
+       "Bina store di area",
+       "Executive Monitoring, Stores, Stok, Dokumentasi, Grade"
+      ]
+     ],
+     "note": "Guidebook Internal ini hanya untuk lima role di atas. Distributor / Pelanggan memakai Guidebook Distributor tersendiri."
+    }
+   ]
+  },
+  {
+   "slug": "management-dashboard",
+   "title": "Management Dashboard",
+   "category": "Executive Monitoring",
+   "icon": "📊",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 50,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Satu layar untuk memantau performa store, stok, Sell In, Sell Out, komisi, grade, dokumentasi, dan alert operasional."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Atur periode",
+       "text": "Isi **Dari Tanggal** dan **Sampai Tanggal** (default: bulan berjalan)."
+      },
+      {
+       "title": "Pilih filter",
+       "text": "Kombinasikan **Dealer, Area, Grade, Store, RM, AM/CM**, lalu klik **Terapkan Filter**. **Reset Filter** mengembalikan ke semua data."
+      },
+      {
+       "title": "Baca kartu ringkasan",
+       "text": "**Store Aktif**, **Stock in Store** (plus Waiting Receive), **Sell Out** (plus Sell In), dan **Avg Grade Progress**."
+      },
+      {
+       "title": "Cek Commission Overview",
+       "text": "Total **Komisi Valid** dan **Komisi Paid** pada periode."
+      },
+      {
+       "title": "Tindak lanjuti Operational Alerts",
+       "text": "Jumlah **Dokumentasi Pending**, **Device Reset Pending**, **Komisi Pending**, dan **Komisi Invalid**."
+      },
+      {
+       "title": "Lihat ranking",
+       "text": "**Top Store Performance** (Sell Out terbanyak, tombol **Detail**) dan **Area Performance** per area."
+      }
+     ],
+     "heading": "Cara membaca"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Pintasan",
+     "md": "Tombol di bawah filter membuka dashboard turunan: Stock & Scan, Commission & Finance, Profile Grade & Reward, Export Reports, Alert Center, dan Production Health. **Export Excel** mengunduh ringkasan sesuai filter."
+    }
+   ]
+  },
+  {
+   "slug": "stock-scan-monitoring",
+   "title": "Stock & Scan Monitoring",
+   "category": "Executive Monitoring",
+   "icon": "📡",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 60,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Memantau posisi stok per tipe unit dan aktivitas scan per store."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Bagian",
+      "Kolom",
+      "Gunanya"
+     ],
+     "rows": [
+      [
+       "Per tipe unit",
+       "Total, Available ERP, In Stock, Waiting, Sold Out, Deleted",
+       "Melihat tipe yang menumpuk atau habis"
+      ],
+      [
+       "Per store",
+       "Total Scan, Sell In, Sell Out, Deleted, Transfer, Receive",
+       "Melihat store yang aktif/pasif melakukan scan"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Catatan",
+     "md": "Angka di dashboard menghitung **store aktif** saja. Tabel Serial Unit dan Ringkasan Stok ikut menghitung store nonaktif, jadi angkanya bisa sedikit berbeda."
+    }
+   ]
+  },
+  {
+   "slug": "commission-finance",
+   "title": "Commission & Finance Monitoring",
+   "category": "Executive Monitoring",
+   "icon": "💹",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 70,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Ringkasan komisi per store: berapa yang sudah valid tapi belum diajukan, yang sedang diproses, sampai yang sudah dibayar."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Kolom",
+      "Arti"
+     ],
+     "rows": [
+      [
+       "Valid Unsubmitted",
+       "Komisi valid yang belum diajukan pencairannya oleh toko"
+      ],
+      [
+       "Pending",
+       "Sudah diajukan, menunggu review"
+      ],
+      [
+       "Approved",
+       "Disetujui, menunggu dibayar"
+      ],
+      [
+       "Paid",
+       "Sudah dicairkan"
+      ],
+      [
+       "Total Payable",
+       "Total yang masih harus dibayar"
+      ],
+      [
+       "Bank",
+       "Rekening dealer yang terdaftar (kosong = belum ada rekening)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Perhatikan",
+     "md": "Store dengan komisi valid besar tapi **Bank** kosong perlu diingatkan untuk mendaftarkan rekening di **Dealer Bank Accounts**."
+    }
+   ]
+  },
+  {
+   "slug": "profile-grade-reward",
+   "title": "Profile, Grade & Reward Monitoring",
+   "category": "Executive Monitoring",
+   "icon": "🏆",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 80,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Melihat grade KPI dan progress tiap store aktif: total poin, performance score, dan nilai per indikator **Sales, Stock, Warehouse, Training, Event**."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Urutkan atau cari store",
+       "text": "Gunakan kolom **Store** atau pencarian."
+      },
+      {
+       "title": "Lihat progress",
+       "text": "Kolom **Progress** dan **Total Point** menunjukkan seberapa dekat store ke grade berikutnya."
+      },
+      {
+       "title": "Klik Detail",
+       "text": "Melihat rincian poin per indikator untuk pembinaan store."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Grade yang dipakai",
+     "md": "Untuk laporan, pakai **grade KPI** dari halaman ini. Kolom Grade di menu **Stores** adalah grade awal dan belum tentu sama."
+    }
+   ]
+  },
+  {
+   "slug": "alert-center",
+   "title": "Alert Center",
+   "category": "Executive Monitoring",
+   "icon": "🚨",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 90,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Daftar masalah operasional yang terdeteksi otomatis, misalnya komisi invalid menumpuk atau dokumentasi lama tidak direview."
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "info",
+       "title": "Info",
+       "text": "Informasi, tidak mendesak."
+      },
+      {
+       "tone": "warn",
+       "title": "Warning",
+       "text": "Perlu dicek dalam waktu dekat."
+      },
+      {
+       "tone": "danger",
+       "title": "Danger",
+       "text": "Perlu ditindaklanjuti hari ini."
+      },
+      {
+       "tone": "danger",
+       "title": "Critical",
+       "text": "Segera ditangani dan dieskalasi."
+      }
+     ],
+     "heading": "Tingkat severity"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Open",
+       "text": "Klik **Open** untuk melihat detail dan data terkait."
+      },
+      {
+       "title": "Acknowledge",
+       "text": "Tandai bahwa alert sudah dilihat dan sedang ditangani. Nama kamu tercatat di **Ack By**."
+      },
+      {
+       "title": "Resolve",
+       "text": "Setelah masalah beres, klik **Resolve** (tercatat di **Resolved By**)."
+      },
+      {
+       "title": "Dismiss",
+       "text": "Hanya untuk alert yang memang bukan masalah."
+      }
+     ],
+     "heading": "Alur penanganan"
+    },
+    {
+     "type": "text",
+     "md": "Filter tersedia untuk **Status** (Open, Acknowledged, Resolved, Dismissed), **Severity**, **Module** (Stock & Scan, Commission & Finance, Profile Grade & Reward, Management), dan **Store**."
+    }
+   ]
+  },
+  {
+   "slug": "production-health",
+   "title": "Production Health",
+   "category": "Executive Monitoring",
+   "icon": "🩺",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 100,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Hasil pengecekan otomatis kesehatan sistem per modul: **Status**, **Check**, **Message**, **Count**, dan **Checked At**. Jika ada status merah yang tidak hilang setelah dicek ulang, laporkan ke tim developer beserta screenshot."
+    }
+   ]
+  },
+  {
+   "slug": "stores",
+   "title": "Stores",
+   "category": "Store Management",
+   "icon": "🏪",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 110,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Data induk semua store: kode, nama, dealer, promotor, AM/CM, lokasi, grade, dan status."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Klik Tambah Store",
+       "text": "Hanya role admin."
+      },
+      {
+       "title": "Informasi Utama Store",
+       "text": "**Kode Store** (format seperti GD12-240011), **Nama Store**, Go Live Date, Tipe Store, **Grade Store**, Performance Score, dan status Aktif."
+      },
+      {
+       "title": "Data Dealer & Penanggung Jawab",
+       "text": "Dealer Code/Name/Email/Phone, Dealer Code Tambahan (opsional), **RM Name**, **AM/CM Name**, Nama Promotor, PIC Name & Phone."
+      },
+      {
+       "title": "Kontak & Alamat",
+       "text": "Phone, Email, Area, Province, City, District, Village, Address."
+      },
+      {
+       "title": "Lokasi GPS Store",
+       "text": "**Latitude**, **Longitude**, dan **Radius Validasi GPS**. Ini dipakai untuk memvalidasi Sell Out: scan di luar radius membuat komisi invalid."
+      },
+      {
+       "title": "Ukuran Area Store",
+       "text": "Lebar, Panjang, dan Luas Area."
+      },
+      {
+       "title": "Simpan",
+       "text": "Klik **Create** atau **Save changes**."
+      }
+     ],
+     "heading": "Menambah atau mengubah store"
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Titik GPS harus akurat",
+     "md": "Koordinat yang salah membuat semua Sell Out toko itu tercatat jauh dari lokasi, sehingga komisinya **Tidak Valid**. Ambil koordinat langsung di depan toko."
+    },
+    {
+     "type": "text",
+     "md": "**Filter** tersedia untuk Kode Store, Nama Store, Dealer Code, Dealer, Promotor, RM, AM/CM, City, Area, Province, Grade, dan Status. **Export Data** mengunduh daftar sesuai filter."
+    }
+   ]
+  },
+  {
+   "slug": "dealers",
+   "title": "Dealers",
+   "category": "Store Management",
+   "icon": "🏢",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 120,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Daftar dealer/distributor beserta jumlah store yang terhubung."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "New Dealer",
+       "text": "Isi **Dealer Code**, **Dealer Name**, Email, Phone, Alamat, dan status **Aktif**."
+      },
+      {
+       "title": "Hubungkan store",
+       "text": "Store terhubung ke dealer lewat isian Dealer Code di menu **Stores**."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "penanggung-jawab",
+   "title": "Penanggung Jawab (RM, AM/CM, Promotor)",
+   "category": "Store Management",
+   "icon": "👥",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 130,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Daftar orang yang bertanggung jawab atas store, dengan posisi **RM**, **AM / CM**, atau **Promotor**."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "New Penanggung Jawab",
+       "text": "Isi **Nama** dan **Position**."
+      },
+      {
+       "title": "Reassign Toko",
+       "text": "Klik **Reassign Toko** di baris orangnya untuk memindahkan atau menambah toko yang dipegang. Kolom **Toko Terhubung** menunjukkan jumlahnya."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Saat ada rotasi wilayah",
+     "md": "Gunakan **Reassign Toko** agar dashboard RM/AM langsung mengikuti wilayah baru, lalu nonaktifkan orang yang sudah tidak bertugas."
+    }
+   ]
+  },
+  {
+   "slug": "transaksi-stok",
+   "title": "Riwayat Transaksi Stok",
+   "category": "Stock Management",
+   "icon": "🧾",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 140,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Log semua transaksi stok dari aplikasi dan sistem: tanggal, nomor transaksi, jenis, store, customer, PIC, jumlah unit, dan status."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Jenis",
+      "Artinya"
+     ],
+     "rows": [
+      [
+       "Sell In",
+       "Toko menerima unit dari dealer/gudang"
+      ],
+      [
+       "Sell Out",
+       "Unit terjual ke customer"
+      ],
+      [
+       "Deleted",
+       "Stok dihapus dari toko"
+      ],
+      [
+       "Transfer Stock / Receive Transfer",
+       "Pindah unit antar toko dan penerimaannya"
+      ],
+      [
+       "Adjustment",
+       "Koreksi stok oleh admin"
+      ],
+      [
+       "Import ERP",
+       "Unit masuk dari file ERP"
+      ]
+     ],
+     "heading": "Jenis transaksi"
+    },
+    {
+     "type": "text",
+     "md": "Status transaksi: **Sukses**, **Waiting**, **Gagal**, **Dibatalkan**. Klik **View** untuk melihat unit apa saja di dalam transaksi."
+    }
+   ]
+  },
+  {
+   "slug": "serial-unit",
+   "title": "Serial Unit",
+   "category": "Stock Management",
+   "icon": "🔢",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 150,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Data per unit kendaraan: serial number, nomor mesin, QR code, tipe, store, status, warna, nomor baterai, dan tanggal pergerakan."
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "info",
+       "title": "Available From ERP",
+       "text": "Unit sudah keluar dari gudang (data ERP) dan siap di-scan **Sell In** oleh toko tujuan."
+      },
+      {
+       "tone": "ok",
+       "title": "In Stock",
+       "text": "Sudah di-Sell In dan ada di toko."
+      },
+      {
+       "tone": "warn",
+       "title": "Waiting Receive / Transfer Pending",
+       "text": "Sedang dipindah antar toko, menunggu diterima toko tujuan."
+      },
+      {
+       "tone": "ok",
+       "title": "Sold Out",
+       "text": "Sudah terjual (Sell Out) ke customer."
+      },
+      {
+       "tone": "danger",
+       "title": "Deleted",
+       "text": "Stok dihapus dari toko (misalnya salah toko). Unit kembali bisa di-Sell In di toko lain di bawah dealer yang sama."
+      },
+      {
+       "tone": "info",
+       "title": "Transferred",
+       "text": "Transfer selesai."
+      }
+     ],
+     "heading": "Status unit"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Cari unit",
+       "text": "Ketik serial number, QR, atau nomor baterai di kotak pencarian, atau filter per **Tipe Unit**, **Store**, **Status**."
+      },
+      {
+       "title": "View",
+       "text": "Melihat detail dan riwayat pergerakan unit."
+      },
+      {
+       "title": "Edit (admin)",
+       "text": "Memperbaiki data unit: tipe, store, warna, nomor baterai, status, dan tanggal pergerakan. Gunakan hanya untuk koreksi data."
+      },
+      {
+       "title": "Generate QR",
+       "text": "Membuat ulang QR code unit bila label rusak/hilang."
+      }
+     ],
+     "heading": "Yang bisa dilakukan"
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "➕",
+       "title": "New Serial Unit",
+       "text": "Input satu unit manual (Tipe Unit, Store, Serial Number, QR Code wajib)."
+      },
+      {
+       "icon": "📥",
+       "title": "Import ERP Excel",
+       "text": "Upload file ERP untuk memasukkan banyak unit sekaligus. Lihat bagian **Import ERP**."
+      },
+      {
+       "icon": "🔄",
+       "title": "Recalculate Stock",
+       "text": "Menghitung ulang ringkasan stok bila angka di Ringkasan Stok Store terlihat tidak sesuai."
+      },
+      {
+       "icon": "⬇️",
+       "title": "Export Data",
+       "text": "Unduh daftar unit sesuai filter."
+      }
+     ],
+     "heading": "Tombol di atas tabel (khusus admin)"
+    }
+   ]
+  },
+  {
+   "slug": "ringkasan-stok",
+   "title": "Ringkasan Stok Store",
+   "category": "Stock Management",
+   "icon": "📋",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 160,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Jumlah (Qty) unit per **store × tipe unit × status**. Cocok untuk mengecek stok satu toko dengan cepat."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Filter Store",
+       "text": "Pilih toko yang ingin dicek."
+      },
+      {
+       "title": "Filter Status = In Stock",
+       "text": "Untuk melihat stok yang benar-benar ada di toko."
+      },
+      {
+       "title": "Export Data to CSV",
+       "text": "Unduh untuk rekap. **Recalculate Stock** dipakai bila angka tidak cocok dengan Serial Unit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "tipe-unit",
+   "title": "Tipe Unit & Komisi per Grade",
+   "category": "Stock Management",
+   "icon": "🛵",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 170,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Master tipe/model unit: foto, kode, model, nama tipe, urutan tampil, status aktif, dan total serial. Kolom **Grade A–D** berisi **nominal komisi** per unit untuk store sesuai grade-nya."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak ubah",
+     "md": "Menambah atau mengubah tipe unit hanya bisa dilakukan Super Admin. Role lain hanya bisa melihat."
+    }
+   ]
+  },
+  {
+   "slug": "import-erp",
+   "title": "Import ERP & Log Import",
+   "category": "Stock Management",
+   "icon": "📥",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 180,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Siapkan file ERP",
+       "text": "Gunakan format Excel dari ERP tanpa mengubah urutan kolom."
+      },
+      {
+       "title": "Buka Serial Unit → Import ERP Excel",
+       "text": "Pilih file lalu mulai import."
+      },
+      {
+       "title": "Pantau di Log Import ERP",
+       "text": "Proses berjalan di antrean. Kolom **Progress**, **Total Row**, **Diproses**, **Imported**, **Skipped**, **Duplicate**, dan **Error** menunjukkan hasilnya."
+      },
+      {
+       "title": "Cek Detail Error",
+       "text": "Klik **Detail Error** untuk melihat baris yang gagal, perbaiki di file, lalu import ulang baris tersebut."
+      }
+     ],
+     "heading": "Alur import"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Duplicate bukan error",
+     "md": "**Duplicate** berarti serial sudah ada di sistem, sehingga tidak dimasukkan dua kali."
+    }
+   ]
+  },
+  {
+   "slug": "reset-password-store",
+   "title": "Reset Password Store",
+   "category": "Store App",
+   "icon": "🔑",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 190,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Permintaan reset password dari akun toko yang lupa password GODA Mobile APP."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Buka daftar permintaan",
+       "text": "Cek permintaan yang masih menunggu."
+      },
+      {
+       "title": "Verifikasi pemilik toko",
+       "text": "Pastikan permintaan benar dari toko tersebut (konfirmasi lewat RM/AM atau nomor PIC yang terdaftar)."
+      },
+      {
+       "title": "Proses reset",
+       "text": "Jalankan aksi reset di baris permintaan, lalu sampaikan password baru hanya ke PIC toko."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "danger",
+     "title": "Keamanan",
+     "md": "Jangan kirim password lewat grup WhatsApp. Kirim langsung ke PIC toko."
+    }
+   ]
+  },
+  {
+   "slug": "device-reset",
+   "title": "Device Reset Requests",
+   "category": "Store App",
+   "icon": "📲",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 200,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Satu akun toko terkunci ke satu HP. Jika toko ganti HP, toko mengajukan reset perangkat dari aplikasi dan permintaannya muncul di sini."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Kolom",
+      "Arti"
+     ],
+     "rows": [
+      [
+       "Current Device",
+       "HP yang terdaftar sekarang"
+      ],
+      [
+       "Requested Device",
+       "HP baru yang ingin dipakai"
+      ],
+      [
+       "Alasan",
+       "Alasan dari toko"
+      ],
+      [
+       "Status",
+       "Pending Review, Approved, Rejected"
+      ]
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Filter Status = Pending Review",
+       "text": "Lihat permintaan yang belum diproses."
+      },
+      {
+       "title": "Cek alasan",
+       "text": "Pastikan wajar (HP rusak/hilang/ganti). Tanyakan RM/AM bila ragu."
+      },
+      {
+       "title": "Approve atau Reject",
+       "text": "Setelah di-approve, toko bisa login di HP baru. Nama peninjau tercatat di **Reviewed By**."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "notification-center",
+   "title": "Notification Center (Pengumuman)",
+   "category": "Store App",
+   "icon": "📣",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 210,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Mengirim pengumuman ke aplikasi toko."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Klik Buat Pengumuman",
+       "text": ""
+      },
+      {
+       "title": "Isi Pengumuman",
+       "text": "**Judul**, **Isi Pesan**, dan **Kategori**."
+      },
+      {
+       "title": "Target Toko",
+       "text": "Centang **Kirim ke semua toko aktif**, atau pilih toko tertentu."
+      },
+      {
+       "title": "Publikasikan",
+       "text": "Tabel mencatat **Target Toko**, jumlah **Notif Dibuat**, pembuat, dan waktu publish."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Cek dulu sebelum kirim",
+     "md": "Pengumuman langsung masuk ke HP toko dan tidak bisa ditarik. Baca ulang isi dan target."
+    }
+   ]
+  },
+  {
+   "slug": "app-advertisements",
+   "title": "App Advertisements (Iklan Popup)",
+   "category": "Store App",
+   "icon": "🖼️",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 220,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Buat Advertising",
+       "text": ""
+      },
+      {
+       "title": "Konten Popup",
+       "text": "Upload gambar, isi **Judul**, **Mulai Tayang**, **Selesai Tayang**, dan centang **Aktif**."
+      },
+      {
+       "title": "Tombol (opsional)",
+       "text": "**Teks Tombol** dan **Backlink (URL Eksternal)**, misalnya link form atau katalog."
+      },
+      {
+       "title": "Target Toko",
+       "text": "Semua toko atau toko tertentu."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Ukuran gambar",
+     "md": "Gunakan gambar portrait yang terbaca di layar HP dan matikan **Aktif** jika promo selesai lebih cepat."
+    }
+   ]
+  },
+  {
+   "slug": "alur-komisi",
+   "title": "Alur Komisi dari Sell Out sampai Cair",
+   "category": "Commission Management",
+   "icon": "🔁",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 230,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Sell Out di aplikasi",
+       "text": "Toko scan unit dan upload lampiran. Sistem membuat **komisi** sesuai tipe unit dan grade store."
+      },
+      {
+       "title": "Validasi otomatis",
+       "text": "Komisi jadi **Valid** atau **Tidak Valid** (misalnya karena **Jarak GPS** di luar radius store)."
+      },
+      {
+       "title": "Toko mengajukan",
+       "text": "Toko mengajukan pencairan dari aplikasi → status **Sedang Diajukan**. Komisi tidak valid bisa diajukan banding (**Review Komisi Invalid**)."
+      },
+      {
+       "title": "Review admin",
+       "text": "Di **Commission Submissions**: **Approve** (Disetujui) atau **Reject** (Ditolak)."
+      },
+      {
+       "title": "Pencairan",
+       "text": "Transfer ke rekening dealer lalu catat di **Commission Disbursements** dengan bukti → **Selesai Dicairkan**."
+      }
+     ]
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "ok",
+       "title": "Valid",
+       "text": "Lolos validasi, bisa diajukan."
+      },
+      {
+       "tone": "danger",
+       "title": "Tidak Valid",
+       "text": "Gagal validasi; bisa diajukan review."
+      },
+      {
+       "tone": "warn",
+       "title": "Sedang Diajukan",
+       "text": "Menunggu review."
+      },
+      {
+       "tone": "ok",
+       "title": "Disetujui",
+       "text": "Menunggu transfer."
+      },
+      {
+       "tone": "danger",
+       "title": "Ditolak",
+       "text": "Tidak dibayar; alasan terlihat di detail."
+      },
+      {
+       "tone": "ok",
+       "title": "Selesai Dicairkan",
+       "text": "Sudah ditransfer."
+      }
+     ],
+     "heading": "Status komisi"
+    }
+   ]
+  },
+  {
+   "slug": "rekening-dealer",
+   "title": "Dealer Bank Accounts",
+   "category": "Commission Management",
+   "icon": "🏦",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 240,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "New Dealer Bank Account",
+       "text": "Pilih **Store / Dealer**, **Bank** (BCA, BRI, BNI, Mandiri, dll.), **Nomor Rekening**, **Atas Nama**."
+      },
+      {
+       "title": "Rekening Utama",
+       "text": "Tandai **Yes** untuk rekening tujuan pencairan. Satu store sebaiknya hanya punya satu rekening utama."
+      },
+      {
+       "title": "Aktif",
+       "text": "Nonaktifkan rekening lama, jangan dihapus, supaya riwayat pencairan tetap terbaca."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "danger",
+     "title": "Data sensitif",
+     "md": "Nomor rekening adalah data pribadi. Jangan di-screenshot atau dibagikan ke grup."
+    }
+   ]
+  },
+  {
+   "slug": "commission-submissions",
+   "title": "Commission Submissions (Review Pengajuan)",
+   "category": "Commission Management",
+   "icon": "✅",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 250,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Semua pengajuan dari toko. **Jenis Pengajuan**: **Pencairan Komisi** atau **Review Komisi Invalid**."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Filter",
+       "text": "Status = **Sedang Diajukan**, plus Store/Kode Store/Kode Dealer dan rentang tanggal bila perlu."
+      },
+      {
+       "title": "Detail",
+       "text": "Cek unit, nominal, tanggal Sell Out, rekening tujuan (Bank & Atas Nama), dan lampiran."
+      },
+      {
+       "title": "Approve",
+       "text": "Jika data benar dan rekening sesuai."
+      },
+      {
+       "title": "Reject",
+       "text": "Jika tidak sesuai. Tulis alasan yang jelas agar toko bisa memperbaiki."
+      },
+      {
+       "title": "Refresh Komisi",
+       "text": "Menarik ulang perhitungan komisi terbaru bila ada data yang baru masuk."
+      },
+      {
+       "title": "Export Excel",
+       "text": "Rekap untuk proses transfer."
+      }
+     ],
+     "heading": "Langkah review"
+    },
+    {
+     "type": "checklist",
+     "key": "cl-komisi",
+     "items": [
+      "Nama toko & kode store sesuai",
+      "Unit dan nomor transaksi Sell Out cocok",
+      "Lampiran Sell Out lengkap dan jelas",
+      "Untuk Review Komisi Invalid: alasan GPS/lampiran masuk akal",
+      "Rekening utama aktif dan atas nama sesuai dealer",
+      "Nominal sesuai grade store saat Sell Out"
+     ],
+     "heading": "Checklist sebelum Approve"
+    }
+   ]
+  },
+  {
+   "slug": "commission-disbursements",
+   "title": "Commission Disbursements (Pencairan)",
+   "category": "Commission Management",
+   "icon": "💸",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 260,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Catatan setiap pencairan: nomor pencairan, nomor pengajuan, store, nominal, bank, atas nama, dibayar oleh, tanggal cair, dan **Bukti** transfer. Simpan bukti transfer di sini agar toko dan audit bisa menelusuri."
+    }
+   ]
+  },
+  {
+   "slug": "commission-report",
+   "title": "Commission Report",
+   "category": "Commission Management",
+   "icon": "📑",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 270,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Daftar seluruh komisi per unit: nomor komisi, store, tipe unit, serial, nomor Sell Out, customer, nominal, status, **Jarak GPS**, tanggal earned, dan tanggal cair."
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Membaca Jarak GPS",
+     "md": "Jarak GPS adalah jarak lokasi scan Sell Out dari titik store. Jika banyak komisi toko invalid dengan jarak besar, cek titik GPS store di menu **Stores** sebelum menyalahkan toko."
+    }
+   ]
+  },
+  {
+   "slug": "store-documentations",
+   "title": "Store Documentations (Review Dokumentasi)",
+   "category": "Profile Management",
+   "icon": "📸",
+   "roles": [
+    "super_admin",
+    "master_admin",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 280,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Foto dokumentasi yang diupload toko dari aplikasi untuk poin grade."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Kategori",
+      "Contoh"
+     ],
+     "rows": [
+      [
+       "Warehouse / Dokumentasi Toko",
+       "Foto display, gudang, kerapian toko"
+      ],
+      [
+       "Bukti Training",
+       "Foto/sertifikat mengikuti training"
+      ],
+      [
+       "Bukti Event",
+       "Event Online atau Event Offline"
+      ]
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Filter Status = Pending Review",
+       "text": "Lihat yang belum direview."
+      },
+      {
+       "title": "Lihat Foto",
+       "text": "Buka foto ukuran penuh."
+      },
+      {
+       "title": "Approve",
+       "text": "Jika foto jelas, sesuai kategori dan periode. Poin otomatis masuk ke grade toko."
+      },
+      {
+       "title": "Reject",
+       "text": "Jika buram, salah kategori, duplikat, atau bukan foto toko itu."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Dampak ke grade",
+     "md": "Dokumentasi pending tidak menambah poin. Review rutin supaya progress grade toko akurat."
+    }
+   ]
+  },
+  {
+   "slug": "training",
+   "title": "Training Categories & Materials",
+   "category": "Profile Management",
+   "icon": "🎓",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 290,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Training Categories",
+       "text": "Buat kategori: **Nama Kategori**, **Slug** (huruf kecil-tanda hubung), urutan, aktif, deskripsi."
+      },
+      {
+       "title": "Training Materials",
+       "text": "Tambah materi: **Kategori**, **Judul Materi**, **Slug**, file materi, tanggal publish, dan aktif."
+      },
+      {
+       "title": "Pantau",
+       "text": "Kolom **Views** dan **Downloads** menunjukkan materi yang paling sering dibuka toko."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "reward-missions",
+   "title": "Reward Missions",
+   "category": "Profile Management",
+   "icon": "🎯",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 300,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Misi yang memberi poin ke toko, per **Periode**."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Isian",
+      "Keterangan"
+     ],
+     "rows": [
+      [
+       "Code & Name",
+       "Kode unik dan nama misi"
+      ],
+      [
+       "Category",
+       "Pencapaian Sales, Bukti Dokumentasi Toko, Bukti Dokumentasi Training, Bukti Dokumentasi Event"
+      ],
+      [
+       "Target value",
+       "Target yang harus dicapai"
+      ],
+      [
+       "Point reward",
+       "Poin bila tercapai"
+      ],
+      [
+       "Target grade",
+       "Grade store yang dituju (opsional)"
+      ],
+      [
+       "Sort order / Is active",
+       "Urutan tampil dan status"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Hati-hati menghapus",
+     "md": "Menghapus misi di tengah periode bisa mengubah poin toko. Lebih aman matikan **Is active**."
+    }
+   ]
+  },
+  {
+   "slug": "store-grade-report",
+   "title": "Store Grade Report",
+   "category": "Profile Management",
+   "icon": "📈",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 310,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Riwayat nilai grade per store per **Periode**: Grade Lama, **Grade KPI**, nilai Sales, Stock, Warehouse, Training, Event (lama/online/offline), Total KPI, Performance Score, Nilai Akhir."
+    },
+    {
+     "type": "text",
+     "md": "Filter berdasarkan **Periode**, **Grade Lama**, dan **Grade KPI** untuk melihat store yang naik atau turun grade."
+    }
+   ]
+  },
+  {
+   "slug": "users",
+   "title": "Users (Kelola Akun)",
+   "category": "System Management",
+   "icon": "👤",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 320,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "New User",
+       "text": "Isi **Nama**, **Email**, **Role**, dan **Password**."
+      },
+      {
+       "title": "Store",
+       "text": "Isi hanya untuk akun **Single Store** (akun toko)."
+      },
+      {
+       "title": "Aktif",
+       "text": "Matikan untuk memblokir akun tanpa menghapus riwayat."
+      },
+      {
+       "title": "Reset password user",
+       "text": "Edit user lalu isi Password baru. Kosongkan jika tidak ingin mengganti."
+      },
+      {
+       "title": "Export Data Users",
+       "text": "Unduh daftar akun sesuai filter Role/Status."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Pilih role seminimal mungkin",
+     "md": "Berikan role dengan akses paling kecil yang cukup untuk pekerjaannya. Nonaktifkan akun karyawan yang keluar di hari yang sama."
+    }
+   ]
+  },
+  {
+   "slug": "faq",
+   "title": "Pertanyaan Umum",
+   "category": "Bantuan",
+   "icon": "❓",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 330,
+   "blocks": [
+    {
+     "type": "faq",
+     "items": [
+      {
+       "q": "Kenapa angka di dashboard berbeda dengan tabel?",
+       "md": "Dashboard hanya menghitung **store aktif** dan mengikuti periode filter. Tabel Serial Unit / Ringkasan Stok menghitung semua store, termasuk nonaktif."
+      },
+      {
+       "q": "Saya tidak melihat menu yang disebut di panduan",
+       "md": "Menu mengikuti role akun. Pastikan kamu memilih role yang benar di atas halaman ini, atau minta Master Admin mengecek role akunmu."
+      },
+      {
+       "q": "Komisi toko banyak yang Tidak Valid",
+       "md": "Cek **Jarak GPS** di Commission Report dan titik GPS store di menu Stores. Jika titik store salah, perbaiki koordinatnya lalu toko bisa mengajukan **Review Komisi Invalid**."
+      },
+      {
+       "q": "Stok toko tidak cocok dengan fisik",
+       "md": "Cek Serial Unit per toko (status In Stock). Jika ringkasan berbeda dengan Serial Unit, admin bisa menjalankan **Recalculate Stock**."
+      },
+      {
+       "q": "Unit salah toko saat Sell In",
+       "md": "Toko menghapus stok (**Hapus Stock**) dari aplikasi. Unit kembali **Available From ERP** dan bisa di-Sell In di toko yang benar di bawah dealer yang sama."
+      },
+      {
+       "q": "Data yang boleh dibagikan",
+       "md": "Jangan menyebarkan nomor rekening, nama/nomor customer, atau password. Export hanya untuk keperluan kerja."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

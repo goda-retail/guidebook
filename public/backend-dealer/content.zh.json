@@ -1,0 +1,548 @@
+{
+ "meta": {
+  "title": "GODA 经销商",
+  "kicker": "手册 · 经销商 / 客户",
+  "tagline": "在 GODA Resource 中查看门店、库存和佣金的指南",
+  "intro": "经销商如何使用 **system.goda-resource.cloud/admin**：查看门店、库存、销售、佣金和评级。",
+  "footer": "GODA · Safer Smart EV — 零售部",
+  "roles": [
+   {
+    "id": "master_distributor",
+    "label": "经销商 / 客户",
+    "icon": "🏢",
+    "desc": "经销商：查看自己的门店、库存和佣金。"
+   }
+  ],
+  "single": true
+ },
+ "updated_at": "2026-12-30T08:18:03.953630+00:00",
+ "sections": [
+  {
+   "slug": "tentang",
+   "title": "欢迎，GODA 经销商",
+   "category": "简介",
+   "icon": "🤝",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 10,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "本手册专为 **GODA 经销商/客户**编写。通过 **system.goda-resource.cloud/admin**，你可以查看自己的门店：门店数据、车辆库存、销售和佣金，无需逐一询问 GODA 团队。"
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "🏪",
+       "title": "你的门店",
+       "text": "你名下每个门店的数据和状态。"
+      },
+      {
+       "icon": "📦",
+       "title": "库存与销售",
+       "text": "按门店和车型的库存，以及入库/销售出库记录。"
+      },
+      {
+       "icon": "💸",
+       "title": "佣金",
+       "text": "每辆售出车辆的佣金状态，直至发放到经销商账户。"
+      },
+      {
+       "icon": "🏅",
+       "title": "门店评级",
+       "text": "决定每辆车佣金金额的门店评级。"
+      }
+     ],
+     "heading": "你可以查看的内容"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "显示的数据",
+     "md": "你只能看到你的经销商代码下的门店。若有门店缺失或不属于你，请联系所在片区的 AM/CM 或 RM。"
+    }
+   ]
+  },
+  {
+   "slug": "login",
+   "title": "登录与修改密码",
+   "category": "简介",
+   "icon": "🔐",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 20,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "打开后台网址",
+       "text": "在 Chrome（电脑或手机）中打开 **system.goda-resource.cloud/admin**。"
+      },
+      {
+       "title": "输入邮箱和密码",
+       "text": "使用 GODA 团队提供的经销商邮箱，例如以经销商代码为格式。"
+      },
+      {
+       "title": "点击 Sign in",
+       "text": "进入 Dashboard。"
+      },
+      {
+       "title": "用完后退出",
+       "text": "点击右上角账号名称，然后 **Sign out**，在公用电脑上尤其要注意。"
+      }
+     ],
+     "heading": "登录方法"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "打开 Reset Password Saya",
+       "text": "位于 **System Management** 菜单。"
+      },
+      {
+       "title": "输入新密码",
+       "text": "使用未在其他地方使用过的密码，然后保存。"
+      }
+     ],
+     "heading": "修改密码"
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "保护你的账号",
+     "md": "经销商账号可看到佣金和银行账户数据。不要把密码告诉任何人，包括门店员工。"
+    }
+   ]
+  },
+  {
+   "slug": "navigasi",
+   "title": "表格、筛选与导出的使用",
+   "category": "简介",
+   "icon": "🧭",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 30,
+   "blocks": [
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "🔎",
+       "title": "搜索",
+       "text": "表格上方的搜索框：输入门店名称、门店代码或序列号。"
+      },
+      {
+       "icon": "⚙️",
+       "title": "筛选",
+       "text": "漏斗图标可按门店、状态、车型或日期筛选。"
+      },
+      {
+       "icon": "↕️",
+       "title": "排序",
+       "text": "点击列标题。"
+      },
+      {
+       "icon": "📄",
+       "title": "每页行数",
+       "text": "在表格下方设置行数（5–50）。"
+      },
+      {
+       "icon": "⬇️",
+       "title": "导出",
+       "text": "按筛选下载数据（若你的账号有此按钮）。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "toko",
+   "title": "你的门店数据",
+   "category": "门店",
+   "icon": "🏪",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 40,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "**Stores** 菜单显示你名下的门店：门店代码、名称、促销员、AM/CM、城市、片区、评级和启用状态。"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "检查门店数据",
+       "text": "确认名称、地址和 PIC 电话正确。"
+      },
+      {
+       "title": "检查状态",
+       "text": "**停用**的门店无法在 App 中交易。"
+      },
+      {
+       "title": "申请修改",
+       "text": "门店数据（地址、GPS 坐标、PIC）的修改需通过 AM/CM 或 RM 申请，经销商不能自行修改。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "门店 GPS 坐标很重要",
+     "md": "销售出库会与门店位置进行验证。若门店坐标错误，佣金可能变为 **Tidak Valid**（无效）。如门店经常因距离导致佣金无效，请报告 AM/CM。"
+    }
+   ]
+  },
+  {
+   "slug": "stok",
+   "title": "门店库存",
+   "category": "库存与销售",
+   "icon": "📦",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 50,
+   "blocks": [
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "info",
+       "title": "Available From ERP（ERP 可用）",
+       "text": "车辆已从仓库发出，等待门店扫码入库。"
+      },
+      {
+       "tone": "ok",
+       "title": "In Stock（在库）",
+       "text": "车辆已接收，在门店中。"
+      },
+      {
+       "tone": "warn",
+       "title": "Waiting Receive / Transfer Pending（待接收/调拨中）",
+       "text": "正在门店间调拨。"
+      },
+      {
+       "tone": "ok",
+       "title": "Sold Out（已售）",
+       "text": "已售予客户。"
+      },
+      {
+       "tone": "danger",
+       "title": "Deleted（删除）",
+       "text": "已从门店库存删除（例如门店错误）；可在同一经销商下的其他门店入库。"
+      }
+     ],
+     "heading": "车辆状态含义"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "门店库存汇总",
+       "text": "查看按门店 × 车型 × 状态的数量。筛选 **Status = In Stock** 查看实际在库数量。"
+      },
+      {
+       "title": "车辆序列号（Serial Unit）",
+       "text": "用序列号、二维码或电池编号查找单辆车的位置。"
+      },
+      {
+       "title": "与实物核对",
+       "text": "定期盘点。若不一致，请门店确认所有车辆均已入库。"
+      }
+     ],
+     "heading": "查看方法"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "车辆已发出但尚未计入门店库存",
+     "md": "若状态仍为 **Available From ERP**，说明门店尚未扫码入库。请提醒门店到货时扫码。"
+    }
+   ]
+  },
+  {
+   "slug": "transaksi",
+   "title": "入库与销售出库记录",
+   "category": "库存与销售",
+   "icon": "🧾",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 60,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "类型",
+      "含义"
+     ],
+     "rows": [
+      [
+       "Sell In（入库）",
+       "门店接收车辆"
+      ],
+      [
+       "Sell Out（销售出库）",
+       "车辆售予客户"
+      ],
+      [
+       "Deleted（删除）",
+       "从门店库存中删除"
+      ],
+      [
+       "Transfer / Receive（调拨/接收）",
+       "门店间调拨车辆及接收"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "md": "交易状态：**Sukses**（成功）、**Waiting**（等待）、**Gagal**（失败）、**Dibatalkan**（已取消）。点击 **View** 查看交易中的车辆。"
+    }
+   ]
+  },
+  {
+   "slug": "komisi",
+   "title": "佣金发放流程",
+   "category": "佣金",
+   "icon": "🔁",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 70,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "门店在 App 中销售出库",
+       "text": "系统根据车型和**门店评级**生成佣金。"
+      },
+      {
+       "title": "自动验证",
+       "text": "佣金变为 **Valid**（有效）或 **Tidak Valid**（无效），例如扫码位置离门店太远或附件不全。"
+      },
+      {
+       "title": "门店申请发放",
+       "text": "在 App 中申请。无效佣金可申请 **Review Komisi Invalid**（复核）。"
+      },
+      {
+       "title": "GODA 团队审核",
+       "text": "申请被批准或拒绝。"
+      },
+      {
+       "title": "转账",
+       "text": "佣金发放到**经销商主账户**。"
+      }
+     ]
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "ok",
+       "title": "Valid（有效）",
+       "text": "可以申请。"
+      },
+      {
+       "tone": "danger",
+       "title": "Tidak Valid（无效）",
+       "text": "未通过验证，可申请复核。"
+      },
+      {
+       "tone": "warn",
+       "title": "Sedang Diajukan（已申请）",
+       "text": "等待审核。"
+      },
+      {
+       "tone": "ok",
+       "title": "Disetujui（已批准）",
+       "text": "等待转账。"
+      },
+      {
+       "tone": "danger",
+       "title": "Ditolak（已拒绝）",
+       "text": "不予支付；请查看原因。"
+      },
+      {
+       "tone": "ok",
+       "title": "Selesai Dicairkan（已发放）",
+       "text": "已转账。"
+      }
+     ],
+     "heading": "佣金状态"
+    }
+   ]
+  },
+  {
+   "slug": "laporan-komisi",
+   "title": "如何看佣金报表",
+   "category": "佣金",
+   "icon": "📑",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 80,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "**Commission Report** 显示每辆车的佣金：门店、车型、序列号、销售出库号、金额、状态、**GPS 距离**、获得日期和发放日期。"
+    },
+    {
+     "type": "checklist",
+     "key": "cl-dealer-komisi",
+     "items": [
+      "有效佣金已由门店申请",
+      "没有放着不复核的 Tidak Valid 佣金",
+      "经销商主账户已启用且正确",
+      "已批准的佣金已到账"
+     ],
+     "heading": "每周例行检查"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "因距离导致大量佣金无效？",
+     "md": "查看 **GPS 距离**列。若某个门店的距离几乎总是很大，可能是门店坐标有误，请报告 AM/CM。"
+    }
+   ]
+  },
+  {
+   "slug": "rekening",
+   "title": "经销商银行账户",
+   "category": "佣金",
+   "icon": "🏦",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 90,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "佣金只会转入登记为 **Rekening Utama**（主账户）且 **Aktif**（启用）的账户。"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "检查已登记账户",
+       "text": "确认银行、账号和户名正确。"
+      },
+      {
+       "title": "更换账户",
+       "text": "通过 AM/CM 或 RM 向 GODA 团队申请，并准备经销商名下的存折。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "danger",
+     "title": "个人数据",
+     "md": "不要把银行账户页面截图分享到群里。"
+    }
+   ]
+  },
+  {
+   "slug": "grade",
+   "title": "门店评级与佣金金额",
+   "category": "评级",
+   "icon": "🏅",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 100,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "每辆车的佣金按**门店评级（A–D）**计算。评级由 KPI 计算：**Sales、Stock、Warehouse、Training、Event**。"
+    },
+    {
+     "type": "text",
+     "md": "在 **Store Grade Report** 中查看各期得分（KPI 评级、各指标得分和最终得分）。"
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "📈",
+       "title": "销售（Sales）",
+       "text": "达成销售目标。"
+      },
+      {
+       "icon": "📦",
+       "title": "库存（Stock）",
+       "text": "按标准保持库存。"
+      },
+      {
+       "icon": "🏬",
+       "title": "仓库（Warehouse）",
+       "text": "上传整洁的门店/仓库资料。"
+      },
+      {
+       "icon": "🎓",
+       "title": "培训（Training）",
+       "text": "参加培训并上传证明。"
+      },
+      {
+       "icon": "🎉",
+       "title": "活动（Event）",
+       "text": "参加线上/线下活动并上传证明。"
+      }
+     ],
+     "heading": "如何提升评级"
+    }
+   ]
+  },
+  {
+   "slug": "faq",
+   "title": "常见问题",
+   "category": "帮助",
+   "icon": "❓",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 110,
+   "blocks": [
+    {
+     "type": "faq",
+     "items": [
+      {
+       "q": "我的某个门店没有显示",
+       "md": "联系所在片区的 AM/CM 或 RM，检查门店数据中的经销商代码。"
+      },
+      {
+       "q": "系统库存与实物不同",
+       "md": "确保门店每辆车到货都扫码入库、每辆车售出都扫码出库。门店选错的车辆可在 App 中删除库存，再到正确门店入库。"
+      },
+      {
+       "q": "佣金尚未发放",
+       "md": "在 Commission Report 查看状态。**Valid** 表示门店尚未申请；**Sedang Diajukan** 正在审核；**Disetujui** 等待转账。"
+      },
+      {
+       "q": "忘记密码",
+       "md": "在登录页点击 **Forgot password?**，或联系 GODA 团队。"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

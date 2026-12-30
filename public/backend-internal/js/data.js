@@ -19,14 +19,15 @@ async function fromSupabase() {
   return { meta: metaRows[0]?.data || {}, sections, updated_at: stamps[stamps.length - 1], source: 'live' };
 }
 
-async function fromBundle() {
-  const r = await fetch(new URL('../content.json', import.meta.url), { cache: 'no-cache' });
+async function fromBundle(lang = 'id') {
+  let r = await fetch(new URL(lang === 'id' ? '../content.json' : `../content.${lang}.json`, import.meta.url), { cache: 'no-cache' });
+  if (!r.ok) r = await fetch(new URL('../content.json', import.meta.url), { cache: 'no-cache' });
   const j = await r.json();
   j.sections = j.sections.filter((s) => s.published !== false).sort((a, b) => a.sort_order - b.sort_order);
   return { ...j, source: 'bundle' };
 }
 
-export async function loadGuide() {
+export async function loadGuide(lang = 'id') {
   if (hasBackend()) {
     try {
       const d = await fromSupabase();
@@ -40,5 +41,5 @@ export async function loadGuide() {
       } catch {}
     }
   }
-  return fromBundle();
+  return fromBundle(lang);
 }

@@ -1,0 +1,1684 @@
+{
+ "meta": {
+  "title": "GODA Resource",
+  "kicker": "Internal Guidebook · Backend System",
+  "tagline": "Guide to operating the GODA backend, tailored to your account role",
+  "intro": "How to use **system.goda-resource.cloud/admin**: monitor performance, manage stores and stock, process commissions, and develop store profiles.",
+  "footer": "GODA · Safer Smart EV — Retail Department",
+  "roles": [
+   {
+    "id": "super_admin",
+    "label": "Super Admin",
+    "icon": "👑",
+    "desc": "Full access to every menu and system setting."
+   },
+   {
+    "id": "super_spectator",
+    "label": "Super Spectator",
+    "icon": "👁️",
+    "desc": "Monitors dashboards and reports without changing data."
+   },
+   {
+    "id": "master_admin",
+    "label": "Master Admin",
+    "icon": "🛠️",
+    "desc": "Runs daily operations: stores, stock, commissions, store profiles, and users."
+   },
+   {
+    "id": "master_region",
+    "label": "Master Region (RM)",
+    "icon": "🗺️",
+    "desc": "Monitors stores, stock, commissions, and grades in their region."
+   },
+   {
+    "id": "master_area",
+    "label": "Master Area (AM / CM)",
+    "icon": "📍",
+    "desc": "Monitors and coaches stores in their area."
+   }
+  ]
+ },
+ "updated_at": "2026-12-30T08:18:03.911731+00:00",
+ "sections": [
+  {
+   "slug": "tentang",
+   "title": "About GODA Resource",
+   "category": "Introduction",
+   "icon": "📘",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 10,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "**GODA Resource** is the backend system (admin website) at **system.goda-resource.cloud/admin** and the data hub of the GODA Mobile APP. Everything stores do in the app, such as Sell In, Sell Out, commissions, documentation, and grades, is recorded and managed here."
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "🏪",
+       "title": "Store Management",
+       "text": "Store, dealer, and person-in-charge data (RM, AM/CM, Promoter)."
+      },
+      {
+       "icon": "📦",
+       "title": "Stock Management",
+       "text": "Serial units, stock transactions, stock summary per store, unit types, and ERP import."
+      },
+      {
+       "icon": "📱",
+       "title": "Store App",
+       "text": "Store password & device resets, announcements, and pop-up ads in the app."
+      },
+      {
+       "icon": "📊",
+       "title": "Executive Monitoring",
+       "text": "Performance, stock & scan, commission, grade, alert, and system-health dashboards."
+      },
+      {
+       "icon": "💸",
+       "title": "Commission Management",
+       "text": "Dealer bank accounts, submissions, disbursements, and commission reports."
+      },
+      {
+       "icon": "🏅",
+       "title": "Profile Management",
+       "text": "Store documentation, training, reward missions, and grade reports."
+      }
+     ],
+     "heading": "Six main areas"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Menus follow the account role",
+     "md": "Each account only sees the menus and data allowed for its **role**. Choose your role at the top of this page so only the relevant guides are shown."
+    }
+   ]
+  },
+  {
+   "slug": "login",
+   "title": "Sign In, Sign Out & Change Password",
+   "category": "Introduction",
+   "icon": "🔐",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 20,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Open the backend address",
+       "text": "Open **system.goda-resource.cloud/admin** in a browser (Chrome recommended, on a laptop or phone)."
+      },
+      {
+       "title": "Enter email and password",
+       "text": "Enter the registered account's **Email address** and **Password**. Tick **Remember me** only on a personal device."
+      },
+      {
+       "title": "Click Sign in",
+       "text": "Once successful, you land on the **Dashboard** with a greeting showing the account name."
+      },
+      {
+       "title": "Sign out",
+       "text": "Click the name/avatar at the top right and choose **Sign out**, especially on a shared computer."
+      }
+     ],
+     "heading": "How to sign in"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Open the Reset Password Saya menu",
+       "text": "It is in the **System Management** group in the sidebar."
+      },
+      {
+       "title": "Enter a new password",
+       "text": "Follow the form instructions, then save."
+      },
+      {
+       "title": "Sign in again if asked",
+       "text": "Use the new password next time you sign in."
+      }
+     ],
+     "heading": "Change your own password"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "q": "Forgot your password?",
+       "md": "Click **Forgot password?** on the sign-in page and follow the email instructions. If no email arrives, ask a Master Admin to reset it via the **Users** menu."
+      },
+      {
+       "q": "Account can't sign in although the password is correct",
+       "md": "The account is probably **inactive**. Ask a Master Admin to check the **Aktif** column in the **Users** menu."
+      },
+      {
+       "q": "A store forgot its app password",
+       "md": "This is handled via **Reset Password Store** (admins only), not from the backend sign-in page."
+      }
+     ],
+     "heading": "Sign-in issues"
+    }
+   ]
+  },
+  {
+   "slug": "navigasi",
+   "title": "Using Tables, Filters & Export",
+   "category": "Introduction",
+   "icon": "🧭",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 30,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Almost every menu is a **table**. They all work the same way:"
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "🔎",
+       "title": "Search",
+       "text": "The search box at the top right of the table searches the main columns (name, code, serial)."
+      },
+      {
+       "icon": "⚙️",
+       "title": "Filter",
+       "text": "The funnel icon opens the filters (status, store, date, etc.). The number of active filters is shown as a badge."
+      },
+      {
+       "icon": "↕️",
+       "title": "Sort",
+       "text": "Click a column header to sort ascending/descending."
+      },
+      {
+       "icon": "📄",
+       "title": "Per page",
+       "text": "Set the number of rows (5/10/25/50) below the table. The choice is kept for the session."
+      },
+      {
+       "icon": "⬇️",
+       "title": "Export",
+       "text": "The **Export Data / Export Excel** button downloads data matching the active filters."
+      },
+      {
+       "icon": "👁️",
+       "title": "Row actions",
+       "text": "Buttons at the end of a row: **View**, **Edit**, **Detail**, **Approve/Reject**, etc."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Tips",
+     "md": "Set filters before exporting so the file stays small and fast. The page link (URL) keeps the filters, so you can share it with colleagues who have the same role."
+    }
+   ]
+  },
+  {
+   "slug": "role",
+   "title": "Roles & Accessible Menus",
+   "category": "Introduction",
+   "icon": "🧑‍💼",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 40,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Summary of access rights per role. **This draft is based on the Master Admin account menu and the role names in the system, so it needs to be confirmed** with the developer team before official use."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Role",
+      "Main function",
+      "Menu groups"
+     ],
+     "rows": [
+      [
+       "👑 Super Admin",
+       "Full access",
+       "All menus"
+      ],
+      [
+       "👁️ Super Spectator",
+       "Monitor without changing",
+       "Executive Monitoring and reports"
+      ],
+      [
+       "🛠️ Master Admin",
+       "Daily operations",
+       "All menus (Unit Types view only)"
+      ],
+      [
+       "🗺️ Master Region (RM)",
+       "Monitor the region",
+       "Executive Monitoring, Stores, Stock, Commissions (view), Grade"
+      ],
+      [
+       "📍 Master Area (AM/CM)",
+       "Coach stores in the area",
+       "Executive Monitoring, Stores, Stock, Documentation, Grade"
+      ]
+     ],
+     "note": "This Internal Guidebook is only for the five roles above. Distributors / Customers use a separate Distributor Guidebook."
+    }
+   ]
+  },
+  {
+   "slug": "management-dashboard",
+   "title": "Management Dashboard",
+   "category": "Executive Monitoring",
+   "icon": "📊",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 50,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "One screen to monitor store performance, stock, Sell In, Sell Out, commissions, grades, documentation, and operational alerts."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Set the period",
+       "text": "Fill in **Dari Tanggal** (from) and **Sampai Tanggal** (to). Default: the current month."
+      },
+      {
+       "title": "Choose filters",
+       "text": "Combine **Dealer, Area, Grade, Store, RM, AM/CM**, then click **Terapkan Filter** (apply). **Reset Filter** returns to all data."
+      },
+      {
+       "title": "Read the summary cards",
+       "text": "**Store Aktif** (active stores), **Stock in Store** (plus Waiting Receive), **Sell Out** (plus Sell In), and **Avg Grade Progress**."
+      },
+      {
+       "title": "Check Commission Overview",
+       "text": "Total **Komisi Valid** (valid) and **Komisi Paid** (paid) for the period."
+      },
+      {
+       "title": "Follow up Operational Alerts",
+       "text": "Counts of **Dokumentasi Pending**, **Device Reset Pending**, **Komisi Pending**, and **Komisi Invalid**."
+      },
+      {
+       "title": "See the rankings",
+       "text": "**Top Store Performance** (most Sell Out, **Detail** button) and **Area Performance** per area."
+      }
+     ],
+     "heading": "How to read it"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Shortcuts",
+     "md": "Buttons below the filters open the sub-dashboards: Stock & Scan, Commission & Finance, Profile Grade & Reward, Export Reports, Alert Center, and Production Health. **Export Excel** downloads a summary matching the filters."
+    }
+   ]
+  },
+  {
+   "slug": "stock-scan-monitoring",
+   "title": "Stock & Scan Monitoring",
+   "category": "Executive Monitoring",
+   "icon": "📡",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 60,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Monitors stock position per unit type and scan activity per store."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Section",
+      "Columns",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "Per unit type",
+       "Total, Available ERP, In Stock, Waiting, Sold Out, Deleted",
+       "Spot types that pile up or run out"
+      ],
+      [
+       "Per store",
+       "Total Scan, Sell In, Sell Out, Deleted, Transfer, Receive",
+       "Spot stores that are active/inactive in scanning"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Note",
+     "md": "Dashboard figures count **active stores** only. The Serial Unit and Stock Summary tables also count inactive stores, so the numbers can differ slightly."
+    }
+   ]
+  },
+  {
+   "slug": "commission-finance",
+   "title": "Commission & Finance Monitoring",
+   "category": "Executive Monitoring",
+   "icon": "💹",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 70,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Commission summary per store: how much is valid but not yet submitted, in process, and already paid."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Columns",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Valid Unsubmitted",
+       "Valid commission the store has not yet requested to be paid out"
+      ],
+      [
+       "Pending",
+       "Submitted, awaiting review"
+      ],
+      [
+       "Approved",
+       "Approved, awaiting payment"
+      ],
+      [
+       "Paid",
+       "Already paid out"
+      ],
+      [
+       "Total Payable",
+       "Total still to be paid"
+      ],
+      [
+       "Bank",
+       "Registered dealer bank account (empty = no account yet)"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Watch out",
+     "md": "Stores with large valid commissions but an empty **Bank** should be reminded to register an account in **Dealer Bank Accounts**."
+    }
+   ]
+  },
+  {
+   "slug": "profile-grade-reward",
+   "title": "Profile, Grade & Reward Monitoring",
+   "category": "Executive Monitoring",
+   "icon": "🏆",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 80,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "View the KPI grade and progress of every active store: total points, performance score, and scores per indicator **Sales, Stock, Warehouse, Training, Event**."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Sort or search stores",
+       "text": "Use the **Store** column or search."
+      },
+      {
+       "title": "See progress",
+       "text": "The **Progress** and **Total Point** columns show how close a store is to the next grade."
+      },
+      {
+       "title": "Click Detail",
+       "text": "See the point breakdown per indicator for store coaching."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Which grade to use",
+     "md": "For reports, use the **KPI grade** from this page. The Grade column in the **Stores** menu is the initial grade and may differ."
+    }
+   ]
+  },
+  {
+   "slug": "alert-center",
+   "title": "Alert Center",
+   "category": "Executive Monitoring",
+   "icon": "🚨",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 90,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "A list of operational problems detected automatically, e.g. invalid commissions piling up or documentation left unreviewed."
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "info",
+       "title": "Info",
+       "text": "Information, not urgent."
+      },
+      {
+       "tone": "warn",
+       "title": "Warning",
+       "text": "Should be checked soon."
+      },
+      {
+       "tone": "danger",
+       "title": "Danger",
+       "text": "Needs follow-up today."
+      },
+      {
+       "tone": "danger",
+       "title": "Critical",
+       "text": "Handle immediately and escalate."
+      }
+     ],
+     "heading": "Severity levels"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Open",
+       "text": "Click **Open** to see the details and related data."
+      },
+      {
+       "title": "Acknowledge",
+       "text": "Mark the alert as seen and being handled. Your name is recorded under **Ack By**."
+      },
+      {
+       "title": "Resolve",
+       "text": "Once the problem is fixed, click **Resolve** (recorded under **Resolved By**)."
+      },
+      {
+       "title": "Dismiss",
+       "text": "Only for alerts that are genuinely not a problem."
+      }
+     ],
+     "heading": "Handling flow"
+    },
+    {
+     "type": "text",
+     "md": "Filters are available for **Status** (Open, Acknowledged, Resolved, Dismissed), **Severity**, **Module** (Stock & Scan, Commission & Finance, Profile Grade & Reward, Management), and **Store**."
+    }
+   ]
+  },
+  {
+   "slug": "production-health",
+   "title": "Production Health",
+   "category": "Executive Monitoring",
+   "icon": "🩺",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 100,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Results of automatic system-health checks per module: **Status**, **Check**, **Message**, **Count**, and **Checked At**. If a red status persists after re-checking, report it to the developer team with a screenshot."
+    }
+   ]
+  },
+  {
+   "slug": "stores",
+   "title": "Stores",
+   "category": "Store Management",
+   "icon": "🏪",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 110,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Master data of all stores: code, name, dealer, promoter, AM/CM, location, grade, and status."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Click Tambah Store (add store)",
+       "text": "Admin roles only."
+      },
+      {
+       "title": "Main store information",
+       "text": "**Kode Store** (format like GD12-240011), **Nama Store**, Go Live Date, Store Type, **Grade Store**, Performance Score, and Active status."
+      },
+      {
+       "title": "Dealer & person-in-charge data",
+       "text": "Dealer Code/Name/Email/Phone, additional Dealer Code (optional), **RM Name**, **AM/CM Name**, Promoter name, PIC Name & Phone."
+      },
+      {
+       "title": "Contact & address",
+       "text": "Phone, Email, Area, Province, City, District, Village, Address."
+      },
+      {
+       "title": "Store GPS location",
+       "text": "**Latitude**, **Longitude**, and **GPS validation radius**. Used to validate Sell Out: a scan outside the radius makes the commission invalid."
+      },
+      {
+       "title": "Store area size",
+       "text": "Width, length, and floor area."
+      },
+      {
+       "title": "Save",
+       "text": "Click **Create** or **Save changes**."
+      }
+     ],
+     "heading": "Adding or editing a store"
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "The GPS point must be accurate",
+     "md": "Wrong coordinates make every Sell Out of that store look far from its location, so its commissions become **Tidak Valid** (invalid). Take the coordinates right in front of the store."
+    },
+    {
+     "type": "text",
+     "md": "**Filters** are available for Store Code, Store Name, Dealer Code, Dealer, Promoter, RM, AM/CM, City, Area, Province, Grade, and Status. **Export Data** downloads the list matching the filters."
+    }
+   ]
+  },
+  {
+   "slug": "dealers",
+   "title": "Dealers",
+   "category": "Store Management",
+   "icon": "🏢",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 120,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "List of dealers/distributors and the number of connected stores."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "New Dealer",
+       "text": "Fill in **Dealer Code**, **Dealer Name**, Email, Phone, Address, and **Aktif** status."
+      },
+      {
+       "title": "Connect stores",
+       "text": "Stores are linked to a dealer via the Dealer Code field in the **Stores** menu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "penanggung-jawab",
+   "title": "Persons in Charge (RM, AM/CM, Promoter)",
+   "category": "Store Management",
+   "icon": "👥",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 130,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "List of people responsible for stores, with the position **RM**, **AM / CM**, or **Promotor**."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "New Penanggung Jawab (new person in charge)",
+       "text": "Fill in **Nama** (name) and **Position**."
+      },
+      {
+       "title": "Reassign Toko (reassign stores)",
+       "text": "Click **Reassign Toko** on the person's row to move or add the stores they handle. The **Toko Terhubung** column shows how many."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "When territories rotate",
+     "md": "Use **Reassign Toko** so the RM/AM dashboard follows the new territory right away, then deactivate people who are no longer on duty."
+    }
+   ]
+  },
+  {
+   "slug": "transaksi-stok",
+   "title": "Stock Transaction History",
+   "category": "Stock Management",
+   "icon": "🧾",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 140,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Log of all stock transactions from the app and the system: date, transaction number, type, store, customer, PIC, number of units, and status."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Type",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Sell In",
+       "The store receives units from the dealer/warehouse"
+      ],
+      [
+       "Sell Out",
+       "Unit sold to a customer"
+      ],
+      [
+       "Deleted",
+       "Stock removed from the store"
+      ],
+      [
+       "Transfer Stock / Receive Transfer",
+       "Units moved between stores and received"
+      ],
+      [
+       "Adjustment",
+       "Stock correction by an admin"
+      ],
+      [
+       "Import ERP",
+       "Units added from an ERP file"
+      ]
+     ],
+     "heading": "Transaction types"
+    },
+    {
+     "type": "text",
+     "md": "Transaction status: **Sukses** (success), **Waiting**, **Gagal** (failed), **Dibatalkan** (cancelled). Click **View** to see the units in the transaction."
+    }
+   ]
+  },
+  {
+   "slug": "serial-unit",
+   "title": "Serial Unit",
+   "category": "Stock Management",
+   "icon": "🔢",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 150,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Data per vehicle unit: serial number, engine number, QR code, type, store, status, colour, battery number, and movement dates."
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "info",
+       "title": "Available From ERP",
+       "text": "The unit has left the warehouse (ERP data) and is ready to be scanned **Sell In** by the destination store."
+      },
+      {
+       "tone": "ok",
+       "title": "In Stock",
+       "text": "Already Sold In and in the store."
+      },
+      {
+       "tone": "warn",
+       "title": "Waiting Receive / Transfer Pending",
+       "text": "Being moved between stores, waiting to be received by the destination store."
+      },
+      {
+       "tone": "ok",
+       "title": "Sold Out",
+       "text": "Sold (Sell Out) to a customer."
+      },
+      {
+       "tone": "danger",
+       "title": "Deleted",
+       "text": "Stock removed from the store (e.g. wrong store). The unit can be Sold In again at another store under the same dealer."
+      },
+      {
+       "tone": "info",
+       "title": "Transferred",
+       "text": "Transfer completed."
+      }
+     ],
+     "heading": "Unit status"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Find a unit",
+       "text": "Type the serial number, QR, or battery number in the search box, or filter by **Tipe Unit**, **Store**, **Status**."
+      },
+      {
+       "title": "View",
+       "text": "See the unit's details and movement history."
+      },
+      {
+       "title": "Edit (admin)",
+       "text": "Correct unit data: type, store, colour, battery number, status, and movement dates. Use only to fix data."
+      },
+      {
+       "title": "Generate QR",
+       "text": "Regenerate the unit's QR code if the label is damaged/lost."
+      }
+     ],
+     "heading": "What you can do"
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "➕",
+       "title": "New Serial Unit",
+       "text": "Enter one unit manually (Unit Type, Store, Serial Number, QR Code are required)."
+      },
+      {
+       "icon": "📥",
+       "title": "Import ERP Excel",
+       "text": "Upload an ERP file to add many units at once. See the **Import ERP** section."
+      },
+      {
+       "icon": "🔄",
+       "title": "Recalculate Stock",
+       "text": "Recalculate the stock summary if the Store Stock Summary figures look wrong."
+      },
+      {
+       "icon": "⬇️",
+       "title": "Export Data",
+       "text": "Download the unit list matching the filters."
+      }
+     ],
+     "heading": "Buttons above the table (admins only)"
+    }
+   ]
+  },
+  {
+   "slug": "ringkasan-stok",
+   "title": "Store Stock Summary",
+   "category": "Stock Management",
+   "icon": "📋",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 160,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Quantity (Qty) of units per **store × unit type × status**. Handy for quickly checking one store's stock."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Filter by store",
+       "text": "Choose the store to check."
+      },
+      {
+       "title": "Filter Status = In Stock",
+       "text": "To see the stock actually in the store."
+      },
+      {
+       "title": "Export Data to CSV",
+       "text": "Download for recaps. **Recalculate Stock** is used when figures don't match Serial Unit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "tipe-unit",
+   "title": "Unit Types & Commission per Grade",
+   "category": "Stock Management",
+   "icon": "🛵",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 170,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Master list of unit types/models: photo, code, model, type name, display order, active status, and total serials. The **Grade A–D** columns hold the **commission amount** per unit for stores of that grade."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Edit rights",
+     "md": "Only a Super Admin can add or edit unit types. Other roles can only view."
+    }
+   ]
+  },
+  {
+   "slug": "import-erp",
+   "title": "ERP Import & Import Log",
+   "category": "Stock Management",
+   "icon": "📥",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 180,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Prepare the ERP file",
+       "text": "Use the Excel format from ERP without changing the column order."
+      },
+      {
+       "title": "Open Serial Unit → Import ERP Excel",
+       "text": "Choose the file and start the import."
+      },
+      {
+       "title": "Monitor in Log Import ERP",
+       "text": "The process runs in a queue. The **Progress**, **Total Row**, **Diproses** (processed), **Imported**, **Skipped**, **Duplicate**, and **Error** columns show the result."
+      },
+      {
+       "title": "Check Detail Error",
+       "text": "Click **Detail Error** to see the failed rows, fix them in the file, then re-import those rows."
+      }
+     ],
+     "heading": "Import flow"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Duplicate is not an error",
+     "md": "**Duplicate** means the serial is already in the system, so it isn't added twice."
+    }
+   ]
+  },
+  {
+   "slug": "reset-password-store",
+   "title": "Reset Password Store",
+   "category": "Store App",
+   "icon": "🔑",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 190,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Password reset requests from store accounts that forgot their GODA Mobile APP password."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Open the request list",
+       "text": "Check the pending requests."
+      },
+      {
+       "title": "Verify the store owner",
+       "text": "Make sure the request really comes from that store (confirm via the RM/AM or the registered PIC number)."
+      },
+      {
+       "title": "Process the reset",
+       "text": "Run the reset action on the request row, then give the new password only to the store's PIC."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "danger",
+     "title": "Security",
+     "md": "Don't send passwords in WhatsApp groups. Send them directly to the store's PIC."
+    }
+   ]
+  },
+  {
+   "slug": "device-reset",
+   "title": "Device Reset Requests",
+   "category": "Store App",
+   "icon": "📲",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 200,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Each store account is locked to one phone. If a store changes phones, it requests a device reset from the app and the request appears here."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Columns",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Current Device",
+       "Currently registered phone"
+      ],
+      [
+       "Requested Device",
+       "New phone to be used"
+      ],
+      [
+       "Reason",
+       "Reason given by the store"
+      ],
+      [
+       "Status",
+       "Pending Review, Approved, Rejected"
+      ]
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Filter Status = Pending Review",
+       "text": "See the requests not yet processed."
+      },
+      {
+       "title": "Check the reason",
+       "text": "Make sure it is reasonable (phone broken/lost/replaced). Ask the RM/AM if in doubt."
+      },
+      {
+       "title": "Approve or Reject",
+       "text": "Once approved, the store can sign in on the new phone. The reviewer's name is recorded under **Reviewed By**."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "notification-center",
+   "title": "Notification Center (Announcements)",
+   "category": "Store App",
+   "icon": "📣",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 210,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Sends announcements to the store app."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Click Buat Pengumuman (create announcement)",
+       "text": ""
+      },
+      {
+       "title": "Announcement content",
+       "text": "**Judul** (title), **Isi Pesan** (message), and **Kategori** (category)."
+      },
+      {
+       "title": "Target stores",
+       "text": "Tick **Kirim ke semua toko aktif** (send to all active stores), or choose specific stores."
+      },
+      {
+       "title": "Publish",
+       "text": "The table records **Target Toko**, the number of **Notif Dibuat** (notifications created), the creator, and the publish time."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Check before sending",
+     "md": "Announcements go straight to store phones and can't be recalled. Re-read the content and target."
+    }
+   ]
+  },
+  {
+   "slug": "app-advertisements",
+   "title": "App Advertisements (Pop-up Ads)",
+   "category": "Store App",
+   "icon": "🖼️",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 220,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Buat Advertising (create ad)",
+       "text": ""
+      },
+      {
+       "title": "Pop-up content",
+       "text": "Upload an image, fill in **Judul** (title), **Mulai Tayang** (start), **Selesai Tayang** (end), and tick **Aktif**."
+      },
+      {
+       "title": "Button (optional)",
+       "text": "**Teks Tombol** (button text) and **Backlink (external URL)**, e.g. a form or catalogue link."
+      },
+      {
+       "title": "Target stores",
+       "text": "All stores or specific stores."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Image size",
+     "md": "Use a portrait image that reads well on a phone screen, and turn off **Aktif** if a promo ends early."
+    }
+   ]
+  },
+  {
+   "slug": "alur-komisi",
+   "title": "Commission Flow from Sell Out to Payout",
+   "category": "Commission Management",
+   "icon": "🔁",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 230,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Sell Out in the app",
+       "text": "The store scans the unit and uploads attachments. The system creates a **commission** based on the unit type and store grade."
+      },
+      {
+       "title": "Automatic validation",
+       "text": "The commission becomes **Valid** or **Tidak Valid** (invalid), e.g. because the **GPS distance** is outside the store radius."
+      },
+      {
+       "title": "The store submits",
+       "text": "The store requests payout from the app → status **Sedang Diajukan** (submitted). Invalid commissions can be appealed (**Review Komisi Invalid**)."
+      },
+      {
+       "title": "Admin review",
+       "text": "In **Commission Submissions**: **Approve** (Disetujui) or **Reject** (Ditolak)."
+      },
+      {
+       "title": "Payout",
+       "text": "Transfer to the dealer's account, then record it in **Commission Disbursements** with proof → **Selesai Dicairkan** (paid out)."
+      }
+     ]
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "ok",
+       "title": "Valid",
+       "text": "Passed validation, can be submitted."
+      },
+      {
+       "tone": "danger",
+       "title": "Tidak Valid (invalid)",
+       "text": "Failed validation; a review can be requested."
+      },
+      {
+       "tone": "warn",
+       "title": "Sedang Diajukan (submitted)",
+       "text": "Awaiting review."
+      },
+      {
+       "tone": "ok",
+       "title": "Disetujui (approved)",
+       "text": "Awaiting transfer."
+      },
+      {
+       "tone": "danger",
+       "title": "Ditolak (rejected)",
+       "text": "Not paid; the reason is shown in the details."
+      },
+      {
+       "tone": "ok",
+       "title": "Selesai Dicairkan (paid out)",
+       "text": "Already transferred."
+      }
+     ],
+     "heading": "Commission status"
+    }
+   ]
+  },
+  {
+   "slug": "rekening-dealer",
+   "title": "Dealer Bank Accounts",
+   "category": "Commission Management",
+   "icon": "🏦",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 240,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "New Dealer Bank Account",
+       "text": "Choose **Store / Dealer**, **Bank** (BCA, BRI, BNI, Mandiri, etc.), **Nomor Rekening** (account number), **Atas Nama** (account holder)."
+      },
+      {
+       "title": "Rekening Utama (main account)",
+       "text": "Mark **Yes** for the payout account. A store should have only one main account."
+      },
+      {
+       "title": "Aktif (active)",
+       "text": "Deactivate old accounts instead of deleting them, so the payout history stays readable."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "danger",
+     "title": "Sensitive data",
+     "md": "Account numbers are personal data. Don't screenshot or share them in groups."
+    }
+   ]
+  },
+  {
+   "slug": "commission-submissions",
+   "title": "Commission Submissions (Reviewing Requests)",
+   "category": "Commission Management",
+   "icon": "✅",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 250,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "All requests from stores. **Jenis Pengajuan** (request type): **Pencairan Komisi** (commission payout) or **Review Komisi Invalid** (invalid-commission review)."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Filter",
+       "text": "Status = **Sedang Diajukan**, plus Store/Store Code/Dealer Code and a date range if needed."
+      },
+      {
+       "title": "Detail",
+       "text": "Check the unit, amount, Sell Out date, destination account (Bank & Account Holder), and attachments."
+      },
+      {
+       "title": "Approve",
+       "text": "If the data is correct and the account matches."
+      },
+      {
+       "title": "Reject",
+       "text": "If it doesn't match. Write a clear reason so the store can fix it."
+      },
+      {
+       "title": "Refresh Komisi (refresh commissions)",
+       "text": "Re-pull the latest commission calculation when new data has arrived."
+      },
+      {
+       "title": "Export Excel",
+       "text": "Recap for the transfer process."
+      }
+     ],
+     "heading": "Review steps"
+    },
+    {
+     "type": "checklist",
+     "key": "cl-komisi",
+     "items": [
+      "Store name & store code match",
+      "Unit and Sell Out transaction number match",
+      "Sell Out attachments are complete and clear",
+      "For Review Komisi Invalid: the GPS/attachment reason makes sense",
+      "Main account is active and the holder matches the dealer",
+      "Amount matches the store grade at the time of Sell Out"
+     ],
+     "heading": "Checklist before Approve"
+    }
+   ]
+  },
+  {
+   "slug": "commission-disbursements",
+   "title": "Commission Disbursements (Payouts)",
+   "category": "Commission Management",
+   "icon": "💸",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 260,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Record of every payout: payout number, request number, store, amount, bank, account holder, paid by, payout date, and transfer **proof** (Bukti). Keep transfer proofs here so stores and auditors can trace them."
+    }
+   ]
+  },
+  {
+   "slug": "commission-report",
+   "title": "Commission Report",
+   "category": "Commission Management",
+   "icon": "📑",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 270,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "List of all commissions per unit: commission number, store, unit type, serial, Sell Out number, customer, amount, status, **GPS distance**, date earned, and payout date."
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Reading the GPS distance",
+     "md": "GPS distance is how far the Sell Out scan location is from the store point. If many of a store's commissions are invalid with large distances, check the store's GPS point in the **Stores** menu before blaming the store."
+    }
+   ]
+  },
+  {
+   "slug": "store-documentations",
+   "title": "Store Documentations (Reviewing Documentation)",
+   "category": "Profile Management",
+   "icon": "📸",
+   "roles": [
+    "super_admin",
+    "master_admin",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 280,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Documentation photos uploaded by stores from the app for grade points."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Category",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Warehouse / Store documentation",
+       "Photos of display, warehouse, store tidiness"
+      ],
+      [
+       "Training proof",
+       "Photo/certificate of attending training"
+      ],
+      [
+       "Event proof",
+       "Online or offline event"
+      ]
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Filter Status = Pending Review",
+       "text": "See the ones not yet reviewed."
+      },
+      {
+       "title": "Lihat Foto (view photo)",
+       "text": "Open the full-size photo."
+      },
+      {
+       "title": "Approve",
+       "text": "If the photo is clear and matches the category and period. Points go to the store's grade automatically."
+      },
+      {
+       "title": "Reject",
+       "text": "If it is blurry, the wrong category, a duplicate, or not that store's photo."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Effect on grade",
+     "md": "Pending documentation adds no points. Review regularly so store grade progress is accurate."
+    }
+   ]
+  },
+  {
+   "slug": "training",
+   "title": "Training Categories & Materials",
+   "category": "Profile Management",
+   "icon": "🎓",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 290,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Training Categories",
+       "text": "Create a category: **Nama Kategori** (name), **Slug** (lowercase-with-hyphens), order, active, description."
+      },
+      {
+       "title": "Training Materials",
+       "text": "Add material: **Kategori**, **Judul Materi** (title), **Slug**, material file, publish date, and active."
+      },
+      {
+       "title": "Monitor",
+       "text": "The **Views** and **Downloads** columns show which materials stores open most."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "reward-missions",
+   "title": "Reward Missions",
+   "category": "Profile Management",
+   "icon": "🎯",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 300,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Missions that give stores points, per **Periode** (period)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Field",
+      "Description"
+     ],
+     "rows": [
+      [
+       "Code & Name",
+       "Unique code and mission name"
+      ],
+      [
+       "Category",
+       "Sales achievement, store documentation proof, training documentation proof, event documentation proof"
+      ],
+      [
+       "Target value",
+       "Target to be reached"
+      ],
+      [
+       "Point reward",
+       "Points when achieved"
+      ],
+      [
+       "Target grade",
+       "Targeted store grade (optional)"
+      ],
+      [
+       "Sort order / Is active",
+       "Display order and status"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Be careful when deleting",
+     "md": "Deleting a mission mid-period can change store points. It is safer to turn off **Is active**."
+    }
+   ]
+  },
+  {
+   "slug": "store-grade-report",
+   "title": "Store Grade Report",
+   "category": "Profile Management",
+   "icon": "📈",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 310,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Grade history per store per **Periode**: old grade, **KPI grade**, Sales, Stock, Warehouse, Training, Event (old/online/offline) scores, Total KPI, Performance Score, final score."
+    },
+    {
+     "type": "text",
+     "md": "Filter by **Periode**, **Grade Lama** (old grade), and **Grade KPI** to see stores moving up or down."
+    }
+   ]
+  },
+  {
+   "slug": "users",
+   "title": "Users (Account Management)",
+   "category": "System Management",
+   "icon": "👤",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 320,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "New User",
+       "text": "Fill in **Nama** (name), **Email**, **Role**, and **Password**."
+      },
+      {
+       "title": "Store",
+       "text": "Fill in only for **Single Store** (store) accounts."
+      },
+      {
+       "title": "Aktif (active)",
+       "text": "Turn off to block an account without deleting its history."
+      },
+      {
+       "title": "Reset a user's password",
+       "text": "Edit the user and enter a new Password. Leave it empty to keep the current one."
+      },
+      {
+       "title": "Export Data Users",
+       "text": "Download the account list matching the Role/Status filters."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Give the smallest role possible",
+     "md": "Give the role with the least access that is enough for the job. Deactivate accounts of staff who leave on the same day."
+    }
+   ]
+  },
+  {
+   "slug": "faq",
+   "title": "Frequently Asked Questions",
+   "category": "Help",
+   "icon": "❓",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 330,
+   "blocks": [
+    {
+     "type": "faq",
+     "items": [
+      {
+       "q": "Why do dashboard figures differ from the tables?",
+       "md": "Dashboards count **active stores** only and follow the filter period. The Serial Unit / Stock Summary tables count all stores, including inactive ones."
+      },
+      {
+       "q": "I can't see a menu mentioned in the guide",
+       "md": "Menus follow the account role. Make sure you picked the right role at the top of this page, or ask a Master Admin to check your account role."
+      },
+      {
+       "q": "Many of a store's commissions are Tidak Valid (invalid)",
+       "md": "Check the **GPS distance** in Commission Report and the store's GPS point in the Stores menu. If the store point is wrong, fix the coordinates, then the store can request **Review Komisi Invalid**."
+      },
+      {
+       "q": "Store stock doesn't match the physical stock",
+       "md": "Check Serial Unit per store (status In Stock). If the summary differs from Serial Unit, an admin can run **Recalculate Stock**."
+      },
+      {
+       "q": "Unit Sold In at the wrong store",
+       "md": "The store removes the stock (**Hapus Stock**) from the app. The unit returns to **Available From ERP** and can be Sold In at the right store under the same dealer."
+      },
+      {
+       "q": "What data may be shared",
+       "md": "Don't spread account numbers, customer names/numbers, or passwords. Export only for work purposes."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

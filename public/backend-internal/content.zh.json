@@ -1,0 +1,1684 @@
+{
+ "meta": {
+  "title": "GODA Resource",
+  "kicker": "内部手册 · 后台系统",
+  "tagline": "GODA 后台操作指南，按账号角色定制",
+  "intro": "如何使用 **system.goda-resource.cloud/admin**：监控业绩、管理门店与库存、处理佣金、提升门店档案。",
+  "footer": "GODA · Safer Smart EV — 零售部",
+  "roles": [
+   {
+    "id": "super_admin",
+    "label": "超级管理员（Super Admin）",
+    "icon": "👑",
+    "desc": "拥有所有菜单和系统设置的完整权限。"
+   },
+   {
+    "id": "super_spectator",
+    "label": "超级观察员（Super Spectator）",
+    "icon": "👁️",
+    "desc": "查看仪表盘和报表，不修改数据。"
+   },
+   {
+    "id": "master_admin",
+    "label": "主管理员（Master Admin）",
+    "icon": "🛠️",
+    "desc": "负责日常运营：门店、库存、佣金、门店档案和用户。"
+   },
+   {
+    "id": "master_region",
+    "label": "区域经理（Master Region / RM）",
+    "icon": "🗺️",
+    "desc": "监控所辖大区的门店、库存、佣金和评级。"
+   },
+   {
+    "id": "master_area",
+    "label": "片区经理（Master Area / AM / CM）",
+    "icon": "📍",
+    "desc": "监控并辅导所辖片区的门店。"
+   }
+  ]
+ },
+ "updated_at": "2026-12-30T08:18:03.911731+00:00",
+ "sections": [
+  {
+   "slug": "tentang",
+   "title": "关于 GODA Resource",
+   "category": "简介",
+   "icon": "📘",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 10,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "**GODA Resource** 是位于 **system.goda-resource.cloud/admin** 的后台系统（管理网站），也是 GODA Mobile APP 的数据中心。门店在 App 中的所有操作，如入库（Sell In）、销售出库（Sell Out）、佣金、资料上传和评级，都在这里记录和管理。"
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "🏪",
+       "title": "门店管理（Store Management）",
+       "text": "门店、经销商和负责人（RM、AM/CM、促销员）数据。"
+      },
+      {
+       "icon": "📦",
+       "title": "库存管理（Stock Management）",
+       "text": "车辆序列号、库存交易、各门店库存汇总、车型和 ERP 导入。"
+      },
+      {
+       "icon": "📱",
+       "title": "门店 App（Store App）",
+       "text": "门店密码与设备重置、公告，以及 App 弹窗广告。"
+      },
+      {
+       "icon": "📊",
+       "title": "高管监控（Executive Monitoring）",
+       "text": "业绩、库存与扫码、佣金、评级、警报和系统健康仪表盘。"
+      },
+      {
+       "icon": "💸",
+       "title": "佣金管理（Commission Management）",
+       "text": "经销商银行账户、申请、发放和佣金报表。"
+      },
+      {
+       "icon": "🏅",
+       "title": "档案管理（Profile Management）",
+       "text": "门店资料、培训、奖励任务和评级报表。"
+      }
+     ],
+     "heading": "六大功能区"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "菜单随账号角色而定",
+     "md": "每个账号只能看到其**角色**允许的菜单和数据。请在页面顶部选择你的角色，只显示相关的指南。"
+    }
+   ]
+  },
+  {
+   "slug": "login",
+   "title": "登录、退出与修改密码",
+   "category": "简介",
+   "icon": "🔐",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 20,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "打开后台网址",
+       "text": "在浏览器中打开 **system.goda-resource.cloud/admin**（建议使用 Chrome，电脑或手机均可）。"
+      },
+      {
+       "title": "输入邮箱和密码",
+       "text": "输入已注册账号的 **Email address** 和 **Password**。仅在个人设备上勾选 **Remember me**。"
+      },
+      {
+       "title": "点击 Sign in",
+       "text": "登录成功后进入 **Dashboard**，页面会显示账号名称。"
+      },
+      {
+       "title": "退出",
+       "text": "点击右上角的名称/头像并选择 **Sign out**，在公用电脑上尤其要注意。"
+      }
+     ],
+     "heading": "登录方法"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "打开 Reset Password Saya 菜单",
+       "text": "位于侧边栏的 **System Management** 分组中。"
+      },
+      {
+       "title": "输入新密码",
+       "text": "按表单提示填写后保存。"
+      },
+      {
+       "title": "如有提示请重新登录",
+       "text": "下次登录使用新密码。"
+      }
+     ],
+     "heading": "自行修改密码"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "q": "忘记密码？",
+       "md": "在登录页点击 **Forgot password?** 并按邮件提示操作。若收不到邮件，请联系主管理员通过 **Users** 菜单重置。"
+      },
+      {
+       "q": "密码正确但无法登录",
+       "md": "账号可能已被**停用**。请主管理员在 **Users** 菜单中检查 **Aktif** 列。"
+      },
+      {
+       "q": "门店忘记 App 密码",
+       "md": "通过 **Reset Password Store**（仅限管理员）处理，而不是在后台登录页。"
+      }
+     ],
+     "heading": "登录问题"
+    }
+   ]
+  },
+  {
+   "slug": "navigasi",
+   "title": "表格、筛选与导出的使用",
+   "category": "简介",
+   "icon": "🧭",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 30,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "几乎所有菜单都是**表格**，用法相同："
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "🔎",
+       "title": "搜索",
+       "text": "表格右上角的搜索框可搜索主要列（名称、代码、序列号）。"
+      },
+      {
+       "icon": "⚙️",
+       "title": "筛选",
+       "text": "漏斗图标打开筛选（状态、门店、日期等）。已启用的筛选数量以数字显示。"
+      },
+      {
+       "icon": "↕️",
+       "title": "排序",
+       "text": "点击列标题进行升序/降序排序。"
+      },
+      {
+       "icon": "📄",
+       "title": "每页行数",
+       "text": "在表格下方设置行数（5/10/25/50），本次会话内有效。"
+      },
+      {
+       "icon": "⬇️",
+       "title": "导出",
+       "text": "**Export Data / Export Excel** 按钮会按当前筛选下载数据。"
+      },
+      {
+       "icon": "👁️",
+       "title": "行操作",
+       "text": "行末的按钮：**View**、**Edit**、**Detail**、**Approve/Reject** 等。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "小贴士",
+     "md": "导出前先设置筛选，文件更小更快。页面链接（URL）会保存筛选条件，可分享给相同角色的同事。"
+    }
+   ]
+  },
+  {
+   "slug": "role",
+   "title": "角色与可访问菜单",
+   "category": "简介",
+   "icon": "🧑‍💼",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 40,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "各角色权限汇总。**本草稿根据主管理员账号的菜单和系统中的角色名称整理，正式使用前需与开发团队确认。**"
+    },
+    {
+     "type": "table",
+     "head": [
+      "角色",
+      "主要职能",
+      "菜单分组"
+     ],
+     "rows": [
+      [
+       "👑 超级管理员",
+       "完整权限",
+       "全部菜单"
+      ],
+      [
+       "👁️ 超级观察员",
+       "只看不改",
+       "高管监控与报表"
+      ],
+      [
+       "🛠️ 主管理员",
+       "日常运营",
+       "全部菜单（车型仅可查看）"
+      ],
+      [
+       "🗺️ 区域经理（RM）",
+       "监控大区",
+       "高管监控、门店、库存、佣金（查看）、评级"
+      ],
+      [
+       "📍 片区经理（AM/CM）",
+       "辅导片区门店",
+       "高管监控、门店、库存、资料、评级"
+      ]
+     ],
+     "note": "本内部手册仅供以上五个角色使用。经销商/客户请使用单独的经销商手册。"
+    }
+   ]
+  },
+  {
+   "slug": "management-dashboard",
+   "title": "管理仪表盘（Management Dashboard）",
+   "category": "高管监控（Executive Monitoring）",
+   "icon": "📊",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 50,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "一屏监控门店业绩、库存、入库、销售出库、佣金、评级、资料和运营警报。"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "设置期间",
+       "text": "填写 **Dari Tanggal**（开始日期）和 **Sampai Tanggal**（结束日期），默认当月。"
+      },
+      {
+       "title": "选择筛选",
+       "text": "组合 **Dealer、Area、Grade、Store、RM、AM/CM**，然后点击 **Terapkan Filter**（应用）。**Reset Filter** 恢复全部数据。"
+      },
+      {
+       "title": "查看汇总卡片",
+       "text": "**Store Aktif**（活跃门店）、**Stock in Store**（含待接收）、**Sell Out**（含 Sell In）和 **Avg Grade Progress**（平均评级进度）。"
+      },
+      {
+       "title": "查看佣金概览",
+       "text": "期间内 **Komisi Valid**（有效佣金）和 **Komisi Paid**（已支付）总额。"
+      },
+      {
+       "title": "跟进运营警报",
+       "text": "**Dokumentasi Pending**（待审资料）、**Device Reset Pending**、**Komisi Pending**（待审佣金）和 **Komisi Invalid**（无效佣金）的数量。"
+      },
+      {
+       "title": "查看排名",
+       "text": "**Top Store Performance**（销售出库最多，含 **Detail** 按钮）和各片区的 **Area Performance**。"
+      }
+     ],
+     "heading": "阅读方法"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "快捷入口",
+     "md": "筛选下方的按钮可打开子仪表盘：Stock & Scan、Commission & Finance、Profile Grade & Reward、Export Reports、Alert Center 和 Production Health。**Export Excel** 按筛选下载汇总。"
+    }
+   ]
+  },
+  {
+   "slug": "stock-scan-monitoring",
+   "title": "库存与扫码监控（Stock & Scan Monitoring）",
+   "category": "高管监控（Executive Monitoring）",
+   "icon": "📡",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 60,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "按车型监控库存，按门店监控扫码活动。"
+    },
+    {
+     "type": "table",
+     "head": [
+      "部分",
+      "列",
+      "用途"
+     ],
+     "rows": [
+      [
+       "按车型",
+       "Total、Available ERP、In Stock、Waiting、Sold Out、Deleted",
+       "发现积压或缺货的车型"
+      ],
+      [
+       "按门店",
+       "Total Scan、Sell In、Sell Out、Deleted、Transfer、Receive",
+       "发现扫码活跃/不活跃的门店"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "备注",
+     "md": "仪表盘只统计**活跃门店**。Serial Unit 和库存汇总表也统计停用门店，因此数字可能略有不同。"
+    }
+   ]
+  },
+  {
+   "slug": "commission-finance",
+   "title": "佣金与财务监控（Commission & Finance Monitoring）",
+   "category": "高管监控（Executive Monitoring）",
+   "icon": "💹",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 70,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "各门店佣金汇总：已有效未申请、处理中以及已支付的金额。"
+    },
+    {
+     "type": "table",
+     "head": [
+      "列",
+      "含义"
+     ],
+     "rows": [
+      [
+       "Valid Unsubmitted（有效未申请）",
+       "门店尚未申请发放的有效佣金"
+      ],
+      [
+       "Pending（待审）",
+       "已申请，等待审核"
+      ],
+      [
+       "Approved（已批准）",
+       "已批准，等待付款"
+      ],
+      [
+       "Paid（已支付）",
+       "已发放"
+      ],
+      [
+       "Total Payable（应付总额）",
+       "尚需支付的总额"
+      ],
+      [
+       "Bank（银行）",
+       "已登记的经销商银行账户（空白 = 尚无账户）"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "注意",
+     "md": "有效佣金较多但 **Bank** 为空的门店，需提醒其在 **Dealer Bank Accounts** 登记账户。"
+    }
+   ]
+  },
+  {
+   "slug": "profile-grade-reward",
+   "title": "档案、评级与奖励监控",
+   "category": "高管监控（Executive Monitoring）",
+   "icon": "🏆",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 80,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "查看每个活跃门店的 KPI 评级和进度：总积分、业绩分，以及 **Sales、Stock、Warehouse、Training、Event** 各项指标得分。"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "排序或搜索门店",
+       "text": "使用 **Store** 列或搜索框。"
+      },
+      {
+       "title": "查看进度",
+       "text": "**Progress** 和 **Total Point** 列显示门店距下一评级还有多远。"
+      },
+      {
+       "title": "点击 Detail",
+       "text": "查看各指标的积分明细，用于辅导门店。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "使用哪个评级",
+     "md": "报表请使用本页的 **KPI 评级**。**Stores** 菜单中的 Grade 列是初始评级，未必相同。"
+    }
+   ]
+  },
+  {
+   "slug": "alert-center",
+   "title": "警报中心（Alert Center）",
+   "category": "高管监控（Executive Monitoring）",
+   "icon": "🚨",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 90,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "系统自动检测到的运营问题列表，例如无效佣金堆积或资料长期未审核。"
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "info",
+       "title": "Info（提示）",
+       "text": "信息提示，不紧急。"
+      },
+      {
+       "tone": "warn",
+       "title": "Warning（警告）",
+       "text": "需尽快检查。"
+      },
+      {
+       "tone": "danger",
+       "title": "Danger（危险）",
+       "text": "需当天跟进。"
+      },
+      {
+       "tone": "danger",
+       "title": "Critical（严重）",
+       "text": "立即处理并上报。"
+      }
+     ],
+     "heading": "严重程度"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Open（打开）",
+       "text": "点击 **Open** 查看详情和相关数据。"
+      },
+      {
+       "title": "Acknowledge（确认）",
+       "text": "标记警报已查看并正在处理，你的名字会记录在 **Ack By**。"
+      },
+      {
+       "title": "Resolve（解决）",
+       "text": "问题解决后点击 **Resolve**（记录在 **Resolved By**）。"
+      },
+      {
+       "title": "Dismiss（忽略）",
+       "text": "仅用于确实不是问题的警报。"
+      }
+     ],
+     "heading": "处理流程"
+    },
+    {
+     "type": "text",
+     "md": "可按 **Status**（Open、Acknowledged、Resolved、Dismissed）、**Severity**、**Module**（Stock & Scan、Commission & Finance、Profile Grade & Reward、Management）和 **Store** 筛选。"
+    }
+   ]
+  },
+  {
+   "slug": "production-health",
+   "title": "系统健康（Production Health）",
+   "category": "高管监控（Executive Monitoring）",
+   "icon": "🩺",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 100,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "各模块系统健康自动检查结果：**Status**、**Check**、**Message**、**Count** 和 **Checked At**。若红色状态复查后仍未消失，请连同截图报告开发团队。"
+    }
+   ]
+  },
+  {
+   "slug": "stores",
+   "title": "门店（Stores）",
+   "category": "门店管理（Store Management）",
+   "icon": "🏪",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 110,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "所有门店的主数据：代码、名称、经销商、促销员、AM/CM、位置、评级和状态。"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "点击 Tambah Store（新增门店）",
+       "text": "仅限管理员角色。"
+      },
+      {
+       "title": "门店主要信息",
+       "text": "**Kode Store**（格式如 GD12-240011）、**Nama Store**、上线日期、门店类型、**Grade Store**、业绩分和启用状态。"
+      },
+      {
+       "title": "经销商与负责人信息",
+       "text": "经销商代码/名称/邮箱/电话、附加经销商代码（可选）、**RM Name**、**AM/CM Name**、促销员姓名、PIC 姓名与电话。"
+      },
+      {
+       "title": "联系方式与地址",
+       "text": "电话、邮箱、片区、省、市、区、村、地址。"
+      },
+      {
+       "title": "门店 GPS 位置",
+       "text": "**Latitude**、**Longitude** 和 **GPS 验证半径**。用于验证销售出库：在半径外扫码会使佣金无效。"
+      },
+      {
+       "title": "门店面积",
+       "text": "宽度、长度和面积。"
+      },
+      {
+       "title": "保存",
+       "text": "点击 **Create** 或 **Save changes**。"
+      }
+     ],
+     "heading": "新增或修改门店"
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "GPS 坐标必须准确",
+     "md": "坐标错误会使该店所有销售出库都显示远离门店，佣金变为 **Tidak Valid**（无效）。请在门店门口获取坐标。"
+    },
+    {
+     "type": "text",
+     "md": "可按门店代码、门店名称、经销商代码、经销商、促销员、RM、AM/CM、城市、片区、省份、评级和状态**筛选**。**Export Data** 按筛选下载列表。"
+    }
+   ]
+  },
+  {
+   "slug": "dealers",
+   "title": "经销商（Dealers）",
+   "category": "门店管理（Store Management）",
+   "icon": "🏢",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 120,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "经销商/分销商列表及其关联门店数量。"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "New Dealer（新增经销商）",
+       "text": "填写 **Dealer Code**、**Dealer Name**、邮箱、电话、地址和 **Aktif** 状态。"
+      },
+      {
+       "title": "关联门店",
+       "text": "门店通过 **Stores** 菜单中的 Dealer Code 字段关联到经销商。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "penanggung-jawab",
+   "title": "负责人（RM、AM/CM、促销员）",
+   "category": "门店管理（Store Management）",
+   "icon": "👥",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 130,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "负责门店的人员列表，职位为 **RM**、**AM / CM** 或 **Promotor**（促销员）。"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "New Penanggung Jawab（新增负责人）",
+       "text": "填写 **Nama**（姓名）和 **Position**（职位）。"
+      },
+      {
+       "title": "Reassign Toko（重新分配门店）",
+       "text": "在人员所在行点击 **Reassign Toko**，转移或增加其负责的门店。**Toko Terhubung** 列显示数量。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "片区轮换时",
+     "md": "使用 **Reassign Toko**，让 RM/AM 仪表盘立即跟随新片区，然后停用已离岗人员。"
+    }
+   ]
+  },
+  {
+   "slug": "transaksi-stok",
+   "title": "库存交易记录",
+   "category": "库存管理（Stock Management）",
+   "icon": "🧾",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 140,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "来自 App 和系统的所有库存交易日志：日期、交易号、类型、门店、客户、PIC、数量和状态。"
+    },
+    {
+     "type": "table",
+     "head": [
+      "类型",
+      "含义"
+     ],
+     "rows": [
+      [
+       "Sell In（入库）",
+       "门店从经销商/仓库接收车辆"
+      ],
+      [
+       "Sell Out（销售出库）",
+       "车辆售予客户"
+      ],
+      [
+       "Deleted（删除）",
+       "从门店库存中删除"
+      ],
+      [
+       "Transfer Stock / Receive Transfer（调拨/接收）",
+       "门店之间调拨车辆及接收"
+      ],
+      [
+       "Adjustment（调整）",
+       "管理员修正库存"
+      ],
+      [
+       "Import ERP（ERP 导入）",
+       "通过 ERP 文件入库的车辆"
+      ]
+     ],
+     "heading": "交易类型"
+    },
+    {
+     "type": "text",
+     "md": "交易状态：**Sukses**（成功）、**Waiting**（等待）、**Gagal**（失败）、**Dibatalkan**（已取消）。点击 **View** 查看交易中的车辆。"
+    }
+   ]
+  },
+  {
+   "slug": "serial-unit",
+   "title": "车辆序列号（Serial Unit）",
+   "category": "库存管理（Stock Management）",
+   "icon": "🔢",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 150,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "每辆车的数据：序列号、发动机号、二维码、车型、门店、状态、颜色、电池编号和流转日期。"
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "info",
+       "title": "Available From ERP（ERP 可用）",
+       "text": "车辆已出仓（ERP 数据），等待目标门店扫码 **Sell In**。"
+      },
+      {
+       "tone": "ok",
+       "title": "In Stock（在库）",
+       "text": "已入库，在门店中。"
+      },
+      {
+       "tone": "warn",
+       "title": "Waiting Receive / Transfer Pending（待接收/调拨中）",
+       "text": "正在门店间调拨，等待目标门店接收。"
+      },
+      {
+       "tone": "ok",
+       "title": "Sold Out（已售）",
+       "text": "已售予客户（Sell Out）。"
+      },
+      {
+       "tone": "danger",
+       "title": "Deleted（删除）",
+       "text": "已从门店库存删除（例如门店错误）。车辆可在同一经销商下的其他门店重新入库。"
+      },
+      {
+       "tone": "info",
+       "title": "Transferred（已调拨）",
+       "text": "调拨完成。"
+      }
+     ],
+     "heading": "车辆状态"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "查找车辆",
+       "text": "在搜索框输入序列号、二维码或电池编号，或按 **Tipe Unit**、**Store**、**Status** 筛选。"
+      },
+      {
+       "title": "View（查看）",
+       "text": "查看车辆详情和流转记录。"
+      },
+      {
+       "title": "Edit（管理员）",
+       "text": "修正车辆数据：车型、门店、颜色、电池编号、状态和流转日期。仅用于数据纠错。"
+      },
+      {
+       "title": "Generate QR（生成二维码）",
+       "text": "标签损坏/丢失时重新生成车辆二维码。"
+      }
+     ],
+     "heading": "可执行的操作"
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "➕",
+       "title": "New Serial Unit（新增车辆）",
+       "text": "手动录入一辆车（车型、门店、序列号、二维码为必填）。"
+      },
+      {
+       "icon": "📥",
+       "title": "Import ERP Excel（导入 ERP 文件）",
+       "text": "上传 ERP 文件批量录入车辆。见 **ERP 导入** 部分。"
+      },
+      {
+       "icon": "🔄",
+       "title": "Recalculate Stock（重新计算库存）",
+       "text": "门店库存汇总数字不对时重新计算。"
+      },
+      {
+       "icon": "⬇️",
+       "title": "Export Data（导出数据）",
+       "text": "按筛选下载车辆列表。"
+      }
+     ],
+     "heading": "表格上方按钮（仅限管理员）"
+    }
+   ]
+  },
+  {
+   "slug": "ringkasan-stok",
+   "title": "门店库存汇总",
+   "category": "库存管理（Stock Management）",
+   "icon": "📋",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 160,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "按**门店 × 车型 × 状态**统计的数量（Qty）。适合快速查看单个门店库存。"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "按门店筛选",
+       "text": "选择要查看的门店。"
+      },
+      {
+       "title": "筛选 Status = In Stock",
+       "text": "查看门店实际在库数量。"
+      },
+      {
+       "title": "Export Data to CSV（导出 CSV）",
+       "text": "下载用于汇总。数字与 Serial Unit 不符时使用 **Recalculate Stock**。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "tipe-unit",
+   "title": "车型与各评级佣金",
+   "category": "库存管理（Stock Management）",
+   "icon": "🛵",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 170,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "车型主数据：照片、代码、型号、名称、显示顺序、启用状态和序列号总数。**Grade A–D** 列为相应评级门店每辆车的**佣金金额**。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "修改权限",
+     "md": "只有超级管理员可以新增或修改车型，其他角色仅可查看。"
+    }
+   ]
+  },
+  {
+   "slug": "import-erp",
+   "title": "ERP 导入与导入日志",
+   "category": "库存管理（Stock Management）",
+   "icon": "📥",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 180,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "准备 ERP 文件",
+       "text": "使用 ERP 导出的 Excel 格式，不要改变列的顺序。"
+      },
+      {
+       "title": "打开 Serial Unit → Import ERP Excel",
+       "text": "选择文件并开始导入。"
+      },
+      {
+       "title": "在 Log Import ERP 中查看",
+       "text": "导入在队列中运行。**Progress**、**Total Row**、**Diproses**（已处理）、**Imported**、**Skipped**、**Duplicate** 和 **Error** 列显示结果。"
+      },
+      {
+       "title": "查看 Detail Error",
+       "text": "点击 **Detail Error** 查看失败的行，在文件中修正后重新导入这些行。"
+      }
+     ],
+     "heading": "导入流程"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Duplicate 不是错误",
+     "md": "**Duplicate** 表示序列号已存在于系统中，因此不会重复录入。"
+    }
+   ]
+  },
+  {
+   "slug": "reset-password-store",
+   "title": "门店密码重置（Reset Password Store）",
+   "category": "门店 App（Store App）",
+   "icon": "🔑",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 190,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "忘记 GODA Mobile APP 密码的门店账号提交的密码重置申请。"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "打开申请列表",
+       "text": "查看待处理的申请。"
+      },
+      {
+       "title": "核实门店身份",
+       "text": "确认申请确实来自该门店（通过 RM/AM 或登记的 PIC 电话确认）。"
+      },
+      {
+       "title": "执行重置",
+       "text": "在申请行执行重置操作，并只将新密码告知门店 PIC。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "danger",
+     "title": "安全",
+     "md": "不要在 WhatsApp 群里发送密码，请直接发给门店 PIC。"
+    }
+   ]
+  },
+  {
+   "slug": "device-reset",
+   "title": "设备重置申请（Device Reset Requests）",
+   "category": "门店 App（Store App）",
+   "icon": "📲",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 200,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "每个门店账号绑定一部手机。门店换手机时需在 App 中申请设备重置，申请会显示在这里。"
+    },
+    {
+     "type": "table",
+     "head": [
+      "列",
+      "含义"
+     ],
+     "rows": [
+      [
+       "Current Device（当前设备）",
+       "当前登记的手机"
+      ],
+      [
+       "Requested Device（申请设备）",
+       "要使用的新手机"
+      ],
+      [
+       "原因",
+       "门店填写的原因"
+      ],
+      [
+       "状态",
+       "Pending Review（待审）、Approved（已批准）、Rejected（已拒绝）"
+      ]
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "筛选 Status = Pending Review",
+       "text": "查看尚未处理的申请。"
+      },
+      {
+       "title": "检查原因",
+       "text": "确认原因合理（手机损坏/丢失/更换）。如有疑问请询问 RM/AM。"
+      },
+      {
+       "title": "批准或拒绝",
+       "text": "批准后门店即可在新手机上登录。审核人姓名记录在 **Reviewed By**。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "notification-center",
+   "title": "通知中心（公告）",
+   "category": "门店 App（Store App）",
+   "icon": "📣",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 210,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "向门店 App 发送公告。"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "点击 Buat Pengumuman（新建公告）",
+       "text": ""
+      },
+      {
+       "title": "公告内容",
+       "text": "**Judul**（标题）、**Isi Pesan**（内容）和 **Kategori**（类别）。"
+      },
+      {
+       "title": "目标门店",
+       "text": "勾选 **Kirim ke semua toko aktif**（发送给所有活跃门店），或选择特定门店。"
+      },
+      {
+       "title": "发布",
+       "text": "表格记录 **Target Toko**、**Notif Dibuat**（已生成通知）数量、创建人和发布时间。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "发送前先检查",
+     "md": "公告会直接推送到门店手机且无法撤回。请重新核对内容和目标。"
+    }
+   ]
+  },
+  {
+   "slug": "app-advertisements",
+   "title": "App 广告（弹窗广告）",
+   "category": "门店 App（Store App）",
+   "icon": "🖼️",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 220,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Buat Advertising（新建广告）",
+       "text": ""
+      },
+      {
+       "title": "弹窗内容",
+       "text": "上传图片，填写 **Judul**（标题）、**Mulai Tayang**（开始）、**Selesai Tayang**（结束），并勾选 **Aktif**。"
+      },
+      {
+       "title": "按钮（可选）",
+       "text": "**Teks Tombol**（按钮文字）和 **Backlink（外部链接）**，例如表单或目录链接。"
+      },
+      {
+       "title": "目标门店",
+       "text": "全部门店或特定门店。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "图片尺寸",
+     "md": "使用在手机屏幕上清晰可读的竖版图片；促销提前结束时关闭 **Aktif**。"
+    }
+   ]
+  },
+  {
+   "slug": "alur-komisi",
+   "title": "从销售出库到发放的佣金流程",
+   "category": "佣金管理（Commission Management）",
+   "icon": "🔁",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 230,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "在 App 中销售出库",
+       "text": "门店扫码车辆并上传附件。系统根据车型和门店评级生成**佣金**。"
+      },
+      {
+       "title": "自动验证",
+       "text": "佣金变为 **Valid**（有效）或 **Tidak Valid**（无效），例如 **GPS 距离**超出门店半径。"
+      },
+      {
+       "title": "门店申请",
+       "text": "门店在 App 中申请发放 → 状态 **Sedang Diajukan**（已申请）。无效佣金可申诉（**Review Komisi Invalid**）。"
+      },
+      {
+       "title": "管理员审核",
+       "text": "在 **Commission Submissions** 中：**Approve**（Disetujui）或 **Reject**（Ditolak）。"
+      },
+      {
+       "title": "发放",
+       "text": "转账到经销商账户，然后在 **Commission Disbursements** 记录并上传凭证 → **Selesai Dicairkan**（已发放）。"
+      }
+     ]
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "ok",
+       "title": "Valid（有效）",
+       "text": "通过验证，可以申请。"
+      },
+      {
+       "tone": "danger",
+       "title": "Tidak Valid（无效）",
+       "text": "未通过验证，可申请复核。"
+      },
+      {
+       "tone": "warn",
+       "title": "Sedang Diajukan（已申请）",
+       "text": "等待审核。"
+      },
+      {
+       "tone": "ok",
+       "title": "Disetujui（已批准）",
+       "text": "等待转账。"
+      },
+      {
+       "tone": "danger",
+       "title": "Ditolak（已拒绝）",
+       "text": "不予支付；原因见详情。"
+      },
+      {
+       "tone": "ok",
+       "title": "Selesai Dicairkan（已发放）",
+       "text": "已转账。"
+      }
+     ],
+     "heading": "佣金状态"
+    }
+   ]
+  },
+  {
+   "slug": "rekening-dealer",
+   "title": "经销商银行账户（Dealer Bank Accounts）",
+   "category": "佣金管理（Commission Management）",
+   "icon": "🏦",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 240,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "New Dealer Bank Account（新增账户）",
+       "text": "选择 **Store / Dealer**、**Bank**（BCA、BRI、BNI、Mandiri 等）、**Nomor Rekening**（账号）、**Atas Nama**（户名）。"
+      },
+      {
+       "title": "Rekening Utama（主账户）",
+       "text": "将发放账户标记为 **Yes**。每个门店最好只有一个主账户。"
+      },
+      {
+       "title": "Aktif（启用）",
+       "text": "停用旧账户而不是删除，以保留发放记录。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "danger",
+     "title": "敏感数据",
+     "md": "银行账号属于个人数据，不要截图或分享到群里。"
+    }
+   ]
+  },
+  {
+   "slug": "commission-submissions",
+   "title": "佣金申请审核（Commission Submissions）",
+   "category": "佣金管理（Commission Management）",
+   "icon": "✅",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 250,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "门店提交的所有申请。**Jenis Pengajuan**（申请类型）：**Pencairan Komisi**（佣金发放）或 **Review Komisi Invalid**（无效佣金复核）。"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "筛选",
+       "text": "Status = **Sedang Diajukan**，必要时加上门店/门店代码/经销商代码和日期范围。"
+      },
+      {
+       "title": "Detail（详情）",
+       "text": "检查车辆、金额、销售出库日期、收款账户（银行和户名）以及附件。"
+      },
+      {
+       "title": "Approve（批准）",
+       "text": "数据正确且账户相符时。"
+      },
+      {
+       "title": "Reject（拒绝）",
+       "text": "不相符时。请写明原因，便于门店修正。"
+      },
+      {
+       "title": "Refresh Komisi（刷新佣金）",
+       "text": "有新数据时重新获取最新佣金计算。"
+      },
+      {
+       "title": "Export Excel（导出 Excel）",
+       "text": "用于转账处理的汇总。"
+      }
+     ],
+     "heading": "审核步骤"
+    },
+    {
+     "type": "checklist",
+     "key": "cl-komisi",
+     "items": [
+      "门店名称和门店代码相符",
+      "车辆和销售出库交易号相符",
+      "销售出库附件完整清晰",
+      "无效佣金复核：GPS/附件理由合理",
+      "主账户已启用且户名与经销商一致",
+      "金额与销售出库时的门店评级相符"
+     ],
+     "heading": "批准前检查清单"
+    }
+   ]
+  },
+  {
+   "slug": "commission-disbursements",
+   "title": "佣金发放（Commission Disbursements）",
+   "category": "佣金管理（Commission Management）",
+   "icon": "💸",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 260,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "每笔发放的记录：发放号、申请号、门店、金额、银行、户名、付款人、发放日期和转账**凭证**（Bukti）。请将转账凭证保存在这里，便于门店和审计追溯。"
+    }
+   ]
+  },
+  {
+   "slug": "commission-report",
+   "title": "佣金报表（Commission Report）",
+   "category": "佣金管理（Commission Management）",
+   "icon": "📑",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 270,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "所有车辆的佣金列表：佣金号、门店、车型、序列号、销售出库号、客户、金额、状态、**GPS 距离**、获得日期和发放日期。"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "如何看 GPS 距离",
+     "md": "GPS 距离是销售出库扫码位置与门店坐标的距离。若某店大量佣金因距离过大而无效，请先在 **Stores** 菜单检查门店坐标，而不是先怪门店。"
+    }
+   ]
+  },
+  {
+   "slug": "store-documentations",
+   "title": "门店资料审核（Store Documentations）",
+   "category": "档案管理（Profile Management）",
+   "icon": "📸",
+   "roles": [
+    "super_admin",
+    "master_admin",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 280,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "门店通过 App 上传的资料照片，用于评级积分。"
+    },
+    {
+     "type": "table",
+     "head": [
+      "类别",
+      "示例"
+     ],
+     "rows": [
+      [
+       "仓库/门店资料",
+       "陈列、仓库、门店整洁度照片"
+      ],
+      [
+       "培训证明",
+       "参加培训的照片/证书"
+      ],
+      [
+       "活动证明",
+       "线上或线下活动"
+      ]
+     ]
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "筛选 Status = Pending Review",
+       "text": "查看尚未审核的资料。"
+      },
+      {
+       "title": "Lihat Foto（查看照片）",
+       "text": "打开原尺寸照片。"
+      },
+      {
+       "title": "Approve（批准）",
+       "text": "照片清晰且类别和期间正确时。积分会自动计入门店评级。"
+      },
+      {
+       "title": "Reject（拒绝）",
+       "text": "照片模糊、类别错误、重复或不是该门店的照片时。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "对评级的影响",
+     "md": "待审资料不计积分。请定期审核，确保门店评级进度准确。"
+    }
+   ]
+  },
+  {
+   "slug": "training",
+   "title": "培训类别与资料",
+   "category": "档案管理（Profile Management）",
+   "icon": "🎓",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 290,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Training Categories（培训类别）",
+       "text": "创建类别：**Nama Kategori**（名称）、**Slug**（小写-连字符）、顺序、启用、描述。"
+      },
+      {
+       "title": "Training Materials（培训资料）",
+       "text": "新增资料：**Kategori**、**Judul Materi**（标题）、**Slug**、资料文件、发布日期和启用。"
+      },
+      {
+       "title": "监控",
+       "text": "**Views** 和 **Downloads** 列显示门店最常打开的资料。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "reward-missions",
+   "title": "奖励任务（Reward Missions）",
+   "category": "档案管理（Profile Management）",
+   "icon": "🎯",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 300,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "按 **Periode**（期间）给门店积分的任务。"
+    },
+    {
+     "type": "table",
+     "head": [
+      "字段",
+      "说明"
+     ],
+     "rows": [
+      [
+       "Code & Name（代码与名称）",
+       "唯一代码和任务名称"
+      ],
+      [
+       "Category（类别）",
+       "销售达成、门店资料证明、培训资料证明、活动资料证明"
+      ],
+      [
+       "Target value（目标值）",
+       "需达成的目标"
+      ],
+      [
+       "Point reward（奖励积分）",
+       "达成后获得的积分"
+      ],
+      [
+       "Target grade（目标评级）",
+       "针对的门店评级（可选）"
+      ],
+      [
+       "Sort order / Is active（顺序/启用）",
+       "显示顺序和状态"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "删除时请谨慎",
+     "md": "在期间中途删除任务可能改变门店积分。更安全的做法是关闭 **Is active**。"
+    }
+   ]
+  },
+  {
+   "slug": "store-grade-report",
+   "title": "门店评级报表（Store Grade Report）",
+   "category": "档案管理（Profile Management）",
+   "icon": "📈",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 310,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "各门店各 **Periode** 的评级记录：旧评级、**KPI 评级**、Sales、Stock、Warehouse、Training、Event（旧/线上/线下）得分、KPI 总分、业绩分、最终得分。"
+    },
+    {
+     "type": "text",
+     "md": "按 **Periode**、**Grade Lama**（旧评级）和 **Grade KPI** 筛选，查看评级上升或下降的门店。"
+    }
+   ]
+  },
+  {
+   "slug": "users",
+   "title": "用户（账号管理）",
+   "category": "系统管理（System Management）",
+   "icon": "👤",
+   "roles": [
+    "super_admin",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 320,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "New User（新增用户）",
+       "text": "填写 **Nama**（姓名）、**Email**、**Role**（角色）和 **Password**（密码）。"
+      },
+      {
+       "title": "门店",
+       "text": "仅用于 **Single Store**（门店）账号。"
+      },
+      {
+       "title": "Aktif（启用）",
+       "text": "关闭即可禁用账号，且不删除其记录。"
+      },
+      {
+       "title": "重置用户密码",
+       "text": "编辑用户并填写新 Password。不想修改则留空。"
+      },
+      {
+       "title": "Export Data Users（导出用户）",
+       "text": "按 Role/Status 筛选下载账号列表。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "尽量给最小权限的角色",
+     "md": "只给满足工作所需的最小权限角色。员工离职当天即停用其账号。"
+    }
+   ]
+  },
+  {
+   "slug": "faq",
+   "title": "常见问题",
+   "category": "帮助",
+   "icon": "❓",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region",
+    "master_area"
+   ],
+   "published": true,
+   "sort_order": 330,
+   "blocks": [
+    {
+     "type": "faq",
+     "items": [
+      {
+       "q": "为什么仪表盘数字与表格不同？",
+       "md": "仪表盘只统计**活跃门店**并按筛选期间计算。Serial Unit/库存汇总表统计所有门店，包括已停用门店。"
+      },
+      {
+       "q": "我看不到指南中提到的菜单",
+       "md": "菜单随账号角色而定。请确认在页面顶部选择了正确的角色，或请主管理员检查你的账号角色。"
+      },
+      {
+       "q": "门店有大量 Tidak Valid（无效）佣金",
+       "md": "查看 Commission Report 中的 **GPS 距离**以及 Stores 菜单中的门店坐标。若门店坐标错误，修正后门店即可申请 **Review Komisi Invalid**。"
+      },
+      {
+       "q": "门店库存与实物不符",
+       "md": "按门店查看 Serial Unit（状态 In Stock）。若汇总与 Serial Unit 不同，管理员可执行 **Recalculate Stock**。"
+      },
+      {
+       "q": "入库时门店选错",
+       "md": "门店在 App 中删除库存（**Hapus Stock**）。车辆恢复为 **Available From ERP**，可在同一经销商下的正确门店入库。"
+      },
+      {
+       "q": "哪些数据可以分享",
+       "md": "不要传播银行账号、客户姓名/电话或密码。导出仅限工作用途。"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

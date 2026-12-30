@@ -18,6 +18,8 @@ ROLES = [
   {"id": "support", "label": "Support", "icon": "🤝", "desc": "Membantu toko: dokumentasi, materi, reset perangkat, dan pengumuman."},
   {"id": "store", "label": "Single Store", "icon": "🏪", "desc": "Akun toko. Pekerjaan harian dilakukan di GODA Mobile APP."},
 ]
+KEEP = ["super_admin", "super_spectator", "master_admin", "master_distributor", "master_region", "master_area"]  # hanya role ini yang boleh membuka guidebook (Hazzen, 30 Des 2026)
+ROLES = sorted([r for r in ROLES if r["id"] in KEEP], key=lambda r: KEEP.index(r["id"]))
 ALL = [r["id"] for r in ROLES]
 ADM = ["super_admin", "master_admin"]
 MON = ADM + ["super_spectator", "management", "master_region", "master_area"]
@@ -73,18 +75,12 @@ sec("role", "Role & Menu yang Bisa Diakses", "Pengenalan", "🧑‍💼", ["*"],
   T("Ringkasan hak akses per role. **Draf ini disusun dari menu akun Master Admin dan nama role di sistem, jadi perlu dikonfirmasi** dengan tim developer sebelum dipakai resmi."),
   TB(["Role", "Fungsi utama", "Grup menu"],
      [["👑 Super Admin", "Akses penuh", "Semua menu"],
+      ["👁️ Super Spectator", "Pantau tanpa mengubah", "Executive Monitoring dan laporan"],
       ["🛠️ Master Admin", "Operasional harian", "Semua menu (Tipe Unit hanya lihat)"],
-      ["👁️ Super Spectator", "Pantau tanpa mengubah", "Executive Monitoring, laporan"],
-      ["📊 Management", "Pantau performa", "Executive Monitoring"],
-      ["🗺️ Master Region (RM)", "Pantau region", "Executive Monitoring, Stores, Stok, Komisi (lihat), Grade"],
-      ["📍 Master Area (AM/CM)", "Bina store di area", "Executive Monitoring, Stores, Stok, Dokumentasi, Grade"],
       ["🏢 Distributor / Pelanggan", "Dealer", "Store, stok, dan komisi miliknya"],
-      ["📦 Stock Admin", "Data stok", "Stock Management, Stock & Scan Monitoring"],
-      ["💰 Finance", "Komisi", "Commission Management, Commission & Finance"],
-      ["🏅 Profile Admin", "Profil & grade toko", "Profile Management, Profile Grade & Reward"],
-      ["🤝 Support", "Bantu toko", "Store App, Dokumentasi, Training"],
-      ["🏪 Single Store", "Akun toko", "GODA Mobile APP"]],
-     note="Role Management, Finance, Profile Admin, dan Admin per Desember 2026 belum punya akun aktif."),
+      ["🗺️ Master Region (RM)", "Pantau region", "Executive Monitoring, Stores, Stok, Komisi (lihat), Grade"],
+      ["📍 Master Area (AM/CM)", "Bina store di area", "Executive Monitoring, Stores, Stok, Dokumentasi, Grade"]],
+     note="Guidebook ini hanya untuk enam role di atas."),
 )
 
 # ================= EXECUTIVE MONITORING =================
@@ -191,7 +187,7 @@ sec("serial-unit", "Serial Unit", SK, "🔢", ADM + FIELD + ["master_distributor
   F([("➕", "New Serial Unit", "Input satu unit manual (Tipe Unit, Store, Serial Number, QR Code wajib)."),
      ("📥", "Import ERP Excel", "Upload file ERP untuk memasukkan banyak unit sekaligus. Lihat bagian **Import ERP**."),
      ("🔄", "Recalculate Stock", "Menghitung ulang ringkasan stok bila angka di Ringkasan Stok Store terlihat tidak sesuai."),
-     ("⬇️", "Export Data", "Unduh daftar unit sesuai filter.")], "Tombol di atas tabel (admin & Stock Admin)"),
+     ("⬇️", "Export Data", "Unduh daftar unit sesuai filter.")], "Tombol di atas tabel (khusus admin)"),
 )
 sec("ringkasan-stok", "Ringkasan Stok Store", SK, "📋", ADM + FIELD + ["master_distributor", "stock", "super_spectator"],
   T("Jumlah (Qty) unit per **store × tipe unit × status**. Cocok untuk mengecek stok satu toko dengan cepat."),
@@ -250,7 +246,7 @@ sec("alur-komisi", "Alur Komisi dari Sell Out sampai Cair", CM, "🔁", ADM + ["
   ST([("Sell Out di aplikasi", "Toko scan unit dan upload lampiran. Sistem membuat **komisi** sesuai tipe unit dan grade store."),
       ("Validasi otomatis", "Komisi jadi **Valid** atau **Tidak Valid** (misalnya karena **Jarak GPS** di luar radius store)."),
       ("Toko mengajukan", "Toko mengajukan pencairan dari aplikasi → status **Sedang Diajukan**. Komisi tidak valid bisa diajukan banding (**Review Komisi Invalid**)."),
-      ("Review admin/finance", "Di **Commission Submissions**: **Approve** (Disetujui) atau **Reject** (Ditolak)."),
+      ("Review admin", "Di **Commission Submissions**: **Approve** (Disetujui) atau **Reject** (Ditolak)."),
       ("Pencairan", "Transfer ke rekening dealer lalu catat di **Commission Disbursements** dengan bukti → **Selesai Dicairkan**.")]),
   STS([("ok", "Valid", "Lolos validasi, bisa diajukan."), ("danger", "Tidak Valid", "Gagal validasi; bisa diajukan review."),
        ("warn", "Sedang Diajukan", "Menunggu review."), ("ok", "Disetujui", "Menunggu transfer."),
@@ -332,7 +328,9 @@ sec("faq", "Pertanyaan Umum", "Bantuan", "❓", ["*"],
 )
 
 for s in S:
-    if s["roles"] == ["*"]: s["roles"] = ALL
+    s["roles"] = ALL if s["roles"] == ["*"] else [r for r in ALL if r in s["roles"]]
+S = [s for s in S if s["roles"]]
+for i, s in enumerate(S): s["sort_order"] = i * 10 + 10
 meta = {"title": "GODA Resource", "kicker": "Guidebook · Backend System", "tagline": "Panduan pengoperasian backend GODA, disesuaikan dengan role akunmu",
         "intro": f"Cara memakai **{URL}**: memantau performa, mengelola store dan stok, memproses komisi, dan membina profil toko.",
         "footer": "GODA · Safer Smart EV — Retail Department", "roles": ROLES}

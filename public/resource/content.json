@@ -13,22 +13,22 @@
     "desc": "Akses penuh ke semua menu dan pengaturan sistem."
    },
    {
-    "id": "master_admin",
-    "label": "Master Admin",
-    "icon": "🛠️",
-    "desc": "Mengelola operasional harian: store, stok, komisi, profil toko, dan user."
-   },
-   {
     "id": "super_spectator",
     "label": "Super Spectator",
     "icon": "👁️",
     "desc": "Memantau dashboard dan laporan tanpa mengubah data."
    },
    {
-    "id": "management",
-    "label": "Management",
-    "icon": "📊",
-    "desc": "Memantau performa bisnis lewat Executive Monitoring."
+    "id": "master_admin",
+    "label": "Master Admin",
+    "icon": "🛠️",
+    "desc": "Mengelola operasional harian: store, stok, komisi, profil toko, dan user."
+   },
+   {
+    "id": "master_distributor",
+    "label": "Distributor / Pelanggan",
+    "icon": "🏢",
+    "desc": "Dealer: memantau store, stok, dan komisi miliknya."
    },
    {
     "id": "master_region",
@@ -41,46 +41,10 @@
     "label": "Master Area (AM / CM)",
     "icon": "📍",
     "desc": "Memantau dan membina store di area yang dipegang."
-   },
-   {
-    "id": "master_distributor",
-    "label": "Distributor / Pelanggan",
-    "icon": "🏢",
-    "desc": "Dealer: memantau store, stok, dan komisi miliknya."
-   },
-   {
-    "id": "stock",
-    "label": "Stock Admin",
-    "icon": "📦",
-    "desc": "Mengelola data serial unit, import ERP, dan stok store."
-   },
-   {
-    "id": "finance",
-    "label": "Finance",
-    "icon": "💰",
-    "desc": "Memproses pengajuan dan pencairan komisi."
-   },
-   {
-    "id": "profile",
-    "label": "Profile Admin",
-    "icon": "🏅",
-    "desc": "Mengelola dokumentasi toko, training, misi reward, dan grade."
-   },
-   {
-    "id": "support",
-    "label": "Support",
-    "icon": "🤝",
-    "desc": "Membantu toko: dokumentasi, materi, reset perangkat, dan pengumuman."
-   },
-   {
-    "id": "store",
-    "label": "Single Store",
-    "icon": "🏪",
-    "desc": "Akun toko. Pekerjaan harian dilakukan di GODA Mobile APP."
    }
   ]
  },
- "updated_at": "2026-12-30T02:29:44.157820+00:00",
+ "updated_at": "2026-12-30T02:54:49.025425+00:00",
  "sections": [
   {
    "slug": "tentang",
@@ -89,17 +53,11 @@
    "icon": "📘",
    "roles": [
     "super_admin",
-    "master_admin",
     "super_spectator",
-    "management",
-    "master_region",
-    "master_area",
+    "master_admin",
     "master_distributor",
-    "stock",
-    "finance",
-    "profile",
-    "support",
-    "store"
+    "master_region",
+    "master_area"
    ],
    "published": true,
    "sort_order": 10,
@@ -159,17 +117,11 @@
    "icon": "🔐",
    "roles": [
     "super_admin",
-    "master_admin",
     "super_spectator",
-    "management",
-    "master_region",
-    "master_area",
+    "master_admin",
     "master_distributor",
-    "stock",
-    "finance",
-    "profile",
-    "support",
-    "store"
+    "master_region",
+    "master_area"
    ],
    "published": true,
    "sort_order": 20,
@@ -241,17 +193,11 @@
    "icon": "🧭",
    "roles": [
     "super_admin",
-    "master_admin",
     "super_spectator",
-    "management",
-    "master_region",
-    "master_area",
+    "master_admin",
     "master_distributor",
-    "stock",
-    "finance",
-    "profile",
-    "support",
-    "store"
+    "master_region",
+    "master_area"
    ],
    "published": true,
    "sort_order": 30,
@@ -310,17 +256,11 @@
    "icon": "🧑‍💼",
    "roles": [
     "super_admin",
-    "master_admin",
     "super_spectator",
-    "management",
-    "master_region",
-    "master_area",
+    "master_admin",
     "master_distributor",
-    "stock",
-    "finance",
-    "profile",
-    "support",
-    "store"
+    "master_region",
+    "master_area"
    ],
    "published": true,
    "sort_order": 40,
@@ -343,19 +283,19 @@
        "Semua menu"
       ],
       [
+       "👁️ Super Spectator",
+       "Pantau tanpa mengubah",
+       "Executive Monitoring dan laporan"
+      ],
+      [
        "🛠️ Master Admin",
        "Operasional harian",
        "Semua menu (Tipe Unit hanya lihat)"
       ],
       [
-       "👁️ Super Spectator",
-       "Pantau tanpa mengubah",
-       "Executive Monitoring, laporan"
-      ],
-      [
-       "📊 Management",
-       "Pantau performa",
-       "Executive Monitoring"
+       "🏢 Distributor / Pelanggan",
+       "Dealer",
+       "Store, stok, dan komisi miliknya"
       ],
       [
        "🗺️ Master Region (RM)",
@@ -366,39 +306,9 @@
        "📍 Master Area (AM/CM)",
        "Bina store di area",
        "Executive Monitoring, Stores, Stok, Dokumentasi, Grade"
-      ],
-      [
-       "🏢 Distributor / Pelanggan",
-       "Dealer",
-       "Store, stok, dan komisi miliknya"
-      ],
-      [
-       "📦 Stock Admin",
-       "Data stok",
-       "Stock Management, Stock & Scan Monitoring"
-      ],
-      [
-       "💰 Finance",
-       "Komisi",
-       "Commission Management, Commission & Finance"
-      ],
-      [
-       "🏅 Profile Admin",
-       "Profil & grade toko",
-       "Profile Management, Profile Grade & Reward"
-      ],
-      [
-       "🤝 Support",
-       "Bantu toko",
-       "Store App, Dokumentasi, Training"
-      ],
-      [
-       "🏪 Single Store",
-       "Akun toko",
-       "GODA Mobile APP"
       ]
      ],
-     "note": "Role Management, Finance, Profile Admin, dan Admin per Desember 2026 belum punya akun aktif."
+     "note": "Guidebook ini hanya untuk enam role di atas."
     }
    ]
   },
@@ -409,13 +319,10 @@
    "icon": "📊",
    "roles": [
     "super_admin",
-    "master_admin",
     "super_spectator",
-    "management",
+    "master_admin",
     "master_region",
-    "master_area",
-    "finance",
-    "profile"
+    "master_area"
    ],
    "published": true,
    "sort_order": 50,
@@ -469,12 +376,10 @@
    "icon": "📡",
    "roles": [
     "super_admin",
-    "master_admin",
     "super_spectator",
-    "management",
+    "master_admin",
     "master_region",
-    "master_area",
-    "stock"
+    "master_area"
    ],
    "published": true,
    "sort_order": 60,
@@ -518,12 +423,10 @@
    "icon": "💹",
    "roles": [
     "super_admin",
-    "master_admin",
     "super_spectator",
-    "management",
+    "master_admin",
     "master_region",
-    "master_area",
-    "finance"
+    "master_area"
    ],
    "published": true,
    "sort_order": 70,
@@ -580,12 +483,10 @@
    "icon": "🏆",
    "roles": [
     "super_admin",
-    "master_admin",
     "super_spectator",
-    "management",
+    "master_admin",
     "master_region",
-    "master_area",
-    "profile"
+    "master_area"
    ],
    "published": true,
    "sort_order": 80,
@@ -626,9 +527,8 @@
    "icon": "🚨",
    "roles": [
     "super_admin",
-    "master_admin",
     "super_spectator",
-    "management",
+    "master_admin",
     "master_region",
     "master_area"
    ],
@@ -700,9 +600,8 @@
    "icon": "🩺",
    "roles": [
     "super_admin",
-    "master_admin",
     "super_spectator",
-    "management"
+    "master_admin"
    ],
    "published": true,
    "sort_order": 100,
@@ -720,12 +619,11 @@
    "icon": "🏪",
    "roles": [
     "super_admin",
-    "master_admin",
-    "master_region",
-    "master_area",
-    "master_distributor",
     "super_spectator",
-    "support"
+    "master_admin",
+    "master_distributor",
+    "master_region",
+    "master_area"
    ],
    "published": true,
    "sort_order": 110,
@@ -787,8 +685,8 @@
    "icon": "🏢",
    "roles": [
     "super_admin",
-    "master_admin",
-    "super_spectator"
+    "super_spectator",
+    "master_admin"
    ],
    "published": true,
    "sort_order": 120,
@@ -856,13 +754,11 @@
    "icon": "🧾",
    "roles": [
     "super_admin",
-    "master_admin",
-    "master_region",
-    "master_area",
-    "master_distributor",
-    "stock",
     "super_spectator",
-    "support"
+    "master_admin",
+    "master_distributor",
+    "master_region",
+    "master_area"
    ],
    "published": true,
    "sort_order": 140,
@@ -918,13 +814,11 @@
    "icon": "🔢",
    "roles": [
     "super_admin",
-    "master_admin",
-    "master_region",
-    "master_area",
-    "master_distributor",
-    "stock",
     "super_spectator",
-    "support"
+    "master_admin",
+    "master_distributor",
+    "master_region",
+    "master_area"
    ],
    "published": true,
    "sort_order": 150,
@@ -1015,7 +909,7 @@
        "text": "Unduh daftar unit sesuai filter."
       }
      ],
-     "heading": "Tombol di atas tabel (admin & Stock Admin)"
+     "heading": "Tombol di atas tabel (khusus admin)"
     }
    ]
   },
@@ -1026,12 +920,11 @@
    "icon": "📋",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin",
-    "master_region",
-    "master_area",
     "master_distributor",
-    "stock",
-    "super_spectator"
+    "master_region",
+    "master_area"
    ],
    "published": true,
    "sort_order": 160,
@@ -1066,10 +959,8 @@
    "icon": "🛵",
    "roles": [
     "super_admin",
-    "master_admin",
-    "stock",
     "super_spectator",
-    "finance"
+    "master_admin"
    ],
    "published": true,
    "sort_order": 170,
@@ -1093,8 +984,7 @@
    "icon": "📥",
    "roles": [
     "super_admin",
-    "master_admin",
-    "stock"
+    "master_admin"
    ],
    "published": true,
    "sort_order": 180,
@@ -1136,8 +1026,7 @@
    "icon": "🔑",
    "roles": [
     "super_admin",
-    "master_admin",
-    "support"
+    "master_admin"
    ],
    "published": true,
    "sort_order": 190,
@@ -1178,8 +1067,7 @@
    "icon": "📲",
    "roles": [
     "super_admin",
-    "master_admin",
-    "support"
+    "master_admin"
    ],
    "published": true,
    "sort_order": 200,
@@ -1239,8 +1127,7 @@
    "icon": "📣",
    "roles": [
     "super_admin",
-    "master_admin",
-    "support"
+    "master_admin"
    ],
    "published": true,
    "sort_order": 210,
@@ -1285,8 +1172,7 @@
    "icon": "🖼️",
    "roles": [
     "super_admin",
-    "master_admin",
-    "support"
+    "master_admin"
    ],
    "published": true,
    "sort_order": 220,
@@ -1327,13 +1213,11 @@
    "icon": "🔁",
    "roles": [
     "super_admin",
-    "master_admin",
-    "finance",
     "super_spectator",
-    "management",
+    "master_admin",
+    "master_distributor",
     "master_region",
-    "master_area",
-    "master_distributor"
+    "master_area"
    ],
    "published": true,
    "sort_order": 230,
@@ -1354,7 +1238,7 @@
        "text": "Toko mengajukan pencairan dari aplikasi → status **Sedang Diajukan**. Komisi tidak valid bisa diajukan banding (**Review Komisi Invalid**)."
       },
       {
-       "title": "Review admin/finance",
+       "title": "Review admin",
        "text": "Di **Commission Submissions**: **Approve** (Disetujui) atau **Reject** (Ditolak)."
       },
       {
@@ -1409,7 +1293,6 @@
    "roles": [
     "super_admin",
     "master_admin",
-    "finance",
     "master_distributor"
    ],
    "published": true,
@@ -1447,8 +1330,7 @@
    "icon": "✅",
    "roles": [
     "super_admin",
-    "master_admin",
-    "finance"
+    "master_admin"
    ],
    "published": true,
    "sort_order": 250,
@@ -1509,10 +1391,8 @@
    "icon": "💸",
    "roles": [
     "super_admin",
-    "master_admin",
-    "finance",
     "super_spectator",
-    "management"
+    "master_admin"
    ],
    "published": true,
    "sort_order": 260,
@@ -1530,13 +1410,11 @@
    "icon": "📑",
    "roles": [
     "super_admin",
-    "master_admin",
-    "finance",
     "super_spectator",
-    "management",
+    "master_admin",
+    "master_distributor",
     "master_region",
-    "master_area",
-    "master_distributor"
+    "master_area"
    ],
    "published": true,
    "sort_order": 270,
@@ -1561,8 +1439,6 @@
    "roles": [
     "super_admin",
     "master_admin",
-    "profile",
-    "support",
     "master_area"
    ],
    "published": true,
@@ -1629,9 +1505,7 @@
    "icon": "🎓",
    "roles": [
     "super_admin",
-    "master_admin",
-    "profile",
-    "support"
+    "master_admin"
    ],
    "published": true,
    "sort_order": 290,
@@ -1662,8 +1536,7 @@
    "icon": "🎯",
    "roles": [
     "super_admin",
-    "master_admin",
-    "profile"
+    "master_admin"
    ],
    "published": true,
    "sort_order": 300,
@@ -1720,13 +1593,11 @@
    "icon": "📈",
    "roles": [
     "super_admin",
-    "master_admin",
     "super_spectator",
-    "management",
+    "master_admin",
+    "master_distributor",
     "master_region",
-    "master_area",
-    "profile",
-    "master_distributor"
+    "master_area"
    ],
    "published": true,
    "sort_order": 310,
@@ -1787,49 +1658,20 @@
    ]
   },
   {
-   "slug": "akun-toko",
-   "title": "Untuk Akun Toko (Single Store)",
-   "category": "System Management",
-   "icon": "🏪",
-   "roles": [
-    "store"
-   ],
-   "published": true,
-   "sort_order": 330,
-   "blocks": [
-    {
-     "type": "text",
-     "md": "Akun toko bekerja di **GODA Mobile APP**, bukan di backend. Panduan lengkap Sell In, Sell Out, komisi, dan banding ada di guidebook aplikasi."
-    },
-    {
-     "type": "callout",
-     "tone": "info",
-     "title": "Guidebook GODA Mobile Apps",
-     "md": "Buka **[goda-retail.github.io/guidebook/retail-app](https://goda-retail.github.io/guidebook/retail-app/)**."
-    }
-   ]
-  },
-  {
    "slug": "faq",
    "title": "Pertanyaan Umum",
    "category": "Bantuan",
    "icon": "❓",
    "roles": [
     "super_admin",
-    "master_admin",
     "super_spectator",
-    "management",
-    "master_region",
-    "master_area",
+    "master_admin",
     "master_distributor",
-    "stock",
-    "finance",
-    "profile",
-    "support",
-    "store"
+    "master_region",
+    "master_area"
    ],
    "published": true,
-   "sort_order": 340,
+   "sort_order": 330,
    "blocks": [
     {
      "type": "faq",

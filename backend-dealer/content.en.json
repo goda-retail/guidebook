@@ -1,0 +1,592 @@
+{
+ "meta": {
+  "title": "GODA Distributor",
+  "kicker": "Guidebook · Distributor / Customer",
+  "tagline": "Guide to monitoring stores, stock, and commissions in GODA Resource",
+  "intro": "How dealers use **system.goda-resource.cloud/admin**: check stores, stock, sales, commissions, and grades.",
+  "footer": "GODA · Safer Smart EV — Retail Department",
+  "roles": [
+   {
+    "id": "master_distributor",
+    "label": "Distributor / Customer",
+    "icon": "🏢",
+    "desc": "Dealer: monitors its own stores, stock, and commissions."
+   }
+  ],
+  "single": true
+ },
+ "updated_at": "2026-12-30T08:36:55.981199+00:00",
+ "sections": [
+  {
+   "slug": "tentang",
+   "title": "Welcome, GODA Distributor",
+   "category": "Introduction",
+   "icon": "🤝",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 10,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "This guidebook is for **GODA Distributors / Customers**. Through **system.goda-resource.cloud/admin** you can monitor your stores: store data, unit stock, sales, and commissions, without having to ask the GODA team one by one."
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "🏪",
+       "title": "Your stores",
+       "text": "Data and status of every store under your dealership."
+      },
+      {
+       "icon": "📦",
+       "title": "Stock & sales",
+       "text": "Stock position per store and per type, plus Sell In / Sell Out history."
+      },
+      {
+       "icon": "💸",
+       "title": "Commission",
+       "text": "A summary of your stores' commission status on the Commission & Finance dashboard."
+      },
+      {
+       "icon": "🏅",
+       "title": "Store grade",
+       "text": "The store grade that determines the commission per unit."
+      }
+     ],
+     "heading": "What you can monitor"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Data shown",
+     "md": "You only see stores under your dealer code. If a store is missing or shouldn't be yours, contact your area's AM/CM or RM."
+    }
+   ]
+  },
+  {
+   "slug": "login",
+   "title": "Sign In & Change Password",
+   "category": "Introduction",
+   "icon": "🔐",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 20,
+   "blocks": [
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Open the backend address",
+       "text": "Open **system.goda-resource.cloud/admin** in Chrome (laptop or phone)."
+      },
+      {
+       "title": "Enter email and password",
+       "text": "Use the dealer email given by the GODA team, e.g. in the dealer-code format."
+      },
+      {
+       "title": "Click Sign in",
+       "text": "You land on the Dashboard."
+      },
+      {
+       "title": "Sign out when done",
+       "text": "Click the account name at the top right, then **Sign out**, especially on a shared computer."
+      }
+     ],
+     "heading": "How to sign in"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Open Reset Password Saya",
+       "text": "In the **System Management** menu."
+      },
+      {
+       "title": "Enter a new password",
+       "text": "Use a password you don't use elsewhere, then save."
+      }
+     ],
+     "heading": "Change password"
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Protect your account",
+     "md": "The dealer account shows store and commission data. Don't share your password with anyone, including store staff."
+    }
+   ]
+  },
+  {
+   "slug": "navigasi",
+   "title": "Using Tables, Filters & Export",
+   "category": "Introduction",
+   "icon": "🧭",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 30,
+   "blocks": [
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "🔎",
+       "title": "Search",
+       "text": "Search box above the table: type a store name, store code, or serial number."
+      },
+      {
+       "icon": "⚙️",
+       "title": "Filter",
+       "text": "Funnel icon to filter by store, status, unit type, or date."
+      },
+      {
+       "icon": "↕️",
+       "title": "Sort",
+       "text": "Click a column header."
+      },
+      {
+       "icon": "📄",
+       "title": "Per page",
+       "text": "Set the number of rows (5–50) below the table."
+      },
+      {
+       "icon": "⬇️",
+       "title": "Export",
+       "text": "Download data matching the filters (if the button is available on your account)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "toko",
+   "title": "Your Store Data",
+   "category": "Stores",
+   "icon": "🏪",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 40,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "The **Stores** menu shows the stores under your dealership: store code, name, promoter, AM/CM, city, area, grade, and active status."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Check store data",
+       "text": "Make sure the name, address, and PIC number are correct."
+      },
+      {
+       "title": "Check status",
+       "text": "**Inactive** stores can't transact in the app."
+      },
+      {
+       "title": "Request changes",
+       "text": "Changes to store data (address, GPS point, PIC) are requested via the AM/CM or RM. Dealers don't edit the data themselves."
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "The store GPS point matters",
+     "md": "Sell Out is validated against the store location. If the store's GPS point is wrong, commissions can become **Tidak Valid** (invalid). Report it to the AM/CM if a store often gets invalid commissions because of distance."
+    }
+   ]
+  },
+  {
+   "slug": "stok",
+   "title": "Store Stock",
+   "category": "Stock & Sales",
+   "icon": "📦",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 50,
+   "blocks": [
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "info",
+       "title": "Available From ERP",
+       "text": "The unit has been shipped from the warehouse and is waiting for the store to scan Sell In."
+      },
+      {
+       "tone": "ok",
+       "title": "In Stock",
+       "text": "The unit has been received and is in the store."
+      },
+      {
+       "tone": "warn",
+       "title": "Waiting Receive / Transfer Pending",
+       "text": "Being moved between stores."
+      },
+      {
+       "tone": "ok",
+       "title": "Sold Out",
+       "text": "Sold to a customer."
+      },
+      {
+       "tone": "danger",
+       "title": "Deleted",
+       "text": "Removed from store stock (e.g. wrong store); can be Sold In at another store under the same dealer."
+      }
+     ],
+     "heading": "What the unit statuses mean"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Store Stock Summary",
+       "text": "See the number of units per store × type × status. Filter **Status = In Stock** for the stock actually present."
+      },
+      {
+       "title": "Serial Unit",
+       "text": "Find a single unit by serial number, QR, or battery number to see where it is."
+      },
+      {
+       "title": "Match with physical stock",
+       "text": "Do regular stock checks. If they differ, ask the store to make sure every unit has been Sold In."
+      }
+     ],
+     "heading": "How to check"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Unit shipped but not yet in store stock",
+     "md": "If the status is still **Available From ERP**, the store hasn't scanned Sell In yet. Remind the store to scan when the unit arrives."
+    }
+   ]
+  },
+  {
+   "slug": "transaksi",
+   "title": "Sell In & Sell Out History",
+   "category": "Stock & Sales",
+   "icon": "🧾",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 60,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Type",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Sell In",
+       "The store receives units"
+      ],
+      [
+       "Sell Out",
+       "Unit sold to a customer"
+      ],
+      [
+       "Deleted",
+       "Stock removed from the store"
+      ],
+      [
+       "Transfer / Receive",
+       "Units moved between stores and received"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "md": "Transaction status: **Sukses** (success), **Waiting**, **Gagal** (failed), **Dibatalkan** (cancelled). Click **View** to see the units in the transaction."
+    }
+   ]
+  },
+  {
+   "slug": "komisi",
+   "title": "Monitoring Commissions (Commission & Finance)",
+   "category": "Monitoring",
+   "icon": "💸",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 70,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "The **Commission & Finance** dashboard (Executive Monitoring menu) shows commissions for stores under your dealership: the count and amount of Valid, Invalid, Submitted, Approved and paid commissions."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "The store does Sell Out in the app",
+       "text": "The system creates a commission based on the unit type and **store grade**."
+      },
+      {
+       "title": "Automatic validation",
+       "text": "The commission becomes **Valid** or **Tidak Valid** (invalid), e.g. the scan location is too far from the store or attachments are missing."
+      },
+      {
+       "title": "The store requests payout",
+       "text": "From the app. Invalid commissions can be submitted for **Review Komisi Invalid**."
+      },
+      {
+       "title": "Review and transfer by the GODA team",
+       "text": "Submissions are approved or rejected, then approved commissions are transferred."
+      }
+     ],
+     "heading": "Commission flow"
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "ok",
+       "title": "Valid",
+       "text": "Ready to submit."
+      },
+      {
+       "tone": "danger",
+       "title": "Tidak Valid (invalid)",
+       "text": "Failed validation; a review can be requested."
+      },
+      {
+       "tone": "warn",
+       "title": "Sedang Diajukan (submitted)",
+       "text": "Awaiting review."
+      },
+      {
+       "tone": "ok",
+       "title": "Disetujui (approved)",
+       "text": "Awaiting transfer."
+      },
+      {
+       "tone": "danger",
+       "title": "Ditolak (rejected)",
+       "text": "Not paid; check the reason."
+      },
+      {
+       "tone": "ok",
+       "title": "Selesai Dicairkan (paid out)",
+       "text": "Already transferred."
+      }
+     ],
+     "heading": "Commission status"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Bank accounts and submissions",
+     "md": "The Commission Submissions, Disbursements, Commission Report and Dealer Bank Accounts menus are managed by the GODA team. For payout questions or a bank account change, contact your AM/CM or RM."
+    }
+   ]
+  },
+  {
+   "slug": "dashboard",
+   "title": "Management Dashboard",
+   "category": "Monitoring",
+   "icon": "📊",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 80,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "A one-screen summary of the performance of all stores under your dealership."
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Set the period",
+       "text": "Fill in **Dari Tanggal** (from) and **Sampai Tanggal** (to). Default: the current month."
+      },
+      {
+       "title": "Choose filters",
+       "text": "Filter by **Area, Grade, Store, RM, AM/CM**, then click **Terapkan Filter**."
+      },
+      {
+       "title": "Read the summary cards",
+       "text": "**Store Aktif**, **Stock in Store**, **Sell Out** and **Avg Grade Progress**."
+      },
+      {
+       "title": "See the rankings",
+       "text": "**Top Store Performance** shows the stores with the most Sell Out."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "The **Stock & Scan Monitoring** sub-dashboard shows stock per unit type and scan activity per store (Sell In, Sell Out, Deleted, Transfer, Receive). Remind stores that rarely scan."
+    }
+   ]
+  },
+  {
+   "slug": "export",
+   "title": "Export Reports",
+   "category": "Monitoring",
+   "icon": "⬇️",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 90,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "The **Export Reports** button downloads monitoring reports for your stores (performance, stock & scans, commissions, grades) as Excel, based on the active period and filters."
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Protect the data",
+     "md": "Exported files are for work only; don't pass them to others."
+    }
+   ]
+  },
+  {
+   "slug": "alert",
+   "title": "Alert Center & Production Health",
+   "category": "Monitoring",
+   "icon": "🚨",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 100,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "**Alert Center** shows automatically detected operational issues at your stores, such as piling-up invalid commissions or documentation left unreviewed."
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "info",
+       "title": "Info",
+       "text": "Information, not urgent."
+      },
+      {
+       "tone": "warn",
+       "title": "Warning",
+       "text": "Should be checked soon."
+      },
+      {
+       "tone": "danger",
+       "title": "Danger / Critical",
+       "text": "Needs prompt follow-up together with your AM/CM."
+      }
+     ],
+     "heading": "Severity levels"
+    },
+    {
+     "type": "text",
+     "md": "**Production Health** shows the results of automatic system checks. If a red status doesn't clear, report it to your AM/CM or RM with a screenshot."
+    }
+   ]
+  },
+  {
+   "slug": "grade",
+   "title": "Store Grade & Commission Amount",
+   "category": "Grade",
+   "icon": "🏅",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 110,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "The commission per unit follows the **store grade (A–D)**. The grade is calculated from KPIs: **Sales, Stock, Warehouse, Training, Event**."
+    },
+    {
+     "type": "text",
+     "md": "See each store's KPI grade on the **Profile, Grade & Reward** dashboard (Executive Monitoring menu), including documentation progress and reward missions."
+    },
+    {
+     "type": "features",
+     "items": [
+      {
+       "icon": "📈",
+       "title": "Sales",
+       "text": "Reach the sales target."
+      },
+      {
+       "icon": "📦",
+       "title": "Stock",
+       "text": "Keep stock to standard."
+      },
+      {
+       "icon": "🏬",
+       "title": "Warehouse",
+       "text": "Upload tidy store/warehouse documentation."
+      },
+      {
+       "icon": "🎓",
+       "title": "Training",
+       "text": "Attend training and upload proof."
+      },
+      {
+       "icon": "🎉",
+       "title": "Event",
+       "text": "Join online/offline events and upload proof."
+      }
+     ],
+     "heading": "How to raise the grade"
+    }
+   ]
+  },
+  {
+   "slug": "faq",
+   "title": "Frequently Asked Questions",
+   "category": "Help",
+   "icon": "❓",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 120,
+   "blocks": [
+    {
+     "type": "faq",
+     "items": [
+      {
+       "q": "One of my stores doesn't appear",
+       "md": "Contact your area's AM/CM or RM to check the dealer code on the store data."
+      },
+      {
+       "q": "System stock differs from physical stock",
+       "md": "Make sure the store scans Sell In for every unit that arrives and Sell Out for every unit sold. A unit at the wrong store can have its stock removed from the app, then be Sold In at the right store."
+      },
+      {
+       "q": "Commission not paid yet",
+       "md": "Check the status on the **Commission & Finance** dashboard. **Valid** means the store hasn't submitted yet; **Sedang Diajukan** is under review; **Disetujui** is awaiting transfer. For payout details, contact your AM/CM or RM."
+      },
+      {
+       "q": "Forgot password",
+       "md": "Click **Forgot password?** on the sign-in page, or contact the GODA team."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

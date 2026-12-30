@@ -15,7 +15,7 @@
   ],
   "single": true
  },
- "updated_at": "2026-12-30T08:18:03.953630+00:00",
+ "updated_at": "2026-12-30T08:36:55.981199+00:00",
  "sections": [
   {
    "slug": "tentang",
@@ -48,7 +48,7 @@
       {
        "icon": "💸",
        "title": "Komisi",
-       "text": "Status komisi tiap unit terjual, sampai dicairkan ke rekening dealer."
+       "text": "Ringkasan status komisi toko di dashboard Commission & Finance."
       },
       {
        "icon": "🏅",
@@ -117,7 +117,7 @@
      "type": "callout",
      "tone": "warning",
      "title": "Jaga akunmu",
-     "md": "Akun dealer menampilkan data komisi dan rekening. Jangan bagikan password ke pihak lain, termasuk staf toko."
+     "md": "Akun dealer menampilkan data toko dan komisi. Jangan bagikan password ke pihak lain, termasuk staf toko."
     }
    ]
   },
@@ -316,15 +316,19 @@
   },
   {
    "slug": "komisi",
-   "title": "Alur Komisi sampai Cair",
-   "category": "Komisi",
-   "icon": "🔁",
+   "title": "Memantau Komisi (Commission & Finance)",
+   "category": "Monitoring",
+   "icon": "💸",
    "roles": [
     "master_distributor"
    ],
    "published": true,
    "sort_order": 70,
    "blocks": [
+    {
+     "type": "text",
+     "md": "Dashboard **Commission & Finance** (menu Executive Monitoring) menampilkan komisi untuk toko di bawah dealermu: jumlah dan nominal komisi Valid, Tidak Valid, Sedang Diajukan, Disetujui, dan sudah dibayar."
+    },
     {
      "type": "steps",
      "items": [
@@ -341,14 +345,11 @@
        "text": "Dari aplikasi. Komisi tidak valid bisa diajukan **Review Komisi Invalid**."
       },
       {
-       "title": "Review tim GODA",
-       "text": "Pengajuan disetujui atau ditolak."
-      },
-      {
-       "title": "Transfer",
-       "text": "Komisi dicairkan ke **rekening utama dealer**."
+       "title": "Review dan transfer oleh tim GODA",
+       "text": "Pengajuan disetujui atau ditolak, lalu komisi yang disetujui ditransfer."
       }
-     ]
+     ],
+     "heading": "Alur komisi"
     },
     {
      "type": "status",
@@ -385,14 +386,20 @@
       }
      ],
      "heading": "Status komisi"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Data rekening dan pengajuan",
+     "md": "Menu Commission Submissions, Disbursements, Commission Report, dan Dealer Bank Accounts dikelola tim GODA. Untuk pertanyaan pencairan atau ganti rekening, hubungi AM/CM atau RM wilayahmu."
     }
    ]
   },
   {
-   "slug": "laporan-komisi",
-   "title": "Membaca Laporan Komisi",
-   "category": "Komisi",
-   "icon": "📑",
+   "slug": "dashboard",
+   "title": "Management Dashboard",
+   "category": "Monitoring",
+   "icon": "📊",
    "roles": [
     "master_distributor"
    ],
@@ -401,32 +408,40 @@
    "blocks": [
     {
      "type": "text",
-     "md": "**Commission Report** menampilkan komisi per unit: toko, tipe unit, serial, nomor Sell Out, nominal, status, **Jarak GPS**, tanggal earned, dan tanggal cair."
+     "md": "Ringkasan performa semua toko di bawah dealermu dalam satu layar."
     },
     {
-     "type": "checklist",
-     "key": "cl-dealer-komisi",
+     "type": "steps",
      "items": [
-      "Komisi Valid sudah diajukan oleh toko",
-      "Tidak ada komisi Tidak Valid yang dibiarkan tanpa review",
-      "Rekening utama dealer aktif dan benar",
-      "Komisi Disetujui sudah masuk ke rekening"
-     ],
-     "heading": "Cek rutin tiap minggu"
+      {
+       "title": "Atur periode",
+       "text": "Isi **Dari Tanggal** dan **Sampai Tanggal** (default: bulan berjalan)."
+      },
+      {
+       "title": "Pilih filter",
+       "text": "Saring per **Area, Grade, Store, RM, AM/CM**, lalu klik **Terapkan Filter**."
+      },
+      {
+       "title": "Baca kartu ringkasan",
+       "text": "**Store Aktif**, **Stock in Store**, **Sell Out**, dan **Avg Grade Progress**."
+      },
+      {
+       "title": "Lihat ranking",
+       "text": "**Top Store Performance** menunjukkan toko dengan Sell Out terbanyak."
+      }
+     ]
     },
     {
-     "type": "callout",
-     "tone": "tip",
-     "title": "Banyak komisi invalid karena jarak?",
-     "md": "Lihat kolom **Jarak GPS**. Jika jaraknya hampir selalu besar di satu toko, kemungkinan titik GPS toko salah. Laporkan ke AM/CM."
+     "type": "text",
+     "md": "Dashboard turunan **Stock & Scan Monitoring** menampilkan stok per tipe unit dan aktivitas scan per toko (Sell In, Sell Out, Deleted, Transfer, Receive). Toko yang jarang scan perlu diingatkan."
     }
    ]
   },
   {
-   "slug": "rekening",
-   "title": "Rekening Dealer",
-   "category": "Komisi",
-   "icon": "🏦",
+   "slug": "export",
+   "title": "Export Reports",
+   "category": "Monitoring",
+   "icon": "⬇️",
    "roles": [
     "master_distributor"
    ],
@@ -435,26 +450,55 @@
    "blocks": [
     {
      "type": "text",
-     "md": "Komisi hanya ditransfer ke rekening yang terdaftar sebagai **Rekening Utama** dan **Aktif**."
-    },
-    {
-     "type": "steps",
-     "items": [
-      {
-       "title": "Cek rekening terdaftar",
-       "text": "Pastikan bank, nomor rekening, dan atas nama sesuai."
-      },
-      {
-       "title": "Ganti rekening",
-       "text": "Ajukan ke tim GODA melalui AM/CM atau RM. Siapkan buku tabungan atas nama dealer."
-      }
-     ]
+     "md": "Tombol **Export Reports** mengunduh laporan monitoring toko milikmu (performa, stok & scan, komisi, grade) dalam bentuk Excel, sesuai periode dan filter yang aktif."
     },
     {
      "type": "callout",
-     "tone": "danger",
-     "title": "Data pribadi",
-     "md": "Jangan membagikan screenshot halaman rekening ke grup."
+     "tone": "warning",
+     "title": "Jaga data",
+     "md": "File hasil export hanya untuk keperluan kerja; jangan disebar ke pihak lain."
+    }
+   ]
+  },
+  {
+   "slug": "alert",
+   "title": "Alert Center & Production Health",
+   "category": "Monitoring",
+   "icon": "🚨",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 100,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "**Alert Center** menampilkan masalah operasional di toko milikmu yang terdeteksi otomatis, misalnya komisi invalid menumpuk atau dokumentasi lama tidak direview."
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "info",
+       "title": "Info",
+       "text": "Informasi, tidak mendesak."
+      },
+      {
+       "tone": "warn",
+       "title": "Warning",
+       "text": "Perlu dicek dalam waktu dekat."
+      },
+      {
+       "tone": "danger",
+       "title": "Danger / Critical",
+       "text": "Perlu segera ditindaklanjuti bersama AM/CM."
+      }
+     ],
+     "heading": "Tingkat severity"
+    },
+    {
+     "type": "text",
+     "md": "**Production Health** menunjukkan hasil pengecekan otomatis sistem. Jika ada status merah yang tidak hilang, laporkan ke AM/CM atau RM beserta screenshot."
     }
    ]
   },
@@ -467,7 +511,7 @@
     "master_distributor"
    ],
    "published": true,
-   "sort_order": 100,
+   "sort_order": 110,
    "blocks": [
     {
      "type": "text",
@@ -475,7 +519,7 @@
     },
     {
      "type": "text",
-     "md": "Lihat nilai tiap periode di **Store Grade Report** (Grade KPI, nilai per indikator, dan nilai akhir)."
+     "md": "Lihat nilai grade KPI tiap toko di dashboard **Profile, Grade & Reward** (menu Executive Monitoring), termasuk progres dokumentasi dan misi reward."
     },
     {
      "type": "features",
@@ -519,7 +563,7 @@
     "master_distributor"
    ],
    "published": true,
-   "sort_order": 110,
+   "sort_order": 120,
    "blocks": [
     {
      "type": "faq",
@@ -534,7 +578,7 @@
       },
       {
        "q": "Komisi belum cair",
-       "md": "Cek status di Commission Report. **Valid** berarti toko belum mengajukan; **Sedang Diajukan** sedang direview; **Disetujui** menunggu transfer."
+       "md": "Cek status di dashboard **Commission & Finance**. **Valid** berarti toko belum mengajukan; **Sedang Diajukan** sedang direview; **Disetujui** menunggu transfer. Untuk detail pencairan, hubungi AM/CM atau RM."
       },
       {
        "q": "Lupa password",

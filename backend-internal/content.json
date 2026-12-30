@@ -38,7 +38,7 @@
    }
   ]
  },
- "updated_at": "2026-12-30T08:18:03.911731+00:00",
+ "updated_at": "2026-12-30T08:36:56.013388+00:00",
  "sections": [
   {
    "slug": "tentang",
@@ -257,43 +257,236 @@
    "blocks": [
     {
      "type": "text",
-     "md": "Ringkasan hak akses per role. **Draf ini disusun dari menu akun Master Admin dan nama role di sistem, jadi perlu dikonfirmasi** dengan tim developer sebelum dipakai resmi."
+     "md": "Hak akses tiap role di GODA Resource. ✅ = bisa dipakai, 👁️ = hanya lihat, ❌ = tidak ada akses. Master Region dan Master Area hanya melihat toko di wilayahnya."
     },
     {
      "type": "table",
      "head": [
-      "Role",
-      "Fungsi utama",
-      "Grup menu"
+      "Menu",
+      "Super Admin",
+      "Super Spectator",
+      "Master Admin",
+      "Master Region (RM)",
+      "Master Area (AM / CM)"
      ],
      "rows": [
       [
-       "👑 Super Admin",
-       "Akses penuh",
-       "Semua menu"
+       "Stores",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (hanya toko di bawah RM)",
+       "✅ (hanya toko di bawah AM)"
       ],
       [
-       "👁️ Super Spectator",
-       "Pantau tanpa mengubah",
-       "Executive Monitoring dan laporan"
+       "Riwayat Transaksi Stok",
+       "✅",
+       "👁️",
+       "👁️",
+       "✅ (hanya toko di bawah RM)",
+       "✅ (hanya toko di bawah AM)"
       ],
       [
-       "🛠️ Master Admin",
-       "Operasional harian",
-       "Semua menu (Tipe Unit hanya lihat)"
+       "Serial Unit",
+       "✅",
+       "👁️",
+       "✅ (bisa tambah data, tidak bisa hapus)",
+       "✅ (hanya toko di bawah RM)",
+       "✅ (hanya toko di bawah AM)"
       ],
       [
-       "🗺️ Master Region (RM)",
-       "Pantau region",
-       "Executive Monitoring, Stores, Stok, Komisi (lihat), Grade"
+       "Ringkasan Stok Store",
+       "✅",
+       "👁️",
+       "👁️",
+       "✅ (hanya toko di bawah RM)",
+       "✅ (hanya toko di bawah AM)"
       ],
       [
-       "📍 Master Area (AM/CM)",
-       "Bina store di area",
-       "Executive Monitoring, Stores, Stok, Dokumentasi, Grade"
+       "Tipe Unit",
+       "✅",
+       "👁️",
+       "👁️",
+       "❌",
+       "❌"
+      ],
+      [
+       "Reset Password Store",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Notification Center",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "App Advertisements",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Management Dashboard",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (hanya toko di bawah RM)",
+       "✅ (hanya toko di bawah AM)"
+      ],
+      [
+       "Stock & Scan Monitoring",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (hanya toko di bawah RM)",
+       "✅ (hanya toko di bawah AM)"
+      ],
+      [
+       "Commission & Finance",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (hanya toko di bawah RM)",
+       "✅ (hanya toko di bawah AM)"
+      ],
+      [
+       "Profile, Grade & Reward",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (hanya toko di bawah RM)",
+       "✅ (hanya toko di bawah AM)"
+      ],
+      [
+       "Export Reports",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (hanya toko di bawah RM)",
+       "✅ (hanya toko di bawah AM)"
+      ],
+      [
+       "Alert Center",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (hanya toko di bawah RM)",
+       "❌"
+      ],
+      [
+       "Production Health",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (hanya toko di bawah RM)",
+       "❌"
+      ],
+      [
+       "Commission Rules",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Dealer Bank Accounts",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Commission Submissions",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Commission Disbursements",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Commission Report",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Store Documentations",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Device Reset Requests",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Training Categories & Materials",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Grade Periods",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Reward Missions",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Store Grade Report",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Users",
+       "✅",
+       "👁️",
+       "❌",
+       "❌",
+       "❌"
       ]
-     ],
-     "note": "Guidebook Internal ini hanya untuk lima role di atas. Distributor / Pelanggan memakai Guidebook Distributor tersendiri."
+     ]
     }
    ]
   },
@@ -315,6 +508,12 @@
     {
      "type": "text",
      "md": "Satu layar untuk memantau performa store, stok, Sell In, Sell Out, komisi, grade, dokumentasi, dan alert operasional."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat\n- **Master Region (RM)**: hanya toko di bawah RM\n- **Master Area (AM / CM)**: hanya toko di bawah AM"
     },
     {
      "type": "steps",
@@ -374,6 +573,12 @@
      "md": "Memantau posisi stok per tipe unit dan aktivitas scan per store."
     },
     {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat\n- **Master Region (RM)**: hanya toko di bawah RM\n- **Master Area (AM / CM)**: hanya toko di bawah AM"
+    },
+    {
      "type": "table",
      "head": [
       "Bagian",
@@ -419,6 +624,12 @@
     {
      "type": "text",
      "md": "Ringkasan komisi per store: berapa yang sudah valid tapi belum diajukan, yang sedang diproses, sampai yang sudah dibayar."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat\n- **Master Region (RM)**: hanya toko di bawah RM\n- **Master Area (AM / CM)**: hanya toko di bawah AM"
     },
     {
      "type": "table",
@@ -481,6 +692,12 @@
      "md": "Melihat grade KPI dan progress tiap store aktif: total poin, performance score, dan nilai per indikator **Sales, Stock, Warehouse, Training, Event**."
     },
     {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat\n- **Master Region (RM)**: hanya toko di bawah RM\n- **Master Area (AM / CM)**: hanya toko di bawah AM"
+    },
+    {
      "type": "steps",
      "items": [
       {
@@ -506,10 +723,10 @@
    ]
   },
   {
-   "slug": "alert-center",
-   "title": "Alert Center",
+   "slug": "export-reports",
+   "title": "Export Reports",
    "category": "Executive Monitoring",
-   "icon": "🚨",
+   "icon": "⬇️",
    "roles": [
     "super_admin",
     "super_spectator",
@@ -522,7 +739,56 @@
    "blocks": [
     {
      "type": "text",
+     "md": "Tombol **Export Reports** di Management Dashboard mengunduh laporan monitoring (performa store, stok & scan, komisi, grade) dalam bentuk Excel."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat\n- **Master Region (RM)**: hanya toko di bawah RM\n- **Master Area (AM / CM)**: hanya toko di bawah AM"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Atur periode dan filter dulu",
+       "text": "Laporan mengikuti periode dan filter (Dealer, Area, Grade, Store, RM, AM/CM) yang sedang aktif."
+      },
+      {
+       "title": "Klik Export Reports / Export Excel",
+       "text": "File terunduh ke perangkat."
+      },
+      {
+       "title": "Gunakan seperlunya",
+       "text": "Data yang terunduh hanya untuk keperluan kerja dan tidak dibagikan ke luar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "alert-center",
+   "title": "Alert Center",
+   "category": "Executive Monitoring",
+   "icon": "🚨",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region"
+   ],
+   "published": true,
+   "sort_order": 100,
+   "blocks": [
+    {
+     "type": "text",
      "md": "Daftar masalah operasional yang terdeteksi otomatis, misalnya komisi invalid menumpuk atau dokumentasi lama tidak direview."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat\n- **Master Region (RM)**: hanya toko di bawah RM"
     },
     {
      "type": "status",
@@ -586,14 +852,21 @@
    "roles": [
     "super_admin",
     "super_spectator",
-    "master_admin"
+    "master_admin",
+    "master_region"
    ],
    "published": true,
-   "sort_order": 100,
+   "sort_order": 110,
    "blocks": [
     {
      "type": "text",
      "md": "Hasil pengecekan otomatis kesehatan sistem per modul: **Status**, **Check**, **Message**, **Count**, dan **Checked At**. Jika ada status merah yang tidak hilang setelah dicek ulang, laporkan ke tim developer beserta screenshot."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat\n- **Master Region (RM)**: hanya toko di bawah RM"
     }
    ]
   },
@@ -610,11 +883,17 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 110,
+   "sort_order": 120,
    "blocks": [
     {
      "type": "text",
      "md": "Data induk semua store: kode, nama, dealer, promotor, AM/CM, lokasi, grade, dan status."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat\n- **Master Region (RM)**: hanya toko di bawah RM\n- **Master Area (AM / CM)**: hanya toko di bawah AM"
     },
     {
      "type": "steps",
@@ -673,11 +952,17 @@
     "master_admin"
    ],
    "published": true,
-   "sort_order": 120,
+   "sort_order": 130,
    "blocks": [
     {
      "type": "text",
      "md": "Daftar dealer/distributor beserta jumlah store yang terhubung."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
     },
     {
      "type": "steps",
@@ -701,14 +986,21 @@
    "icon": "👥",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 130,
+   "sort_order": 140,
    "blocks": [
     {
      "type": "text",
      "md": "Daftar orang yang bertanggung jawab atas store, dengan posisi **RM**, **AM / CM**, atau **Promotor**."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
     },
     {
      "type": "steps",
@@ -744,11 +1036,17 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 140,
+   "sort_order": 150,
    "blocks": [
     {
      "type": "text",
      "md": "Log semua transaksi stok dari aplikasi dan sistem: tanggal, nomor transaksi, jenis, store, customer, PIC, jumlah unit, dan status."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat\n- **Master Admin**: hanya lihat\n- **Master Region (RM)**: hanya toko di bawah RM\n- **Master Area (AM / CM)**: hanya toko di bawah AM"
     },
     {
      "type": "table",
@@ -803,11 +1101,17 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 150,
+   "sort_order": 160,
    "blocks": [
     {
      "type": "text",
      "md": "Data per unit kendaraan: serial number, nomor mesin, QR code, tipe, store, status, warna, nomor baterai, dan tanggal pergerakan."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat\n- **Master Admin**: bisa tambah data, tidak bisa hapus\n- **Master Region (RM)**: hanya toko di bawah RM\n- **Master Area (AM / CM)**: hanya toko di bawah AM"
     },
     {
      "type": "status",
@@ -908,11 +1212,17 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 160,
+   "sort_order": 170,
    "blocks": [
     {
      "type": "text",
      "md": "Jumlah (Qty) unit per **store × tipe unit × status**. Cocok untuk mengecek stok satu toko dengan cepat."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat\n- **Master Admin**: hanya lihat\n- **Master Region (RM)**: hanya toko di bawah RM\n- **Master Area (AM / CM)**: hanya toko di bawah AM"
     },
     {
      "type": "steps",
@@ -944,11 +1254,17 @@
     "master_admin"
    ],
    "published": true,
-   "sort_order": 170,
+   "sort_order": 180,
    "blocks": [
     {
      "type": "text",
      "md": "Master tipe/model unit: foto, kode, model, nama tipe, urutan tampil, status aktif, dan total serial. Kolom **Grade A–D** berisi **nominal komisi** per unit untuk store sesuai grade-nya."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat\n- **Master Admin**: hanya lihat"
     },
     {
      "type": "callout",
@@ -965,10 +1281,11 @@
    "icon": "📥",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 180,
+   "sort_order": 190,
    "blocks": [
     {
      "type": "steps",
@@ -994,6 +1311,12 @@
     },
     {
      "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
+    },
+    {
+     "type": "callout",
      "tone": "tip",
      "title": "Duplicate bukan error",
      "md": "**Duplicate** berarti serial sudah ada di sistem, sehingga tidak dimasukkan dua kali."
@@ -1007,14 +1330,21 @@
    "icon": "🔑",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 190,
+   "sort_order": 200,
    "blocks": [
     {
      "type": "text",
      "md": "Permintaan reset password dari akun toko yang lupa password GODA Mobile APP."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
     },
     {
      "type": "steps",
@@ -1048,14 +1378,21 @@
    "icon": "📲",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 200,
+   "sort_order": 210,
    "blocks": [
     {
      "type": "text",
      "md": "Satu akun toko terkunci ke satu HP. Jika toko ganti HP, toko mengajukan reset perangkat dari aplikasi dan permintaannya muncul di sini."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
     },
     {
      "type": "table",
@@ -1108,14 +1445,21 @@
    "icon": "📣",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 210,
+   "sort_order": 220,
    "blocks": [
     {
      "type": "text",
      "md": "Mengirim pengumuman ke aplikasi toko."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
     },
     {
      "type": "steps",
@@ -1153,10 +1497,11 @@
    "icon": "🖼️",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 220,
+   "sort_order": 230,
    "blocks": [
     {
      "type": "steps",
@@ -1181,9 +1526,46 @@
     },
     {
      "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
+    },
+    {
+     "type": "callout",
      "tone": "tip",
      "title": "Ukuran gambar",
      "md": "Gunakan gambar portrait yang terbaca di layar HP dan matikan **Aktif** jika promo selesai lebih cepat."
+    }
+   ]
+  },
+  {
+   "slug": "commission-rules",
+   "title": "Commission Rules",
+   "category": "Commission Management",
+   "icon": "📏",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 240,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Aturan perhitungan komisi, misalnya nominal per tipe unit dan per grade store, serta syarat validasi. Perubahan aturan berpengaruh ke komisi Sell Out berikutnya."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Ubah dengan hati-hati",
+     "md": "Catat tanggal berlaku setiap perubahan aturan, dan informasikan ke tim terkait sebelum aturan baru dipakai."
     }
    ]
   },
@@ -1195,12 +1577,10 @@
    "roles": [
     "super_admin",
     "super_spectator",
-    "master_admin",
-    "master_region",
-    "master_area"
+    "master_admin"
    ],
    "published": true,
-   "sort_order": 230,
+   "sort_order": 250,
    "blocks": [
     {
      "type": "steps",
@@ -1226,6 +1606,12 @@
        "text": "Transfer ke rekening dealer lalu catat di **Commission Disbursements** dengan bukti → **Selesai Dicairkan**."
       }
      ]
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
     },
     {
      "type": "status",
@@ -1272,10 +1658,11 @@
    "icon": "🏦",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 240,
+   "sort_order": 260,
    "blocks": [
     {
      "type": "steps",
@@ -1296,6 +1683,12 @@
     },
     {
      "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
+    },
+    {
+     "type": "callout",
      "tone": "danger",
      "title": "Data sensitif",
      "md": "Nomor rekening adalah data pribadi. Jangan di-screenshot atau dibagikan ke grup."
@@ -1309,14 +1702,21 @@
    "icon": "✅",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 250,
+   "sort_order": 270,
    "blocks": [
     {
      "type": "text",
      "md": "Semua pengajuan dari toko. **Jenis Pengajuan**: **Pencairan Komisi** atau **Review Komisi Invalid**."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
     },
     {
      "type": "steps",
@@ -1374,11 +1774,17 @@
     "master_admin"
    ],
    "published": true,
-   "sort_order": 260,
+   "sort_order": 280,
    "blocks": [
     {
      "type": "text",
      "md": "Catatan setiap pencairan: nomor pencairan, nomor pengajuan, store, nominal, bank, atas nama, dibayar oleh, tanggal cair, dan **Bukti** transfer. Simpan bukti transfer di sini agar toko dan audit bisa menelusuri."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
     }
    ]
   },
@@ -1390,16 +1796,20 @@
    "roles": [
     "super_admin",
     "super_spectator",
-    "master_admin",
-    "master_region",
-    "master_area"
+    "master_admin"
    ],
    "published": true,
-   "sort_order": 270,
+   "sort_order": 290,
    "blocks": [
     {
      "type": "text",
      "md": "Daftar seluruh komisi per unit: nomor komisi, store, tipe unit, serial, nomor Sell Out, customer, nominal, status, **Jarak GPS**, tanggal earned, dan tanggal cair."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
     },
     {
      "type": "callout",
@@ -1416,15 +1826,21 @@
    "icon": "📸",
    "roles": [
     "super_admin",
-    "master_admin",
-    "master_area"
+    "super_spectator",
+    "master_admin"
    ],
    "published": true,
-   "sort_order": 280,
+   "sort_order": 300,
    "blocks": [
     {
      "type": "text",
      "md": "Foto dokumentasi yang diupload toko dari aplikasi untuk poin grade."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
     },
     {
      "type": "table",
@@ -1483,10 +1899,11 @@
    "icon": "🎓",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 290,
+   "sort_order": 310,
    "blocks": [
     {
      "type": "steps",
@@ -1504,6 +1921,43 @@
        "text": "Kolom **Views** dan **Downloads** menunjukkan materi yang paling sering dibuka toko."
       }
      ]
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
+    }
+   ]
+  },
+  {
+   "slug": "grade-periods",
+   "title": "Grade Periods",
+   "category": "Profile Management",
+   "icon": "🗓️",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 320,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Periode penilaian grade store. Poin dokumentasi, misi reward, dan nilai KPI dihitung per periode yang aktif di sini."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Sebelum periode baru",
+     "md": "Pastikan periode baru sudah dibuat dan misi reward untuk periode itu sudah disiapkan, supaya poin toko langsung terhitung."
     }
    ]
   },
@@ -1514,14 +1968,21 @@
    "icon": "🎯",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 300,
+   "sort_order": 330,
    "blocks": [
     {
      "type": "text",
      "md": "Misi yang memberi poin ke toko, per **Periode**."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
     },
     {
      "type": "table",
@@ -1572,16 +2033,20 @@
    "roles": [
     "super_admin",
     "super_spectator",
-    "master_admin",
-    "master_region",
-    "master_area"
+    "master_admin"
    ],
    "published": true,
-   "sort_order": 310,
+   "sort_order": 340,
    "blocks": [
     {
      "type": "text",
      "md": "Riwayat nilai grade per store per **Periode**: Grade Lama, **Grade KPI**, nilai Sales, Stock, Warehouse, Training, Event (lama/online/offline), Total KPI, Performance Score, Nilai Akhir."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
     },
     {
      "type": "text",
@@ -1596,10 +2061,10 @@
    "icon": "👤",
    "roles": [
     "super_admin",
-    "master_admin"
+    "super_spectator"
    ],
    "published": true,
-   "sort_order": 320,
+   "sort_order": 350,
    "blocks": [
     {
      "type": "steps",
@@ -1628,6 +2093,12 @@
     },
     {
      "type": "callout",
+     "tone": "info",
+     "title": "Hak akses",
+     "md": "- **Super Spectator**: hanya lihat"
+    },
+    {
+     "type": "callout",
      "tone": "warning",
      "title": "Pilih role seminimal mungkin",
      "md": "Berikan role dengan akses paling kecil yang cukup untuk pekerjaannya. Nonaktifkan akun karyawan yang keluar di hari yang sama."
@@ -1647,7 +2118,7 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 330,
+   "sort_order": 360,
    "blocks": [
     {
      "type": "faq",

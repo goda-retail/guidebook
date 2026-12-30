@@ -38,7 +38,7 @@
    }
   ]
  },
- "updated_at": "2026-12-30T08:18:03.911731+00:00",
+ "updated_at": "2026-12-30T08:36:56.013388+00:00",
  "sections": [
   {
    "slug": "tentang",
@@ -257,43 +257,236 @@
    "blocks": [
     {
      "type": "text",
-     "md": "Summary of access rights per role. **This draft is based on the Master Admin account menu and the role names in the system, so it needs to be confirmed** with the developer team before official use."
+     "md": "Access rights per role in GODA Resource. ✅ = full use, 👁️ = view only, ❌ = no access. Master Region and Master Area only see stores in their own territory."
     },
     {
      "type": "table",
      "head": [
-      "Role",
-      "Main function",
-      "Menu groups"
+      "Menu",
+      "Super Admin",
+      "Super Spectator",
+      "Master Admin",
+      "Master Region (RM)",
+      "Master Area (AM / CM)"
      ],
      "rows": [
       [
-       "👑 Super Admin",
-       "Full access",
-       "All menus"
+       "Stores",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (only stores under the RM)",
+       "✅ (only stores under the AM)"
       ],
       [
-       "👁️ Super Spectator",
-       "Monitor without changing",
-       "Executive Monitoring and reports"
+       "Stock Transaction History",
+       "✅",
+       "👁️",
+       "👁️",
+       "✅ (only stores under the RM)",
+       "✅ (only stores under the AM)"
       ],
       [
-       "🛠️ Master Admin",
-       "Daily operations",
-       "All menus (Unit Types view only)"
+       "Serial Unit",
+       "✅",
+       "👁️",
+       "✅ (can add, cannot delete)",
+       "✅ (only stores under the RM)",
+       "✅ (only stores under the AM)"
       ],
       [
-       "🗺️ Master Region (RM)",
-       "Monitor the region",
-       "Executive Monitoring, Stores, Stock, Commissions (view), Grade"
+       "Store Stock Summary",
+       "✅",
+       "👁️",
+       "👁️",
+       "✅ (only stores under the RM)",
+       "✅ (only stores under the AM)"
       ],
       [
-       "📍 Master Area (AM/CM)",
-       "Coach stores in the area",
-       "Executive Monitoring, Stores, Stock, Documentation, Grade"
+       "Tipe Unit",
+       "✅",
+       "👁️",
+       "👁️",
+       "❌",
+       "❌"
+      ],
+      [
+       "Reset Password Store",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Notification Center",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "App Advertisements",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Management Dashboard",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (only stores under the RM)",
+       "✅ (only stores under the AM)"
+      ],
+      [
+       "Stock & Scan Monitoring",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (only stores under the RM)",
+       "✅ (only stores under the AM)"
+      ],
+      [
+       "Commission & Finance",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (only stores under the RM)",
+       "✅ (only stores under the AM)"
+      ],
+      [
+       "Profile, Grade & Reward",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (only stores under the RM)",
+       "✅ (only stores under the AM)"
+      ],
+      [
+       "Export Reports",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (only stores under the RM)",
+       "✅ (only stores under the AM)"
+      ],
+      [
+       "Alert Center",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (only stores under the RM)",
+       "❌"
+      ],
+      [
+       "Production Health",
+       "✅",
+       "👁️",
+       "✅",
+       "✅ (only stores under the RM)",
+       "❌"
+      ],
+      [
+       "Commission Rules",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Dealer Bank Accounts",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Commission Submissions",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Commission Disbursements",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Commission Report",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Store Documentations",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Device Reset Requests",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Training Categories & Materials",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Grade Periods",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Reward Missions",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Store Grade Report",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Users",
+       "✅",
+       "👁️",
+       "❌",
+       "❌",
+       "❌"
       ]
-     ],
-     "note": "This Internal Guidebook is only for the five roles above. Distributors / Customers use a separate Distributor Guidebook."
+     ]
     }
    ]
   },
@@ -315,6 +508,12 @@
     {
      "type": "text",
      "md": "One screen to monitor store performance, stock, Sell In, Sell Out, commissions, grades, documentation, and operational alerts."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only\n- **Master Region (RM)**: only stores under the RM\n- **Master Area (AM / CM)**: only stores under the AM"
     },
     {
      "type": "steps",
@@ -374,6 +573,12 @@
      "md": "Monitors stock position per unit type and scan activity per store."
     },
     {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only\n- **Master Region (RM)**: only stores under the RM\n- **Master Area (AM / CM)**: only stores under the AM"
+    },
+    {
      "type": "table",
      "head": [
       "Section",
@@ -419,6 +624,12 @@
     {
      "type": "text",
      "md": "Commission summary per store: how much is valid but not yet submitted, in process, and already paid."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only\n- **Master Region (RM)**: only stores under the RM\n- **Master Area (AM / CM)**: only stores under the AM"
     },
     {
      "type": "table",
@@ -481,6 +692,12 @@
      "md": "View the KPI grade and progress of every active store: total points, performance score, and scores per indicator **Sales, Stock, Warehouse, Training, Event**."
     },
     {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only\n- **Master Region (RM)**: only stores under the RM\n- **Master Area (AM / CM)**: only stores under the AM"
+    },
+    {
      "type": "steps",
      "items": [
       {
@@ -506,10 +723,10 @@
    ]
   },
   {
-   "slug": "alert-center",
-   "title": "Alert Center",
+   "slug": "export-reports",
+   "title": "Export Reports",
    "category": "Executive Monitoring",
-   "icon": "🚨",
+   "icon": "⬇️",
    "roles": [
     "super_admin",
     "super_spectator",
@@ -522,7 +739,56 @@
    "blocks": [
     {
      "type": "text",
+     "md": "The **Export Reports** button on the Management Dashboard downloads monitoring reports (store performance, stock & scans, commissions, grades) as Excel."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only\n- **Master Region (RM)**: only stores under the RM\n- **Master Area (AM / CM)**: only stores under the AM"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "Set the period and filters first",
+       "text": "The report follows the active period and filters (Dealer, Area, Grade, Store, RM, AM/CM)."
+      },
+      {
+       "title": "Click Export Reports / Export Excel",
+       "text": "The file downloads to your device."
+      },
+      {
+       "title": "Use only as needed",
+       "text": "Downloaded data is for work only and must not be shared outside."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "alert-center",
+   "title": "Alert Center",
+   "category": "Executive Monitoring",
+   "icon": "🚨",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region"
+   ],
+   "published": true,
+   "sort_order": 100,
+   "blocks": [
+    {
+     "type": "text",
      "md": "A list of operational problems detected automatically, e.g. invalid commissions piling up or documentation left unreviewed."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only\n- **Master Region (RM)**: only stores under the RM"
     },
     {
      "type": "status",
@@ -586,14 +852,21 @@
    "roles": [
     "super_admin",
     "super_spectator",
-    "master_admin"
+    "master_admin",
+    "master_region"
    ],
    "published": true,
-   "sort_order": 100,
+   "sort_order": 110,
    "blocks": [
     {
      "type": "text",
      "md": "Results of automatic system-health checks per module: **Status**, **Check**, **Message**, **Count**, and **Checked At**. If a red status persists after re-checking, report it to the developer team with a screenshot."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only\n- **Master Region (RM)**: only stores under the RM"
     }
    ]
   },
@@ -610,11 +883,17 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 110,
+   "sort_order": 120,
    "blocks": [
     {
      "type": "text",
      "md": "Master data of all stores: code, name, dealer, promoter, AM/CM, location, grade, and status."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only\n- **Master Region (RM)**: only stores under the RM\n- **Master Area (AM / CM)**: only stores under the AM"
     },
     {
      "type": "steps",
@@ -673,11 +952,17 @@
     "master_admin"
    ],
    "published": true,
-   "sort_order": 120,
+   "sort_order": 130,
    "blocks": [
     {
      "type": "text",
      "md": "List of dealers/distributors and the number of connected stores."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
     },
     {
      "type": "steps",
@@ -701,14 +986,21 @@
    "icon": "👥",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 130,
+   "sort_order": 140,
    "blocks": [
     {
      "type": "text",
      "md": "List of people responsible for stores, with the position **RM**, **AM / CM**, or **Promotor**."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
     },
     {
      "type": "steps",
@@ -744,11 +1036,17 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 140,
+   "sort_order": 150,
    "blocks": [
     {
      "type": "text",
      "md": "Log of all stock transactions from the app and the system: date, transaction number, type, store, customer, PIC, number of units, and status."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only\n- **Master Admin**: view only\n- **Master Region (RM)**: only stores under the RM\n- **Master Area (AM / CM)**: only stores under the AM"
     },
     {
      "type": "table",
@@ -803,11 +1101,17 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 150,
+   "sort_order": 160,
    "blocks": [
     {
      "type": "text",
      "md": "Data per vehicle unit: serial number, engine number, QR code, type, store, status, colour, battery number, and movement dates."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only\n- **Master Admin**: can add, cannot delete\n- **Master Region (RM)**: only stores under the RM\n- **Master Area (AM / CM)**: only stores under the AM"
     },
     {
      "type": "status",
@@ -908,11 +1212,17 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 160,
+   "sort_order": 170,
    "blocks": [
     {
      "type": "text",
      "md": "Quantity (Qty) of units per **store × unit type × status**. Handy for quickly checking one store's stock."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only\n- **Master Admin**: view only\n- **Master Region (RM)**: only stores under the RM\n- **Master Area (AM / CM)**: only stores under the AM"
     },
     {
      "type": "steps",
@@ -944,11 +1254,17 @@
     "master_admin"
    ],
    "published": true,
-   "sort_order": 170,
+   "sort_order": 180,
    "blocks": [
     {
      "type": "text",
      "md": "Master list of unit types/models: photo, code, model, type name, display order, active status, and total serials. The **Grade A–D** columns hold the **commission amount** per unit for stores of that grade."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only\n- **Master Admin**: view only"
     },
     {
      "type": "callout",
@@ -965,10 +1281,11 @@
    "icon": "📥",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 180,
+   "sort_order": 190,
    "blocks": [
     {
      "type": "steps",
@@ -994,6 +1311,12 @@
     },
     {
      "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
+    },
+    {
+     "type": "callout",
      "tone": "tip",
      "title": "Duplicate is not an error",
      "md": "**Duplicate** means the serial is already in the system, so it isn't added twice."
@@ -1007,14 +1330,21 @@
    "icon": "🔑",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 190,
+   "sort_order": 200,
    "blocks": [
     {
      "type": "text",
      "md": "Password reset requests from store accounts that forgot their GODA Mobile APP password."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
     },
     {
      "type": "steps",
@@ -1048,14 +1378,21 @@
    "icon": "📲",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 200,
+   "sort_order": 210,
    "blocks": [
     {
      "type": "text",
      "md": "Each store account is locked to one phone. If a store changes phones, it requests a device reset from the app and the request appears here."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
     },
     {
      "type": "table",
@@ -1108,14 +1445,21 @@
    "icon": "📣",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 210,
+   "sort_order": 220,
    "blocks": [
     {
      "type": "text",
      "md": "Sends announcements to the store app."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
     },
     {
      "type": "steps",
@@ -1153,10 +1497,11 @@
    "icon": "🖼️",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 220,
+   "sort_order": 230,
    "blocks": [
     {
      "type": "steps",
@@ -1181,9 +1526,46 @@
     },
     {
      "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
+    },
+    {
+     "type": "callout",
      "tone": "tip",
      "title": "Image size",
      "md": "Use a portrait image that reads well on a phone screen, and turn off **Aktif** if a promo ends early."
+    }
+   ]
+  },
+  {
+   "slug": "commission-rules",
+   "title": "Commission Rules",
+   "category": "Commission Management",
+   "icon": "📏",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 240,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Commission calculation rules, such as the amount per unit type and per store grade, plus validation requirements. Rule changes affect subsequent Sell Out commissions."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Change with care",
+     "md": "Record the effective date of every rule change, and inform the relevant teams before the new rule is used."
     }
    ]
   },
@@ -1195,12 +1577,10 @@
    "roles": [
     "super_admin",
     "super_spectator",
-    "master_admin",
-    "master_region",
-    "master_area"
+    "master_admin"
    ],
    "published": true,
-   "sort_order": 230,
+   "sort_order": 250,
    "blocks": [
     {
      "type": "steps",
@@ -1226,6 +1606,12 @@
        "text": "Transfer to the dealer's account, then record it in **Commission Disbursements** with proof → **Selesai Dicairkan** (paid out)."
       }
      ]
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
     },
     {
      "type": "status",
@@ -1272,10 +1658,11 @@
    "icon": "🏦",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 240,
+   "sort_order": 260,
    "blocks": [
     {
      "type": "steps",
@@ -1296,6 +1683,12 @@
     },
     {
      "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
+    },
+    {
+     "type": "callout",
      "tone": "danger",
      "title": "Sensitive data",
      "md": "Account numbers are personal data. Don't screenshot or share them in groups."
@@ -1309,14 +1702,21 @@
    "icon": "✅",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 250,
+   "sort_order": 270,
    "blocks": [
     {
      "type": "text",
      "md": "All requests from stores. **Jenis Pengajuan** (request type): **Pencairan Komisi** (commission payout) or **Review Komisi Invalid** (invalid-commission review)."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
     },
     {
      "type": "steps",
@@ -1374,11 +1774,17 @@
     "master_admin"
    ],
    "published": true,
-   "sort_order": 260,
+   "sort_order": 280,
    "blocks": [
     {
      "type": "text",
      "md": "Record of every payout: payout number, request number, store, amount, bank, account holder, paid by, payout date, and transfer **proof** (Bukti). Keep transfer proofs here so stores and auditors can trace them."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
     }
    ]
   },
@@ -1390,16 +1796,20 @@
    "roles": [
     "super_admin",
     "super_spectator",
-    "master_admin",
-    "master_region",
-    "master_area"
+    "master_admin"
    ],
    "published": true,
-   "sort_order": 270,
+   "sort_order": 290,
    "blocks": [
     {
      "type": "text",
      "md": "List of all commissions per unit: commission number, store, unit type, serial, Sell Out number, customer, amount, status, **GPS distance**, date earned, and payout date."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
     },
     {
      "type": "callout",
@@ -1416,15 +1826,21 @@
    "icon": "📸",
    "roles": [
     "super_admin",
-    "master_admin",
-    "master_area"
+    "super_spectator",
+    "master_admin"
    ],
    "published": true,
-   "sort_order": 280,
+   "sort_order": 300,
    "blocks": [
     {
      "type": "text",
      "md": "Documentation photos uploaded by stores from the app for grade points."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
     },
     {
      "type": "table",
@@ -1483,10 +1899,11 @@
    "icon": "🎓",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 290,
+   "sort_order": 310,
    "blocks": [
     {
      "type": "steps",
@@ -1504,6 +1921,43 @@
        "text": "The **Views** and **Downloads** columns show which materials stores open most."
       }
      ]
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
+    }
+   ]
+  },
+  {
+   "slug": "grade-periods",
+   "title": "Grade Periods",
+   "category": "Profile Management",
+   "icon": "🗓️",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 320,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "Store grade assessment periods. Documentation points, reward missions and KPI scores are calculated per the period active here."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "Before a new period",
+     "md": "Make sure the new period is created and its reward missions are ready, so store points count right away."
     }
    ]
   },
@@ -1514,14 +1968,21 @@
    "icon": "🎯",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 300,
+   "sort_order": 330,
    "blocks": [
     {
      "type": "text",
      "md": "Missions that give stores points, per **Periode** (period)."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
     },
     {
      "type": "table",
@@ -1572,16 +2033,20 @@
    "roles": [
     "super_admin",
     "super_spectator",
-    "master_admin",
-    "master_region",
-    "master_area"
+    "master_admin"
    ],
    "published": true,
-   "sort_order": 310,
+   "sort_order": 340,
    "blocks": [
     {
      "type": "text",
      "md": "Grade history per store per **Periode**: old grade, **KPI grade**, Sales, Stock, Warehouse, Training, Event (old/online/offline) scores, Total KPI, Performance Score, final score."
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
     },
     {
      "type": "text",
@@ -1596,10 +2061,10 @@
    "icon": "👤",
    "roles": [
     "super_admin",
-    "master_admin"
+    "super_spectator"
    ],
    "published": true,
-   "sort_order": 320,
+   "sort_order": 350,
    "blocks": [
     {
      "type": "steps",
@@ -1628,6 +2093,12 @@
     },
     {
      "type": "callout",
+     "tone": "info",
+     "title": "Access rights",
+     "md": "- **Super Spectator**: view only"
+    },
+    {
+     "type": "callout",
      "tone": "warning",
      "title": "Give the smallest role possible",
      "md": "Give the role with the least access that is enough for the job. Deactivate accounts of staff who leave on the same day."
@@ -1647,7 +2118,7 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 330,
+   "sort_order": 360,
    "blocks": [
     {
      "type": "faq",

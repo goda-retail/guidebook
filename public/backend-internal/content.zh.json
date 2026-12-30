@@ -38,7 +38,7 @@
    }
   ]
  },
- "updated_at": "2026-12-30T08:18:03.911731+00:00",
+ "updated_at": "2026-12-30T08:36:56.013388+00:00",
  "sections": [
   {
    "slug": "tentang",
@@ -257,43 +257,236 @@
    "blocks": [
     {
      "type": "text",
-     "md": "各角色权限汇总。**本草稿根据主管理员账号的菜单和系统中的角色名称整理，正式使用前需与开发团队确认。**"
+     "md": "GODA Resource 各角色的访问权限。✅ = 可使用，👁️ = 仅查看，❌ = 无权限。Master Region 和 Master Area 只能看到其辖区内的门店。"
     },
     {
      "type": "table",
      "head": [
-      "角色",
-      "主要职能",
-      "菜单分组"
+      "菜单",
+      "超级管理员（Super Admin）",
+      "超级观察员（Super Spectator）",
+      "主管理员（Master Admin）",
+      "区域经理（Master Region / RM）",
+      "片区经理（Master Area / AM / CM）"
      ],
      "rows": [
       [
-       "👑 超级管理员",
-       "完整权限",
-       "全部菜单"
+       "门店（Stores）",
+       "✅",
+       "👁️",
+       "✅",
+       "✅（仅限 RM 名下门店）",
+       "✅（仅限 AM 名下门店）"
       ],
       [
-       "👁️ 超级观察员",
-       "只看不改",
-       "高管监控与报表"
+       "库存交易记录",
+       "✅",
+       "👁️",
+       "👁️",
+       "✅（仅限 RM 名下门店）",
+       "✅（仅限 AM 名下门店）"
       ],
       [
-       "🛠️ 主管理员",
-       "日常运营",
-       "全部菜单（车型仅可查看）"
+       "车辆序列号（Serial Unit）",
+       "✅",
+       "👁️",
+       "✅（可新增，不可删除）",
+       "✅（仅限 RM 名下门店）",
+       "✅（仅限 AM 名下门店）"
       ],
       [
-       "🗺️ 区域经理（RM）",
-       "监控大区",
-       "高管监控、门店、库存、佣金（查看）、评级"
+       "门店库存汇总",
+       "✅",
+       "👁️",
+       "👁️",
+       "✅（仅限 RM 名下门店）",
+       "✅（仅限 AM 名下门店）"
       ],
       [
-       "📍 片区经理（AM/CM）",
-       "辅导片区门店",
-       "高管监控、门店、库存、资料、评级"
+       "Tipe Unit",
+       "✅",
+       "👁️",
+       "👁️",
+       "❌",
+       "❌"
+      ],
+      [
+       "门店密码重置（Reset Password Store）",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Notification Center",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "App Advertisements",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "管理仪表盘（Management Dashboard）",
+       "✅",
+       "👁️",
+       "✅",
+       "✅（仅限 RM 名下门店）",
+       "✅（仅限 AM 名下门店）"
+      ],
+      [
+       "库存与扫码监控（Stock & Scan Monitoring）",
+       "✅",
+       "👁️",
+       "✅",
+       "✅（仅限 RM 名下门店）",
+       "✅（仅限 AM 名下门店）"
+      ],
+      [
+       "Commission & Finance",
+       "✅",
+       "👁️",
+       "✅",
+       "✅（仅限 RM 名下门店）",
+       "✅（仅限 AM 名下门店）"
+      ],
+      [
+       "Profile, Grade & Reward",
+       "✅",
+       "👁️",
+       "✅",
+       "✅（仅限 RM 名下门店）",
+       "✅（仅限 AM 名下门店）"
+      ],
+      [
+       "Export Reports",
+       "✅",
+       "👁️",
+       "✅",
+       "✅（仅限 RM 名下门店）",
+       "✅（仅限 AM 名下门店）"
+      ],
+      [
+       "警报中心（Alert Center）",
+       "✅",
+       "👁️",
+       "✅",
+       "✅（仅限 RM 名下门店）",
+       "❌"
+      ],
+      [
+       "系统健康（Production Health）",
+       "✅",
+       "👁️",
+       "✅",
+       "✅（仅限 RM 名下门店）",
+       "❌"
+      ],
+      [
+       "Commission Rules",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "经销商银行账户（Dealer Bank Accounts）",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Commission Submissions",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Commission Disbursements",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "佣金报表（Commission Report）",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Store Documentations",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "设备重置申请（Device Reset Requests）",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "培训类别与资料",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Grade Periods",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "奖励任务（Reward Missions）",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "门店评级报表（Store Grade Report）",
+       "✅",
+       "👁️",
+       "✅",
+       "❌",
+       "❌"
+      ],
+      [
+       "Users",
+       "✅",
+       "👁️",
+       "❌",
+       "❌",
+       "❌"
       ]
-     ],
-     "note": "本内部手册仅供以上五个角色使用。经销商/客户请使用单独的经销商手册。"
+     ]
     }
    ]
   },
@@ -315,6 +508,12 @@
     {
      "type": "text",
      "md": "一屏监控门店业绩、库存、入库、销售出库、佣金、评级、资料和运营警报。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看\n- **Master Region (RM)**：仅限 RM 名下门店\n- **Master Area (AM / CM)**：仅限 AM 名下门店"
     },
     {
      "type": "steps",
@@ -374,6 +573,12 @@
      "md": "按车型监控库存，按门店监控扫码活动。"
     },
     {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看\n- **Master Region (RM)**：仅限 RM 名下门店\n- **Master Area (AM / CM)**：仅限 AM 名下门店"
+    },
+    {
      "type": "table",
      "head": [
       "部分",
@@ -419,6 +624,12 @@
     {
      "type": "text",
      "md": "各门店佣金汇总：已有效未申请、处理中以及已支付的金额。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看\n- **Master Region (RM)**：仅限 RM 名下门店\n- **Master Area (AM / CM)**：仅限 AM 名下门店"
     },
     {
      "type": "table",
@@ -481,6 +692,12 @@
      "md": "查看每个活跃门店的 KPI 评级和进度：总积分、业绩分，以及 **Sales、Stock、Warehouse、Training、Event** 各项指标得分。"
     },
     {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看\n- **Master Region (RM)**：仅限 RM 名下门店\n- **Master Area (AM / CM)**：仅限 AM 名下门店"
+    },
+    {
      "type": "steps",
      "items": [
       {
@@ -506,10 +723,10 @@
    ]
   },
   {
-   "slug": "alert-center",
-   "title": "警报中心（Alert Center）",
+   "slug": "export-reports",
+   "title": "Export Reports",
    "category": "高管监控（Executive Monitoring）",
-   "icon": "🚨",
+   "icon": "⬇️",
    "roles": [
     "super_admin",
     "super_spectator",
@@ -522,7 +739,56 @@
    "blocks": [
     {
      "type": "text",
+     "md": "Management Dashboard 上的 **Export Reports** 按钮可将监控报表（门店业绩、库存与扫码、佣金、等级）下载为 Excel。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看\n- **Master Region (RM)**：仅限 RM 名下门店\n- **Master Area (AM / CM)**：仅限 AM 名下门店"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "title": "先设置期间和筛选条件",
+       "text": "报表按当前的期间和筛选条件（Dealer、Area、Grade、Store、RM、AM/CM）生成。"
+      },
+      {
+       "title": "点击 Export Reports / Export Excel",
+       "text": "文件将下载到你的设备。"
+      },
+      {
+       "title": "按需使用",
+       "text": "下载的数据仅供工作使用，不得外传。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "alert-center",
+   "title": "警报中心（Alert Center）",
+   "category": "高管监控（Executive Monitoring）",
+   "icon": "🚨",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin",
+    "master_region"
+   ],
+   "published": true,
+   "sort_order": 100,
+   "blocks": [
+    {
+     "type": "text",
      "md": "系统自动检测到的运营问题列表，例如无效佣金堆积或资料长期未审核。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看\n- **Master Region (RM)**：仅限 RM 名下门店"
     },
     {
      "type": "status",
@@ -586,14 +852,21 @@
    "roles": [
     "super_admin",
     "super_spectator",
-    "master_admin"
+    "master_admin",
+    "master_region"
    ],
    "published": true,
-   "sort_order": 100,
+   "sort_order": 110,
    "blocks": [
     {
      "type": "text",
      "md": "各模块系统健康自动检查结果：**Status**、**Check**、**Message**、**Count** 和 **Checked At**。若红色状态复查后仍未消失，请连同截图报告开发团队。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看\n- **Master Region (RM)**：仅限 RM 名下门店"
     }
    ]
   },
@@ -610,11 +883,17 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 110,
+   "sort_order": 120,
    "blocks": [
     {
      "type": "text",
      "md": "所有门店的主数据：代码、名称、经销商、促销员、AM/CM、位置、评级和状态。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看\n- **Master Region (RM)**：仅限 RM 名下门店\n- **Master Area (AM / CM)**：仅限 AM 名下门店"
     },
     {
      "type": "steps",
@@ -673,11 +952,17 @@
     "master_admin"
    ],
    "published": true,
-   "sort_order": 120,
+   "sort_order": 130,
    "blocks": [
     {
      "type": "text",
      "md": "经销商/分销商列表及其关联门店数量。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
     },
     {
      "type": "steps",
@@ -701,14 +986,21 @@
    "icon": "👥",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 130,
+   "sort_order": 140,
    "blocks": [
     {
      "type": "text",
      "md": "负责门店的人员列表，职位为 **RM**、**AM / CM** 或 **Promotor**（促销员）。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
     },
     {
      "type": "steps",
@@ -744,11 +1036,17 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 140,
+   "sort_order": 150,
    "blocks": [
     {
      "type": "text",
      "md": "来自 App 和系统的所有库存交易日志：日期、交易号、类型、门店、客户、PIC、数量和状态。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看\n- **Master Admin**：仅查看\n- **Master Region (RM)**：仅限 RM 名下门店\n- **Master Area (AM / CM)**：仅限 AM 名下门店"
     },
     {
      "type": "table",
@@ -803,11 +1101,17 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 150,
+   "sort_order": 160,
    "blocks": [
     {
      "type": "text",
      "md": "每辆车的数据：序列号、发动机号、二维码、车型、门店、状态、颜色、电池编号和流转日期。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看\n- **Master Admin**：可新增，不可删除\n- **Master Region (RM)**：仅限 RM 名下门店\n- **Master Area (AM / CM)**：仅限 AM 名下门店"
     },
     {
      "type": "status",
@@ -908,11 +1212,17 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 160,
+   "sort_order": 170,
    "blocks": [
     {
      "type": "text",
      "md": "按**门店 × 车型 × 状态**统计的数量（Qty）。适合快速查看单个门店库存。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看\n- **Master Admin**：仅查看\n- **Master Region (RM)**：仅限 RM 名下门店\n- **Master Area (AM / CM)**：仅限 AM 名下门店"
     },
     {
      "type": "steps",
@@ -944,11 +1254,17 @@
     "master_admin"
    ],
    "published": true,
-   "sort_order": 170,
+   "sort_order": 180,
    "blocks": [
     {
      "type": "text",
      "md": "车型主数据：照片、代码、型号、名称、显示顺序、启用状态和序列号总数。**Grade A–D** 列为相应评级门店每辆车的**佣金金额**。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看\n- **Master Admin**：仅查看"
     },
     {
      "type": "callout",
@@ -965,10 +1281,11 @@
    "icon": "📥",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 180,
+   "sort_order": 190,
    "blocks": [
     {
      "type": "steps",
@@ -994,6 +1311,12 @@
     },
     {
      "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
+    },
+    {
+     "type": "callout",
      "tone": "tip",
      "title": "Duplicate 不是错误",
      "md": "**Duplicate** 表示序列号已存在于系统中，因此不会重复录入。"
@@ -1007,14 +1330,21 @@
    "icon": "🔑",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 190,
+   "sort_order": 200,
    "blocks": [
     {
      "type": "text",
      "md": "忘记 GODA Mobile APP 密码的门店账号提交的密码重置申请。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
     },
     {
      "type": "steps",
@@ -1048,14 +1378,21 @@
    "icon": "📲",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 200,
+   "sort_order": 210,
    "blocks": [
     {
      "type": "text",
      "md": "每个门店账号绑定一部手机。门店换手机时需在 App 中申请设备重置，申请会显示在这里。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
     },
     {
      "type": "table",
@@ -1108,14 +1445,21 @@
    "icon": "📣",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 210,
+   "sort_order": 220,
    "blocks": [
     {
      "type": "text",
      "md": "向门店 App 发送公告。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
     },
     {
      "type": "steps",
@@ -1153,10 +1497,11 @@
    "icon": "🖼️",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 220,
+   "sort_order": 230,
    "blocks": [
     {
      "type": "steps",
@@ -1181,9 +1526,46 @@
     },
     {
      "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
+    },
+    {
+     "type": "callout",
      "tone": "tip",
      "title": "图片尺寸",
      "md": "使用在手机屏幕上清晰可读的竖版图片；促销提前结束时关闭 **Aktif**。"
+    }
+   ]
+  },
+  {
+   "slug": "commission-rules",
+   "title": "Commission Rules",
+   "category": "佣金管理（Commission Management）",
+   "icon": "📏",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 240,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "佣金计算规则，例如每种车型和每个门店等级的金额，以及验证条件。规则变更会影响之后的 Sell Out 佣金。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "谨慎修改",
+     "md": "记录每次规则变更的生效日期，并在新规则启用前通知相关团队。"
     }
    ]
   },
@@ -1195,12 +1577,10 @@
    "roles": [
     "super_admin",
     "super_spectator",
-    "master_admin",
-    "master_region",
-    "master_area"
+    "master_admin"
    ],
    "published": true,
-   "sort_order": 230,
+   "sort_order": 250,
    "blocks": [
     {
      "type": "steps",
@@ -1226,6 +1606,12 @@
        "text": "转账到经销商账户，然后在 **Commission Disbursements** 记录并上传凭证 → **Selesai Dicairkan**（已发放）。"
       }
      ]
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
     },
     {
      "type": "status",
@@ -1272,10 +1658,11 @@
    "icon": "🏦",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 240,
+   "sort_order": 260,
    "blocks": [
     {
      "type": "steps",
@@ -1296,6 +1683,12 @@
     },
     {
      "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
+    },
+    {
+     "type": "callout",
      "tone": "danger",
      "title": "敏感数据",
      "md": "银行账号属于个人数据，不要截图或分享到群里。"
@@ -1309,14 +1702,21 @@
    "icon": "✅",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 250,
+   "sort_order": 270,
    "blocks": [
     {
      "type": "text",
      "md": "门店提交的所有申请。**Jenis Pengajuan**（申请类型）：**Pencairan Komisi**（佣金发放）或 **Review Komisi Invalid**（无效佣金复核）。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
     },
     {
      "type": "steps",
@@ -1374,11 +1774,17 @@
     "master_admin"
    ],
    "published": true,
-   "sort_order": 260,
+   "sort_order": 280,
    "blocks": [
     {
      "type": "text",
      "md": "每笔发放的记录：发放号、申请号、门店、金额、银行、户名、付款人、发放日期和转账**凭证**（Bukti）。请将转账凭证保存在这里，便于门店和审计追溯。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
     }
    ]
   },
@@ -1390,16 +1796,20 @@
    "roles": [
     "super_admin",
     "super_spectator",
-    "master_admin",
-    "master_region",
-    "master_area"
+    "master_admin"
    ],
    "published": true,
-   "sort_order": 270,
+   "sort_order": 290,
    "blocks": [
     {
      "type": "text",
      "md": "所有车辆的佣金列表：佣金号、门店、车型、序列号、销售出库号、客户、金额、状态、**GPS 距离**、获得日期和发放日期。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
     },
     {
      "type": "callout",
@@ -1416,15 +1826,21 @@
    "icon": "📸",
    "roles": [
     "super_admin",
-    "master_admin",
-    "master_area"
+    "super_spectator",
+    "master_admin"
    ],
    "published": true,
-   "sort_order": 280,
+   "sort_order": 300,
    "blocks": [
     {
      "type": "text",
      "md": "门店通过 App 上传的资料照片，用于评级积分。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
     },
     {
      "type": "table",
@@ -1483,10 +1899,11 @@
    "icon": "🎓",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 290,
+   "sort_order": 310,
    "blocks": [
     {
      "type": "steps",
@@ -1504,6 +1921,43 @@
        "text": "**Views** 和 **Downloads** 列显示门店最常打开的资料。"
       }
      ]
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
+    }
+   ]
+  },
+  {
+   "slug": "grade-periods",
+   "title": "Grade Periods",
+   "category": "档案管理（Profile Management）",
+   "icon": "🗓️",
+   "roles": [
+    "super_admin",
+    "super_spectator",
+    "master_admin"
+   ],
+   "published": true,
+   "sort_order": 320,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "门店等级评估周期。文档积分、奖励任务和 KPI 分数按此处的有效周期计算。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
+    },
+    {
+     "type": "callout",
+     "tone": "tip",
+     "title": "新周期开始前",
+     "md": "确保新周期已创建，且该周期的奖励任务已准备好，以便门店积分立即计入。"
     }
    ]
   },
@@ -1514,14 +1968,21 @@
    "icon": "🎯",
    "roles": [
     "super_admin",
+    "super_spectator",
     "master_admin"
    ],
    "published": true,
-   "sort_order": 300,
+   "sort_order": 330,
    "blocks": [
     {
      "type": "text",
      "md": "按 **Periode**（期间）给门店积分的任务。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
     },
     {
      "type": "table",
@@ -1572,16 +2033,20 @@
    "roles": [
     "super_admin",
     "super_spectator",
-    "master_admin",
-    "master_region",
-    "master_area"
+    "master_admin"
    ],
    "published": true,
-   "sort_order": 310,
+   "sort_order": 340,
    "blocks": [
     {
      "type": "text",
      "md": "各门店各 **Periode** 的评级记录：旧评级、**KPI 评级**、Sales、Stock、Warehouse、Training、Event（旧/线上/线下）得分、KPI 总分、业绩分、最终得分。"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
     },
     {
      "type": "text",
@@ -1596,10 +2061,10 @@
    "icon": "👤",
    "roles": [
     "super_admin",
-    "master_admin"
+    "super_spectator"
    ],
    "published": true,
-   "sort_order": 320,
+   "sort_order": 350,
    "blocks": [
     {
      "type": "steps",
@@ -1628,6 +2093,12 @@
     },
     {
      "type": "callout",
+     "tone": "info",
+     "title": "访问权限",
+     "md": "- **Super Spectator**：仅查看"
+    },
+    {
+     "type": "callout",
      "tone": "warning",
      "title": "尽量给最小权限的角色",
      "md": "只给满足工作所需的最小权限角色。员工离职当天即停用其账号。"
@@ -1647,7 +2118,7 @@
     "master_area"
    ],
    "published": true,
-   "sort_order": 330,
+   "sort_order": 360,
    "blocks": [
     {
      "type": "faq",

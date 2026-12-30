@@ -15,7 +15,7 @@
   ],
   "single": true
  },
- "updated_at": "2026-12-30T08:18:03.953630+00:00",
+ "updated_at": "2026-12-30T08:36:55.981199+00:00",
  "sections": [
   {
    "slug": "tentang",
@@ -48,7 +48,7 @@
       {
        "icon": "💸",
        "title": "Commission",
-       "text": "Commission status of every unit sold, up to payout to the dealer account."
+       "text": "A summary of your stores' commission status on the Commission & Finance dashboard."
       },
       {
        "icon": "🏅",
@@ -117,7 +117,7 @@
      "type": "callout",
      "tone": "warning",
      "title": "Protect your account",
-     "md": "Dealer accounts show commission and bank account data. Don't share your password with anyone, including store staff."
+     "md": "The dealer account shows store and commission data. Don't share your password with anyone, including store staff."
     }
    ]
   },
@@ -316,15 +316,19 @@
   },
   {
    "slug": "komisi",
-   "title": "Commission Flow to Payout",
-   "category": "Commission",
-   "icon": "🔁",
+   "title": "Monitoring Commissions (Commission & Finance)",
+   "category": "Monitoring",
+   "icon": "💸",
    "roles": [
     "master_distributor"
    ],
    "published": true,
    "sort_order": 70,
    "blocks": [
+    {
+     "type": "text",
+     "md": "The **Commission & Finance** dashboard (Executive Monitoring menu) shows commissions for stores under your dealership: the count and amount of Valid, Invalid, Submitted, Approved and paid commissions."
+    },
     {
      "type": "steps",
      "items": [
@@ -341,14 +345,11 @@
        "text": "From the app. Invalid commissions can be submitted for **Review Komisi Invalid**."
       },
       {
-       "title": "GODA team review",
-       "text": "The request is approved or rejected."
-      },
-      {
-       "title": "Transfer",
-       "text": "The commission is paid to the **dealer's main account**."
+       "title": "Review and transfer by the GODA team",
+       "text": "Submissions are approved or rejected, then approved commissions are transferred."
       }
-     ]
+     ],
+     "heading": "Commission flow"
     },
     {
      "type": "status",
@@ -385,14 +386,20 @@
       }
      ],
      "heading": "Commission status"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "title": "Bank accounts and submissions",
+     "md": "The Commission Submissions, Disbursements, Commission Report and Dealer Bank Accounts menus are managed by the GODA team. For payout questions or a bank account change, contact your AM/CM or RM."
     }
    ]
   },
   {
-   "slug": "laporan-komisi",
-   "title": "Reading the Commission Report",
-   "category": "Commission",
-   "icon": "📑",
+   "slug": "dashboard",
+   "title": "Management Dashboard",
+   "category": "Monitoring",
+   "icon": "📊",
    "roles": [
     "master_distributor"
    ],
@@ -401,32 +408,40 @@
    "blocks": [
     {
      "type": "text",
-     "md": "**Commission Report** shows commission per unit: store, unit type, serial, Sell Out number, amount, status, **GPS distance**, date earned, and payout date."
+     "md": "A one-screen summary of the performance of all stores under your dealership."
     },
     {
-     "type": "checklist",
-     "key": "cl-dealer-komisi",
+     "type": "steps",
      "items": [
-      "Valid commissions have been submitted by the stores",
-      "No Tidak Valid commission is left without review",
-      "The dealer's main account is active and correct",
-      "Approved commissions have reached the account"
-     ],
-     "heading": "Weekly routine check"
+      {
+       "title": "Set the period",
+       "text": "Fill in **Dari Tanggal** (from) and **Sampai Tanggal** (to). Default: the current month."
+      },
+      {
+       "title": "Choose filters",
+       "text": "Filter by **Area, Grade, Store, RM, AM/CM**, then click **Terapkan Filter**."
+      },
+      {
+       "title": "Read the summary cards",
+       "text": "**Store Aktif**, **Stock in Store**, **Sell Out** and **Avg Grade Progress**."
+      },
+      {
+       "title": "See the rankings",
+       "text": "**Top Store Performance** shows the stores with the most Sell Out."
+      }
+     ]
     },
     {
-     "type": "callout",
-     "tone": "tip",
-     "title": "Many invalid commissions because of distance?",
-     "md": "Look at the **GPS distance** column. If the distance is almost always large at one store, its GPS point is probably wrong. Report it to the AM/CM."
+     "type": "text",
+     "md": "The **Stock & Scan Monitoring** sub-dashboard shows stock per unit type and scan activity per store (Sell In, Sell Out, Deleted, Transfer, Receive). Remind stores that rarely scan."
     }
    ]
   },
   {
-   "slug": "rekening",
-   "title": "Dealer Bank Account",
-   "category": "Commission",
-   "icon": "🏦",
+   "slug": "export",
+   "title": "Export Reports",
+   "category": "Monitoring",
+   "icon": "⬇️",
    "roles": [
     "master_distributor"
    ],
@@ -435,26 +450,55 @@
    "blocks": [
     {
      "type": "text",
-     "md": "Commissions are only transferred to the account registered as **Rekening Utama** (main) and **Aktif**."
-    },
-    {
-     "type": "steps",
-     "items": [
-      {
-       "title": "Check the registered account",
-       "text": "Make sure the bank, account number, and account holder are correct."
-      },
-      {
-       "title": "Change account",
-       "text": "Request it from the GODA team via the AM/CM or RM. Prepare a passbook in the dealer's name."
-      }
-     ]
+     "md": "The **Export Reports** button downloads monitoring reports for your stores (performance, stock & scans, commissions, grades) as Excel, based on the active period and filters."
     },
     {
      "type": "callout",
-     "tone": "danger",
-     "title": "Personal data",
-     "md": "Don't share screenshots of the bank account page in groups."
+     "tone": "warning",
+     "title": "Protect the data",
+     "md": "Exported files are for work only; don't pass them to others."
+    }
+   ]
+  },
+  {
+   "slug": "alert",
+   "title": "Alert Center & Production Health",
+   "category": "Monitoring",
+   "icon": "🚨",
+   "roles": [
+    "master_distributor"
+   ],
+   "published": true,
+   "sort_order": 100,
+   "blocks": [
+    {
+     "type": "text",
+     "md": "**Alert Center** shows automatically detected operational issues at your stores, such as piling-up invalid commissions or documentation left unreviewed."
+    },
+    {
+     "type": "status",
+     "items": [
+      {
+       "tone": "info",
+       "title": "Info",
+       "text": "Information, not urgent."
+      },
+      {
+       "tone": "warn",
+       "title": "Warning",
+       "text": "Should be checked soon."
+      },
+      {
+       "tone": "danger",
+       "title": "Danger / Critical",
+       "text": "Needs prompt follow-up together with your AM/CM."
+      }
+     ],
+     "heading": "Severity levels"
+    },
+    {
+     "type": "text",
+     "md": "**Production Health** shows the results of automatic system checks. If a red status doesn't clear, report it to your AM/CM or RM with a screenshot."
     }
    ]
   },
@@ -467,7 +511,7 @@
     "master_distributor"
    ],
    "published": true,
-   "sort_order": 100,
+   "sort_order": 110,
    "blocks": [
     {
      "type": "text",
@@ -475,7 +519,7 @@
     },
     {
      "type": "text",
-     "md": "See each period's scores in **Store Grade Report** (KPI grade, score per indicator, and final score)."
+     "md": "See each store's KPI grade on the **Profile, Grade & Reward** dashboard (Executive Monitoring menu), including documentation progress and reward missions."
     },
     {
      "type": "features",
@@ -519,7 +563,7 @@
     "master_distributor"
    ],
    "published": true,
-   "sort_order": 110,
+   "sort_order": 120,
    "blocks": [
     {
      "type": "faq",
@@ -534,7 +578,7 @@
       },
       {
        "q": "Commission not paid yet",
-       "md": "Check the status in Commission Report. **Valid** means the store hasn't submitted; **Sedang Diajukan** is under review; **Disetujui** is awaiting transfer."
+       "md": "Check the status on the **Commission & Finance** dashboard. **Valid** means the store hasn't submitted yet; **Sedang Diajukan** is under review; **Disetujui** is awaiting transfer. For payout details, contact your AM/CM or RM."
       },
       {
        "q": "Forgot password",

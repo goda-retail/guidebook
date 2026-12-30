@@ -1,4 +1,4 @@
-import { t } from './i18n.js?v=20261230d';
+import { t } from './i18n.js?v=20261230e';
 // Shared renderer — dipakai oleh halaman publik dan preview di admin.
 const ROOT = new URL('../', import.meta.url);
 

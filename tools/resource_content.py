@@ -72,16 +72,9 @@ sec("navigasi", "Cara Memakai Tabel, Filter & Export", "Pengenalan", "🧭", ["*
   C("tip", "Tips", "Pasang filter dulu sebelum export supaya file kecil dan cepat. Link halaman (URL) ikut menyimpan filter, jadi bisa dibagikan ke rekan dengan role yang sama."),
 )
 sec("role", "Role & Menu yang Bisa Diakses", "Pengenalan", "🧑‍💼", ["*"],
-  T("Ringkasan hak akses per role. **Draf ini disusun dari menu akun Master Admin dan nama role di sistem, jadi perlu dikonfirmasi** dengan tim developer sebelum dipakai resmi."),
-  TB(["Role", "Fungsi utama", "Grup menu"],
-     [["👑 Super Admin", "Akses penuh", "Semua menu"],
-      ["👁️ Super Spectator", "Pantau tanpa mengubah", "Executive Monitoring dan laporan"],
-      ["🛠️ Master Admin", "Operasional harian", "Semua menu (Tipe Unit hanya lihat)"],
-      ["🗺️ Master Region (RM)", "Pantau region", "Executive Monitoring, Stores, Stok, Komisi (lihat), Grade"],
-      ["📍 Master Area (AM/CM)", "Bina store di area", "Executive Monitoring, Stores, Stok, Dokumentasi, Grade"]],
-     note="Guidebook Internal ini hanya untuk lima role di atas. Distributor / Pelanggan memakai Guidebook Distributor tersendiri."),
+  T("Hak akses tiap role di GODA Resource. ✅ = bisa dipakai, 👁️ = hanya lihat, ❌ = tidak ada akses. Master Region dan Master Area hanya melihat toko di wilayahnya."),
+  {"type": "table", "head": ["Menu"], "rows": [], "_matrix": True},
 )
-
 # ================= EXECUTIVE MONITORING =================
 EM = "Executive Monitoring"
 sec("management-dashboard", "Management Dashboard", EM, "📊", MON + ["finance", "profile"],
@@ -118,6 +111,12 @@ sec("profile-grade-reward", "Profile, Grade & Reward Monitoring", EM, "🏆", MO
       ("Lihat progress", "Kolom **Progress** dan **Total Point** menunjukkan seberapa dekat store ke grade berikutnya."),
       ("Klik Detail", "Melihat rincian poin per indikator untuk pembinaan store.")]),
   C("tip", "Grade yang dipakai", "Untuk laporan, pakai **grade KPI** dari halaman ini. Kolom Grade di menu **Stores** adalah grade awal dan belum tentu sama."),
+)
+sec("export-reports", "Export Reports", EM, "⬇️", MON,
+  T("Tombol **Export Reports** di Management Dashboard mengunduh laporan monitoring (performa store, stok & scan, komisi, grade) dalam bentuk Excel."),
+  ST([("Atur periode dan filter dulu", "Laporan mengikuti periode dan filter (Dealer, Area, Grade, Store, RM, AM/CM) yang sedang aktif."),
+      ("Klik Export Reports / Export Excel", "File terunduh ke perangkat."),
+      ("Gunakan seperlunya", "Data yang terunduh hanya untuk keperluan kerja dan tidak dibagikan ke luar.")]),
 )
 sec("alert-center", "Alert Center", EM, "🚨", MON,
   T("Daftar masalah operasional yang terdeteksi otomatis, misalnya komisi invalid menumpuk atau dokumentasi lama tidak direview."),
@@ -241,6 +240,10 @@ sec("app-advertisements", "App Advertisements (Iklan Popup)", SA, "🖼️", ADM
 # ================= COMMISSION =================
 CM = "Commission Management"
 COM = ADM + ["finance"]
+sec("commission-rules", "Commission Rules", CM, "📏", ADM,
+  T("Aturan perhitungan komisi, misalnya nominal per tipe unit dan per grade store, serta syarat validasi. Perubahan aturan berpengaruh ke komisi Sell Out berikutnya."),
+  C("warning", "Ubah dengan hati-hati", "Catat tanggal berlaku setiap perubahan aturan, dan informasikan ke tim terkait sebelum aturan baru dipakai."),
+)
 sec("alur-komisi", "Alur Komisi dari Sell Out sampai Cair", CM, "🔁", ADM + ["finance", "super_spectator", "management", "master_region", "master_area", "master_distributor"],
   ST([("Sell Out di aplikasi", "Toko scan unit dan upload lampiran. Sistem membuat **komisi** sesuai tipe unit dan grade store."),
       ("Validasi otomatis", "Komisi jadi **Valid** atau **Tidak Valid** (misalnya karena **Jarak GPS** di luar radius store)."),
@@ -292,6 +295,10 @@ sec("training", "Training Categories & Materials", PM, "🎓", PRO,
       ("Training Materials", "Tambah materi: **Kategori**, **Judul Materi**, **Slug**, file materi, tanggal publish, dan aktif."),
       ("Pantau", "Kolom **Views** dan **Downloads** menunjukkan materi yang paling sering dibuka toko.")]),
 )
+sec("grade-periods", "Grade Periods", PM, "🗓️", ADM,
+  T("Periode penilaian grade store. Poin dokumentasi, misi reward, dan nilai KPI dihitung per periode yang aktif di sini."),
+  C("tip", "Sebelum periode baru", "Pastikan periode baru sudah dibuat dan misi reward untuk periode itu sudah disiapkan, supaya poin toko langsung terhitung."),
+)
 sec("reward-missions", "Reward Missions", PM, "🎯", ADM + ["profile"],
   T("Misi yang memberi poin ke toko, per **Periode**."),
   TB(["Isian", "Keterangan"], [["Code & Name", "Kode unik dan nama misi"], ["Category", "Pencapaian Sales, Bukti Dokumentasi Toko, Bukti Dokumentasi Training, Bukti Dokumentasi Event"],
@@ -326,8 +333,54 @@ sec("faq", "Pertanyaan Umum", "Bantuan", "❓", ["*"],
      ("Data yang boleh dibagikan", "Jangan menyebarkan nomor rekening, nama/nomor customer, atau password. Export hanya untuk keperluan kerja.")]),
 )
 
+# ===== Hak akses resmi per role (dari Hazzen, 30 Des 2026) =====
+F_, V_ = "", "Hanya lihat"
+RM_, AM_ = "Hanya toko di bawah RM", "Hanya toko di bawah AM"
+SA_SS_MA = {"super_admin": F_, "super_spectator": V_, "master_admin": F_}
+FIELDX = {"super_admin": F_, "super_spectator": V_, "master_admin": F_, "master_region": RM_, "master_area": AM_}
+ACCESS = {
+  "management-dashboard": FIELDX, "stock-scan-monitoring": FIELDX, "commission-finance": FIELDX, "profile-grade-reward": FIELDX, "export-reports": FIELDX,
+  "alert-center": {**SA_SS_MA, "master_region": RM_}, "production-health": {**SA_SS_MA, "master_region": RM_},
+  "stores": FIELDX, "dealers": SA_SS_MA, "penanggung-jawab": SA_SS_MA,
+  "transaksi-stok": {**FIELDX, "master_admin": V_}, "serial-unit": {**FIELDX, "master_admin": "Bisa tambah data, tidak bisa hapus"},
+  "ringkasan-stok": {**FIELDX, "master_admin": V_}, "tipe-unit": {"super_admin": F_, "super_spectator": V_, "master_admin": V_},
+  "import-erp": SA_SS_MA,
+  "reset-password-store": SA_SS_MA, "notification-center": SA_SS_MA, "app-advertisements": SA_SS_MA,
+  "commission-rules": SA_SS_MA, "alur-komisi": SA_SS_MA, "rekening-dealer": SA_SS_MA, "commission-submissions": SA_SS_MA,
+  "commission-disbursements": SA_SS_MA, "commission-report": SA_SS_MA,
+  "store-documentations": SA_SS_MA, "device-reset": SA_SS_MA, "training": SA_SS_MA, "grade-periods": SA_SS_MA,
+  "reward-missions": SA_SS_MA, "store-grade-report": SA_SS_MA,
+  "users": {"super_admin": F_, "super_spectator": V_},
+  "akun-toko": {},
+}
+LBL = {r["id"]: r["label"] for r in ROLES}
 for s in S:
-    s["roles"] = ALL if s["roles"] == ["*"] else [r for r in ALL if r in s["roles"]]
+    acc = ACCESS.get(s["slug"])
+    if acc is None:
+        s["roles"] = ALL; continue
+    s["roles"] = [r for r in ALL if r in acc]
+    notes = [f"**{LBL[r]}**: {n[0].lower()+n[1:]}" for r, n in acc.items() if n and r in LBL]
+    if notes:
+        s["blocks"].insert(1 if len(s["blocks"]) > 1 else len(s["blocks"]), {"type": "callout", "tone": "info", "title": "Hak akses", "md": "\n".join("- " + x for x in notes)})
+# matriks di bagian Role
+MENU = [("stores","Stores"),("transaksi-stok","Riwayat Transaksi Stok"),("serial-unit","Serial Unit"),("ringkasan-stok","Ringkasan Stok Store"),("tipe-unit","Tipe Unit"),
+        ("reset-password-store","Reset Password Store"),("notification-center","Notification Center"),("app-advertisements","App Advertisements"),
+        ("management-dashboard","Management Dashboard"),("stock-scan-monitoring","Stock & Scan Monitoring"),("commission-finance","Commission & Finance"),("profile-grade-reward","Profile, Grade & Reward"),("export-reports","Export Reports"),("alert-center","Alert Center"),("production-health","Production Health"),
+        ("commission-rules","Commission Rules"),("rekening-dealer","Dealer Bank Accounts"),("commission-submissions","Commission Submissions"),("commission-disbursements","Commission Disbursements"),("commission-report","Commission Report"),
+        ("store-documentations","Store Documentations"),("device-reset","Device Reset Requests"),("training","Training Categories & Materials"),("grade-periods","Grade Periods"),("reward-missions","Reward Missions"),("store-grade-report","Store Grade Report"),("users","Users")]
+def cell(slug, r):
+    a = ACCESS[slug]
+    if r not in a: return "❌"
+    n = a[r]
+    return "👁️" if n == V_ else ("✅" if not n else "✅ (" + n[0].lower()+n[1:] + ")")
+for s in S:
+    for b in s["blocks"]:
+        if b.get("_matrix"):
+            del b["_matrix"]
+            b["head"] = ["Menu"] + [LBL[r] for r in ALL]
+            b["rows"] = [[m] + [cell(k, r) for r in ALL] for k, m in MENU]
+for s in S:
+    s["roles"] = [r for r in ALL if r in s["roles"]]
 S = [s for s in S if s["roles"]]
 for i, s in enumerate(S): s["sort_order"] = i * 10 + 10
 meta = {"title": "GODA Resource", "kicker": "Guidebook Internal · Backend System", "tagline": "Panduan pengoperasian backend GODA, disesuaikan dengan role akunmu",

@@ -1,8 +1,8 @@
-import { renderSection, sectionText, wire, lightbox, esc, md } from './render.js?v=20261230d';
-import { loadGuide } from './data.js?v=20261230d';
-import { t, lang, LANGS, setLang, applyStatic } from './i18n.js?v=20261230d';
+import { renderSection, sectionText, wire, lightbox, esc, md } from './render.js?v=20261230e';
+import { loadGuide } from './data.js?v=20261230e';
+import { t, lang, LANGS, setLang, applyStatic } from './i18n.js?v=20261230e';
 applyStatic();
-import { authOn, hasSession, signIn, signOut, loadLocked, sessionEmail } from './auth.js?v=20261230d';
+import { authOn, hasSession, signIn, signOut, loadLocked, sessionEmail } from './auth.js?v=20261230e';
 
 const $ = (s) => document.querySelector(s);
 const content = $('#content');
